@@ -3,6 +3,22 @@
 All notable changes to UltraFold are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- **Experimental sequence-only LLM folding track (`src/ultrafold/llm/`).** A new,
+  self-contained method that predicts secondary structure **from sequence alone** (no
+  SHAPE/DMS restraints), using a **frozen DGRNA** language model + a small trained probe
+  head + a nested/greedy decoder. This is the research-spike deliverable for
+  [Issue #15](docs/issues/15-gpu-dl-research-spike.md) (sequence-only GPU/DL mode) and a
+  **new method on its own track**: it does not touch, depend on, or change the v1 physics
+  reference, and the core `requirements.txt` is unchanged. On a shared decontaminated
+  benchmark it is the best method on every length tier (pooled base-pair micro-F1 0.898)
+  and recovers long-range pairs a diagonal-band readout scores at ~0% (→84%). Requires
+  CUDA + `requirements-llm.txt`; DGRNA is referenced as an external dependency, not
+  vendored. Full report: [docs/llm_dgrna_head.md](docs/llm_dgrna_head.md).
+  - Does **not** affect any existing engine output. New, additive files only.
+
 ## [2.1.0] — 2026-06-08
 
 **Reproducible, honest engine selection.** Makes the two-engine design trustworthy: output naming can

@@ -33,3 +33,15 @@ references:
     title: "ShapeMapper 2"
     notes: "Produces the SHAPE/DMS reactivity profiles used as input."
     repository-code: "https://github.com/Weeks-UNC/shapemapper2"
+  - type: article
+    title: "DGRNA: a long-context RNA foundation model with bidirectional attention Mamba2"
+    authors:
+      - family-names: "Yuan"
+        given-names: "Y."
+      - family-names: "Chen"
+        given-names: "Q."
+      - family-names: "Pan"
+        given-names: "X."
+    doi: "10.1101/2024.10.31.621427"
+    repository-code: "https://github.com/TimothyChen225/DGRNA"
+    notes: "Frozen backbone for the experimental sequence-only LLM folding track (src/ultrafold/llm/). Referenced as an external dependency, not redistributed."

@@ -1,0 +1,22 @@
+# Optional dependencies for the EXPERIMENTAL sequence-only LLM folding track
+# (src/ultrafold/llm/). NOT needed for the core physics engines — install only if you
+# use `ultrafold.llm`. See src/ultrafold/llm/README.md and docs/llm_dgrna_head.md.
+#
+# Requires a CUDA GPU (mamba-ssm triton kernels + flash-attn). Versions below are the
+# stack this track was developed/validated on; exact builds of mamba-ssm / flash-attn /
+# causal-conv1d are CUDA- and torch-specific — install per their own instructions.
+
+torch>=2.5                 # CUDA build
+transformers>=4.44
+mamba-ssm>=2.2             # bidirectional Mamba2 kernels
+causal-conv1d>=1.4         # mamba-ssm dependency (CUDA)
+flash-attn>=2.6            # RoPE attention layer
+einops>=0.8
+huggingface_hub>=0.24
+numpy
+scipy
+
+# --- External model (NOT pip-installable from here; has its own license) ---
+#   DGRNA:  git clone https://github.com/TimothyChen225/DGRNA  (put on PYTHONPATH,
+#           or set DGRNA_PATH=/path/to/DGRNA). Place checkpoint_best_100M.pt at
+#           ~/.cache/torch/hub/checkpoints/checkpoint_best_100M.pt

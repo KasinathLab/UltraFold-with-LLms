@@ -31,5 +31,15 @@ Pursue only if (a) a restraint-aware GPU engine becomes available, **or** (b) le
 to fork a sequence-only mode. Any such change is a **new method/version** with full re-validation,
 not a drop-in — and breaks the "faithful reference" framing.
 
+## Update — prototype for spike question (b)
+An experimental **sequence-only** folder now exists as a separate track:
+[`src/ultrafold/llm/`](../../src/ultrafold/llm/) — a frozen DGRNA language model + trained
+probe head, benchmarked in [docs/llm_dgrna_head.md](../llm_dgrna_head.md). It answers *"what
+is the best GPU-batched model for sequence-only folding?"* (best method on every length tier
+on a shared decontaminated benchmark; recovers long-range pairs a band readout misses). It is
+deliberately kept **separate from the v1 physics reference** and does **not** consume
+restraints, so it does not resolve spike question (a). The decision gate above is unchanged —
+whether to adopt a sequence-only mode remains a leadership call.
+
 ## References
 GPU/efficiency study "Lever B"; SOTA survey (DL models are sequence-only).

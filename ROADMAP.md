@@ -42,6 +42,19 @@ clearly-versioned, separately-validated releases.
 - [ ] Profiling and parallelism improvements beyond the current
       `multiprocessing` batch dispatch.
 
+### Research track — sequence-only deep-learning folding (separate from the physics line)
+- [x] **Prototype a sequence-only GPU/DL folder** (Issue #15's open question): a frozen
+      DGRNA language model + trained probe head, no SHAPE/DMS restraints. Landed as the
+      experimental `src/ultrafold/llm/` track (see [docs/llm_dgrna_head.md](docs/llm_dgrna_head.md)).
+      Best method on every length tier on a shared decontaminated benchmark; recovers
+      long-range pairs a band readout misses. **Kept fully separate from the v1 reference.**
+- [ ] Provenance-independent held-out eval (e.g. RNA3DB cross-source) before any accuracy
+      claim leaves the benchmark.
+- [ ] Per-family partial-unfreeze for the two RNPs that still trail (SRP, RNase P), gated
+      by a leave-family-out eval.
+- [ ] Optionally: expose LLM base-pair probabilities as *restraints* to the physics
+      engines (a bridge to the probing-directed pipeline; cf. PR #16's constraint route).
+
 ## How the repo is designed to support this
 
 - `src/ultrafold/` isolates the reference implementation from tooling.
