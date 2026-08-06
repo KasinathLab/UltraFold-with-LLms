@@ -1,0 +1,61 @@
+{
+  "mean_macro_f1": 0.7176772153240855,
+  "per_molecule": {
+    "16S": {
+      "length": 1542,
+      "kind": "SHAPE",
+      "precision": 0.42391304347826086,
+      "recall": 0.3413566739606127,
+      "f1": 0.3781818181818181
+    },
+    "ADDRSW": {
+      "length": 121,
+      "kind": "SHAPE",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ASH1-E1": {
+      "length": 153,
+      "kind": "DMS",
+      "precision": 0.7209302325581395,
+      "recall": 0.7045454545454546,
+      "f1": 0.7126436781609196
+    },
+    "ASH1-E2A": {
+      "length": 119,
+      "kind": "DMS",
+      "precision": 0.6551724137931034,
+      "recall": 0.7916666666666666,
+      "f1": 0.7169811320754716
+    },
+    "CIDGMP": {
+      "length": 135,
+      "kind": "SHAPE",
+      "precision": 0.5862068965517241,
+      "recall": 0.68,
+      "f1": 0.6296296296296295
+    },
+    "GLYCFN": {
+      "length": 198,
+      "kind": "SHAPE",
+      "precision": 0.5483870967741935,
+      "recall": 0.425,
+      "f1": 0.47887323943661964
+    },
+    "HCV_domain2": {
+      "length": 95,
+      "kind": "SHAPE",
+      "precision": 0.96,
+      "recall": 0.8,
+      "f1": 0.8727272727272728
+    },
+    "RPS28B": {
+      "length": 53,
+      "kind": "DMS",
+      "precision": 0.9523809523809523,
+      "recall": 0.9523809523809523,
+      "f1": 0.9523809523809523
+    }
+  }
+}

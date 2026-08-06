@@ -54,6 +54,339 @@ from drawArcRibbons_simple import writeManyPlot as arcplot
 import numpy as np
 from PyCircleCompareSF import makeCircle
 
+# --- RiNALMo (LLM-native, evidence-aware hybrid) engine constants -------------
+# RINALMO_ALPHA : strength of the reactivity (SHAPE/DMS) accessibility penalty.
+# RINALMO_WFLOOR: minimum per-nt pairing weight (never zero out a base entirely).
+# RINALMO_TAU   : pairing-probability threshold for the fold-step binarization.
+#   0.1 is the validation-tuned F1-optimum (val/test ablation on 20% ArchiveII+
+#   RNAStralign): test micro-F1 0.623 vs 0.582 at the old 0.5 default. The 0.5
+#   default was recall-starved (R 0.45 vs 0.54); the RiNALMo paper likewise tunes
+#   this threshold down on validation rather than fixing it at 0.5.
+RINALMO_ALPHA = 0.9
+RINALMO_WFLOOR = 0.2
+RINALMO_TAU = 0.1
+
+# --- Long-range context optimization (Step 2) switches, all env-overridable ----
+# These default to the validated, shipped behavior (no RoPE rescaling, single-stage
+# 150/30 windowing); set the env vars to turn the diagnostics on without touching code.
+#
+# RINALMO_ROPE_METHOD  : none|linear|ntk|yarn  -- inference-time RoPE phase rescaling
+#                        (see rope_scaling.py). Lets larger windows stay in a trained
+#                        phase regime so >200 nt windows stop degrading.
+# RINALMO_ROPE_FACTOR  : context-extension ratio (target_len / 1024), >= 1.0.
+# RINALMO_SSHEAD_MAXLEN: hard per-pass length cap. The SS head builds an L x L x 2560
+#                        pair tensor (~45 GB at L=2968 in bf16), so a single full-length
+#                        pass OOMs a 24 GB GPU. Every window fed to the head is capped
+#                        here; longer-range spans come from the dual-stage global channel.
+# RINALMO_DUALSTAGE    : 1 to enable the two-stage local+global coarse-to-fine decode.
+# RINALMO_LOCAL_WIN / _OVL : Stage-1 local window (calibrated short-span pairs).
+# RINALMO_GLOBAL_SOURCE: rope|none  -- Stage-2 global channel that proposes |i-j|>sep
+#                        pairs (rope = large RoPE-rescaled windows; none = skip global).
+# RINALMO_GLOBAL_WIN   : Stage-2 window size (clamped to SSHEAD_MAXLEN).
+# RINALMO_LONGRANGE_SEP: span boundary -- local owns |i-j|<=sep, global owns |i-j|>sep.
+# RINALMO_CROP         : center-crop nt trimmed from each interior window edge before
+#                        the pre-threshold probability average (0 = off).
+def _env_flag(name, default="0"):
+    return os.environ.get(name, default).strip().lower() not in ("0", "", "false", "no")
+
+RINALMO_ROPE_METHOD = os.environ.get("RINALMO_ROPE_METHOD", "none").strip().lower()
+RINALMO_ROPE_FACTOR = float(os.environ.get("RINALMO_ROPE_FACTOR", "1.0"))
+RINALMO_SSHEAD_MAXLEN = int(os.environ.get("RINALMO_SSHEAD_MAXLEN", "1100"))
+RINALMO_DUALSTAGE = _env_flag("RINALMO_DUALSTAGE", "0")
+RINALMO_LOCAL_WIN = int(os.environ.get("RINALMO_LOCAL_WIN", "200"))
+RINALMO_LOCAL_OVL = float(os.environ.get("RINALMO_LOCAL_OVL", "0.75"))
+RINALMO_GLOBAL_SOURCE = os.environ.get("RINALMO_GLOBAL_SOURCE", "rope").strip().lower()
+RINALMO_GLOBAL_WIN = int(os.environ.get("RINALMO_GLOBAL_WIN", "1000"))
+RINALMO_GLOBAL_OVL = float(os.environ.get("RINALMO_GLOBAL_OVL", "0.50"))
+RINALMO_LONGRANGE_SEP = int(os.environ.get("RINALMO_LONGRANGE_SEP", "200"))
+RINALMO_CROP = int(os.environ.get("RINALMO_CROP", "0"))
+
+# Module-level cache so the 2.6GB RiNALMo-giga-ss model loads ONCE and is reused
+# by both the partition and fold steps. Keyed by device string.
+_RINALMO_SS_CACHE = {}
+
+
+def _load_rinalmo_ss(device):
+    """Load (and cache) RiNALMo-giga-ss (the trained secondary-structure head).
+
+    Returns (tokenizer, model). The model is the proven adapter used by
+    rna-benchmarking/evaluate_models.py: RiNALMoForSecondaryStructurePrediction
+    with the RnaTokenizer, cast to bfloat16 on CUDA. Cached by device so the
+    ~2.6GB weights are loaded only once per run.
+    """
+    key = str(device)
+    if key in _RINALMO_SS_CACHE:
+        return _RINALMO_SS_CACHE[key]
+
+    import torch
+    from multimolecule import RiNALMoForSecondaryStructurePrediction, RnaTokenizer
+
+    model_name = "multimolecule/rinalmo-giga-ss"
+    print("Loading {0} (secondary-structure head) on {1}...".format(model_name, device))
+    tokenizer = RnaTokenizer.from_pretrained(model_name)
+    model = RiNALMoForSecondaryStructurePrediction.from_pretrained(model_name)
+    model = model.to(device)
+    if str(device).startswith("cuda"):
+        model = model.to(dtype=torch.bfloat16)
+    model.eval()
+
+    # Optional inference-time RoPE context extension (frozen weights). Off by default.
+    if RINALMO_ROPE_METHOD and RINALMO_ROPE_METHOD != "none":
+        n = configure_rinalmo_rope(model, RINALMO_ROPE_METHOD, RINALMO_ROPE_FACTOR)
+        print("Applied RoPE scaling '{0}' factor {1} to {2} modules".format(
+            RINALMO_ROPE_METHOD, RINALMO_ROPE_FACTOR, n))
+
+    _RINALMO_SS_CACHE[key] = (tokenizer, model)
+    return tokenizer, model
+
+
+def configure_rinalmo_rope(model, method, factor, **kw):
+    """Apply (or, with method='none', undo) inference-time RoPE phase rescaling to the
+    RiNALMo backbone. Thin wrapper over rope_scaling.configure_rope so callers (engine
+    and the window-sweep harness via uf.configure_rinalmo_rope) share one implementation.
+    Weights are never modified; the change is fully reversible. Returns #modules patched."""
+    import rope_scaling
+    return rope_scaling.configure_rope(model, method, factor, **kw)
+
+
+def reset_rinalmo_rope(model):
+    """Restore the trained RoPE defaults (base=10000, scale=1.0)."""
+    import rope_scaling
+    return rope_scaling.reset_rope(model)
+
+
+def _ac_react_veto_cut(seq, reactivity, pct=80.0):
+    """Data-adaptive accessibility-veto cutoff for the WHOLE molecule.
+
+    Returns the ``pct``-th percentile of this molecule's *valid* A/C reactivities
+    (DMS only probes A/C). "Valid" excludes the no-data sentinels (None / NaN /
+    negative / -999). Returns None if there are no valid A/C reactivities (in
+    which case no veto is applied anywhere). Computed ONCE and passed into every
+    window so the cutoff is consistent across the molecule.
+    """
+    vals = []
+    n = min(len(seq), len(reactivity))
+    for k in range(n):
+        base = seq[k]
+        if base not in ('A', 'C'):
+            continue
+        r = reactivity[k]
+        try:
+            rv = float(r)
+        except (TypeError, ValueError):
+            continue
+        if r is None or rv != rv or rv < 0:
+            continue
+        vals.append(rv)
+    if not vals:
+        return None
+    return float(np.percentile(np.asarray(vals, dtype=np.float64), pct))
+
+
+def _rinalmo_ss_contactmap(model, tokenizer, win_seq, device,
+                           reactivity=None, alpha=RINALMO_ALPHA, w_floor=RINALMO_WFLOOR,
+                           react_veto_cut=None):
+    """Per-window base-pair probability map from RiNALMo-giga-ss.
+
+    Returns a symmetric (win_len, win_len) float numpy contact map in [0,1],
+    window-local indexing (position k of win_seq == row/col k).
+
+    If ``reactivity`` (the per-nucleotide reactivity list for THIS window) is
+    provided, the map is modulated by the experimental DMS evidence. DMS is blind
+    to G/U, so the penalty + veto are GATED ON A/C nucleotides only (G/U keep
+    w=1.0 and are never vetoed). For an A/C nt:
+      * if its valid reactivity exceeds ``react_veto_cut`` (the molecule-wide
+        80th-percentile accessibility cutoff), it is FORCED UNPAIRED -- its row
+        and column in the contact map are zeroed (hard accessibility veto: DMS
+        overrides the LLM in the disagreement set).
+      * otherwise its pairing probabilities are shrunk by the soft graded factor
+        ``w = 1 - alpha*accessibility`` (floored at ``w_floor``).
+    Nucleotides with no data (-999/negative/NaN/None sentinel) are never
+    penalized or vetoed -- mirroring the existing create_bpp2seq "-999 -> no
+    evidence" policy.
+    """
+    import torch
+    import contextlib
+
+    inputs = tokenizer(win_seq, return_tensors="pt")
+    inputs = {k: v.to(device) for k, v in inputs.items()}
+
+    if str(device).startswith("cuda"):
+        autocast_ctx = torch.amp.autocast("cuda", dtype=torch.bfloat16)
+    else:
+        autocast_ctx = contextlib.nullcontext()
+
+    with torch.no_grad(), autocast_ctx:
+        outputs = model(**inputs)
+
+    # postprocess returns post-sigmoid pairing probabilities (proven adapter at
+    # rna-benchmarking/evaluate_models.py:198-248).
+    probs = model.postprocess(outputs=outputs, input_ids=inputs["input_ids"])
+    probs = probs.cpu().to(dtype=torch.float32).numpy()
+
+    # squeeze extra batch / channel dims down to a 2-D matrix.
+    while probs.ndim > 2:
+        if probs.shape[0] == 1:
+            probs = probs[0]
+        elif probs.shape[-1] == 1:
+            probs = probs.squeeze(-1)
+        else:
+            break
+
+    # slice to the real length using the PROVEN pattern (decode without special
+    # tokens). Do NOT hand-roll CLS/SEP offsets.
+    decoded = tokenizer.decode(inputs["input_ids"][0], skip_special_tokens=True).replace(" ", "")
+    seq_len = len(decoded)
+    cm = probs[:seq_len, :seq_len]
+
+    # symmetrize
+    cm = (cm + cm.T) / 2.0
+
+    # --- REACTIVITY MODULATION (the hybrid, evidence-aware step) -------------
+    # DMS only probes A/C, so the penalty AND the veto are gated on A/C; G/U keep
+    # w=1.0 and are never vetoed. Soft graded shrink for the middle band; hard
+    # accessibility veto (row/col -> 0) for A/C nts above react_veto_cut.
+    if reactivity is not None:
+        win_len = cm.shape[0]
+        w = np.ones(win_len, dtype=np.float64)
+        veto = np.zeros(win_len, dtype=bool)
+        for k in range(min(win_len, len(reactivity))):
+            base = win_seq[k] if k < len(win_seq) else None
+            if base not in ('A', 'C'):
+                w[k] = 1.0                      # DMS blind to G/U
+                continue
+            r = reactivity[k]
+            # no-data sentinel: None, NaN, or negative (-999) -> never penalize.
+            try:
+                rv = float(r)
+            except (TypeError, ValueError):
+                rv = -1.0
+            if r is None or rv != rv or rv < 0:
+                w[k] = 1.0
+                continue
+            # hard accessibility veto: A/C with reactivity above the molecule's
+            # 80th-percentile accessibility cutoff is forced unpaired.
+            if react_veto_cut is not None and rv > react_veto_cut:
+                veto[k] = True
+                w[k] = 0.0
+                continue
+            a = min(max(rv, 0.0), 1.0)          # accessibility in [0,1]
+            w[k] = min(max(1.0 - alpha * a, w_floor), 1.0)
+        cm = cm * np.outer(w, w)
+        # force-zero the vetoed rows/columns (belt-and-suspenders past w_floor=0).
+        if veto.any():
+            cm[veto, :] = 0.0
+            cm[:, veto] = 0.0
+
+    return cm
+
+
+def _rinalmo_windowed_map(model, tokenizer, seq, device, win, step, crop=0,
+                          reactivity=None, react_veto_cut=None):
+    """Tile `seq` into (win, step) windows, run each through the SS head, and merge the
+    per-window contact maps into the full L x L map by PRE-THRESHOLD PROBABILITY
+    AVERAGING with CENTER-CROPPING.
+
+    Center-crop drops `crop` nt at each INTERIOR window edge (the distorted boundary
+    where the head has the least context) before averaging; the true 5'/3' ends of the
+    molecule are never cropped. crop=0 reproduces the plain mean-present merge.
+    Every window is capped at RINALMO_SSHEAD_MAXLEN by the caller, so the head never
+    sees a length that OOMs the GPU.
+    """
+    L = len(seq)
+    if L <= win:
+        return _rinalmo_ss_contactmap(model, tokenizer, seq, device,
+                                      reactivity=reactivity, react_veto_cut=react_veto_cut)
+    starts = list(range(0, max(1, L - win + 1), step))
+    if starts[-1] != L - win:
+        starts.append(L - win)
+    acc = np.zeros((L, L), np.float32)
+    cnt = np.zeros((L, L), np.float32)
+    for s in starts:
+        e = min(s + win, L)
+        win_react = reactivity[s:e] if reactivity is not None else None
+        cm = _rinalmo_ss_contactmap(model, tokenizer, seq[s:e], device,
+                                    reactivity=win_react, react_veto_cut=react_veto_cut)
+        w = cm.shape[0]
+        lo = 0 if s == 0 else min(crop, w // 2)
+        hi = w if e >= L else w - min(crop, w // 2)
+        if hi <= lo:
+            lo, hi = 0, w
+        acc[s+lo:s+hi, s+lo:s+hi] += cm[lo:hi, lo:hi]
+        cnt[s+lo:s+hi, s+lo:s+hi] += 1.0
+    cnt[cnt == 0] = 1.0
+    return acc / cnt
+
+
+def _rinalmo_dual_stage_map(model, tokenizer, seq, device,
+                            reactivity=None, react_veto_cut=None,
+                            local_win=None, local_ovl=None,
+                            global_source=None, global_win=None, global_ovl=None,
+                            long_sep=None, crop=None,
+                            rope_method=None, rope_factor=None, global_matrix=None):
+    """Two-stage local + global coarse-to-fine contact map (Approach B).
+
+    Stage 1 (local): the validated narrow-window policy (win <= local_win, default
+        RoPE) captures the dense, well-calibrated short-span pairs (|i-j| <= long_sep).
+    Stage 2 (global): a coarse full-sequence channel proposes ONLY long-range pairs
+        (|i-j| > long_sep) -- the macro domain-stitching helices no local window can
+        represent. Source is selectable:
+          * 'rope'   -> large RoPE-rescaled windows (win <= RINALMO_SSHEAD_MAXLEN);
+          * 'matrix' -> a caller-supplied L x L probability matrix (e.g. EternaFold /
+                        RNAstructure McCaskill BPPs) -- the only option that reaches
+                        spans beyond the SS-head memory cap (~1.2k nt on 24 GB);
+          * 'none'   -> local-only (long-range stays unrecoverable; a control).
+    Stage 3 (fuse): local owns |i-j| <= long_sep, global owns |i-j| > long_sep.
+
+    This function MANAGES RoPE itself: it forces the trained default for the local pass
+    and applies the requested scaling only for the global rope pass, restoring the
+    default afterward (so a load-time RINALMO_ROPE_METHOD does not leak into Stage 1).
+    """
+    local_win = RINALMO_LOCAL_WIN if local_win is None else local_win
+    local_ovl = RINALMO_LOCAL_OVL if local_ovl is None else local_ovl
+    global_source = (RINALMO_GLOBAL_SOURCE if global_source is None else global_source).lower()
+    global_win = RINALMO_GLOBAL_WIN if global_win is None else global_win
+    global_ovl = RINALMO_GLOBAL_OVL if global_ovl is None else global_ovl
+    long_sep = RINALMO_LONGRANGE_SEP if long_sep is None else long_sep
+    crop = RINALMO_CROP if crop is None else crop
+
+    L = len(seq)
+    lstep = max(1, int(round(local_win * (1.0 - local_ovl))))
+    reset_rinalmo_rope(model)                      # Stage 1 in the trained regime
+    local = _rinalmo_windowed_map(model, tokenizer, seq, device, min(local_win, RINALMO_SSHEAD_MAXLEN),
+                                  lstep, crop=crop, reactivity=reactivity, react_veto_cut=react_veto_cut)
+    if L <= local_win or global_source == "none":
+        return local
+
+    sep = np.abs(np.subtract.outer(np.arange(L), np.arange(L))) > long_sep
+
+    if global_source == "matrix":
+        if global_matrix is None:
+            print("[dual-stage] global_source='matrix' but no matrix supplied; local-only.")
+            return local
+        glob = np.asarray(global_matrix, dtype=np.float32)
+    else:  # 'rope'
+        gwin = min(global_win, RINALMO_SSHEAD_MAXLEN, L)
+        gstep = max(1, int(round(gwin * (1.0 - global_ovl))))
+        rm = rope_method if rope_method is not None else (RINALMO_ROPE_METHOD if RINALMO_ROPE_METHOD != "none" else "ntk")
+        rf = rope_factor if rope_factor is not None else (
+            RINALMO_ROPE_FACTOR if RINALMO_ROPE_FACTOR > 1.0 else max(2.0, gwin / 1024.0))
+        applied = False
+        try:
+            if rm and rm != "none":
+                configure_rinalmo_rope(model, rm, rf)
+                applied = True
+            glob = _rinalmo_windowed_map(model, tokenizer, seq, device, gwin, gstep,
+                                         crop=crop, reactivity=reactivity, react_veto_cut=react_veto_cut)
+        finally:
+            if applied:
+                reset_rinalmo_rope(model)
+
+    fused = local.copy()
+    fused[sep] = glob[sep]
+    return fused
+
+
 class shapeMAP:
     def __init__(self,fIN):
         self.seq    = []
@@ -224,6 +557,14 @@ def main():
         initialStructure = generateAndRunFold_rnastructure(args.mapObj, args.DMS, args.allConstraints, dsConstraint, args.foldWindowSize,
                                           args.foldStepSize, args.safeName, args.SHAPEslope, args.SHAPEintercept, args.np,
                                           args.maxPairingDist)
+    elif args.engine == 'rinalmo':
+        # LLM-native, evidence-aware fold. Fold ONCE on the partition step's
+        # ALREADY-MERGED, reactivity-modulated dot plot (partitionPairing) -- no
+        # per-window re-fold, no consensus vote. The 99%-confident partition
+        # pairs (dsConstraint) are force-included so they survive binarization.
+        # Must NOT fall through to the broken EternaFold generateAndRunFold.
+        initialStructure = generateAndRunFold_rinalmo(args.mapObj, partitionPairing, dsConstraint,
+                                          args.safeName, device=args.device)
     else:
         initialStructure = generateAndRunFold(args.mapObj, args.DMS, args.allConstraints, dsConstraint, args.foldWindowSize,
                                           args.foldStepSize, args.safeName, args.SHAPEslope, args.SHAPEintercept, args.np,
@@ -614,7 +955,7 @@ def _contrafoldCmd(fname, eternafoldParams, kappa, tail, constraints=False):
     string is identical to the previously hardcoded command."""
     kappaArg = " --kappa {0}".format(kappa) if kappa is not None else ""
     if constraints:
-        return ("contrafold predict {0}.bpp2seq --constraints{1} "
+        return ("contrafold predict {0}.bpp2seq --constraints --numdatasources 1{1} "
                 "--params {2} {3}").format(fname, kappaArg, eternafoldParams, tail)
     else:
         return ("contrafold predict {0}.bpp2seq --evidence --numdatasources 1{1} "
@@ -781,7 +1122,7 @@ def generateAndRunPartition(mapObj, usedms, constraints, windowSize, stepSize, p
 
 
 def generateAndRunPartition_rinalmo(mapObj, prefix, nprocs, device="cuda"):
-    print('Using RiNALMo (650M) RNA Language Model for partition function\n')
+    print('Using RiNALMo-giga-ss (secondary-structure head) for partition function\n')
 
     dirname = "partition_" + prefix
     _freshDir(dirname)
@@ -792,24 +1133,42 @@ def generateAndRunPartition_rinalmo(mapObj, prefix, nprocs, device="cuda"):
     print("Expected length of the sequence:", rnaLength)
 
     try:
-        import torch
-        import multimolecule
-        from transformers import AutoModelForMaskedLM, AutoTokenizer
+        tokenizer, model = _load_rinalmo_ss(device)
     except ImportError:
-        print("[ERROR] PyTorch, Transformers, and MultiMolecule are required for RiNALMo.")
+        print("[ERROR] PyTorch and MultiMolecule are required for RiNALMo.")
         sys.exit(1)
-
-    print("Loading multimolecule/rinalmo-giga model on {0} in bfloat16...".format(device))
-    model_name = "multimolecule/rinalmo-giga"
-    tokenizer = AutoTokenizer.from_pretrained(model_name)
-    model = AutoModelForMaskedLM.from_pretrained(
-        model_name,
-        torch_dtype=torch.bfloat16
-    ).to(device)
-    model.eval()
 
     windowSize = 150
     stepSize = 30
+
+    # Molecule-wide 80th-percentile accessibility cutoff for the A/C hard veto,
+    # computed ONCE so the cutoff is identical across all windows.
+    react_veto_cut = _ac_react_veto_cut(mapObj.seq, mapObj.shape, pct=80.0)
+    print("A/C reactivity 80th-percentile veto cutoff: {0}".format(react_veto_cut))
+
+    # --- Dual-stage local+global coarse-to-fine decode (Step 2, opt-in) ----------
+    # Builds ONE fused full-length map (local short-span + global long-range) and
+    # writes it as a single 1..L dot plot; mainAssemble returns a single .dp untrimmed.
+    if RINALMO_DUALSTAGE:
+        print("[rinalmo] dual-stage: local win={0}/ovl{1} + global '{2}' win={3}, long-range |i-j|>{4}".format(
+            RINALMO_LOCAL_WIN, RINALMO_LOCAL_OVL, RINALMO_GLOBAL_SOURCE, RINALMO_GLOBAL_WIN, RINALMO_LONGRANGE_SEP))
+        seq_str = "".join(mapObj.seq)
+        fused = _rinalmo_dual_stage_map(model, tokenizer, seq_str, device,
+                                        reactivity=mapObj.shape, react_veto_cut=react_veto_cut)
+        dp_filepath = os.path.join(dirname, "{0}_1_{1}.dp".format(prefix, rnaLength))
+        with open(dp_filepath, 'w') as f:
+            f.write("{0}\n".format(rnaLength))
+            f.write("i\tj\t-log10(Probability)\n")
+            for i in range(rnaLength):
+                row = fused[i]
+                for j in range(i + 1, rnaLength):
+                    prob = row[j]
+                    if prob > 1e-6:
+                        f.write("{0}\t{1}\t{2:.5f}\n".format(i + 1, j + 1, -math.log10(prob)))
+        dpObject = mainAssemble(dirname, trim=0, mergeMode="mean_present")
+        print("dpObject length initialized to:", getattr(dpObject, 'length', "No length attribute found"))
+        assert dpObject.length is not None, "dpObject length should not be None"
+        return dpObject
 
     if rnaLength - windowSize < 0:
         windows = [(1, rnaLength)]
@@ -826,34 +1185,23 @@ def generateAndRunPartition_rinalmo(mapObj, prefix, nprocs, device="cuda"):
             cut_j = rnaLength
             windows.append((cut_i, cut_j))
 
-    has_bos_eos = tokenizer.bos_token_id is not None
-    start_idx = 1 if has_bos_eos else 0
-
     for cut_i, cut_j in windows:
         fname = "{0}_{1}_{2}".format(prefix, cut_i, cut_j)
         dp_filepath = os.path.join(dirname, fname + ".dp")
         win_seq = "".join(mapObj.seq[cut_i-1:cut_j])
         win_len = len(win_seq)
+        # per-window reactivity slice (SHAPE/DMS) for the evidence-aware step.
+        win_react = mapObj.shape[cut_i-1:cut_j]
 
         print("Evaluating window {0}-{1}: {2}...".format(cut_i, cut_j, win_seq[:10]))
 
-        tokens = tokenizer(win_seq, return_tensors="pt")
-        input_ids = tokens["input_ids"].to(device)
-
-        with torch.no_grad():
-            outputs = model(input_ids, output_attentions=True)
-            attentions = outputs.attentions
-
-        layers_att = [layer[0].to(torch.float32).cpu().numpy() for layer in attentions]
-        avg_layers = np.mean(layers_att, axis=0)
-        avg_heads = np.mean(avg_layers, axis=0)
-
-        end_idx = start_idx + win_len
-        contact_map = avg_heads[start_idx:end_idx, start_idx:end_idx]
-        contact_map = (contact_map + contact_map.T) / 2.0
-
-        if contact_map.max() > 0:
-            contact_map = contact_map / contact_map.max()
+        # Evidence-aware base-pair probabilities from the trained SS head.
+        # NOTE: postprocess already returns calibrated [0,1] probabilities, so we
+        # do NOT renormalize by max (that would destroy calibration / corrupt
+        # calcShannon). Write the raw modulated probabilities.
+        contact_map = _rinalmo_ss_contactmap(model, tokenizer, win_seq, device,
+                                             reactivity=win_react,
+                                             react_veto_cut=react_veto_cut)
 
         with open(dp_filepath, 'w') as f:
             f.write("{0}\n".format(win_len))
@@ -865,8 +1213,16 @@ def generateAndRunPartition_rinalmo(mapObj, prefix, nprocs, device="cuda"):
                         log_prob = -math.log10(prob)
                         f.write("{0}\t{1}\t{2:.5f}\n".format(i + 1, j + 1, log_prob))
 
-    # Assemble using mainAssemble. Since windowSize is 150 and stepSize is 30, we trim by 30.
-    dpObject = mainAssemble(dirname, trim=30)
+    # Assemble using mainAssemble. Since windowSize is 150 and stepSize is 30, we
+    # trim by 30. mergeMode="mean_present": merge overlapping-window pair
+    # probabilities by averaging over the windows where the pair ACTUALLY APPEARS
+    # (not full window coverage). The default "coverage" division dilutes the
+    # SS-head's calibrated, sparse signal -- it divides each pair's summed
+    # probability by every window spanning both endpoints, including the (many)
+    # windows where the model scored the pair ~0 and never wrote it -- which
+    # artificially crushed recall. This mode is SCOPED to the LLM engine only;
+    # the eternafold/rnastructure paths keep the byte-identical default.
+    dpObject = mainAssemble(dirname, trim=30, mergeMode="mean_present")
     print("dpObject length initialized to:", getattr(dpObject, 'length', "No length attribute found"))
     assert dpObject.length is not None, "dpObject length should not be None"
 
@@ -923,6 +1279,72 @@ def generateAndRunFold_rnastructure(mapObj, usedms, constraints, dsConstraints, 
     pairs = MasterModel_findOverlapPairs(targetFolderRNAs, baseCount)
     masterModelStructure = CT()
     masterModelStructure.pair2CT(pairs, targetRNA.seq, 'ConsensusModel')
+    return masterModelStructure
+
+
+def generateAndRunFold_rinalmo(mapObj, partitionPairing, dsConstraints,
+                               prefix, device="cuda", tau=RINALMO_TAU):
+    """LLM-native, evidence-aware FOLD step for the rinalmo engine.
+
+    Replaces the broken CONTRAfold/EternaFold fall-through. Folds ONCE on the
+    partition step's ALREADY-MERGED, reactivity-modulated dot plot
+    (``partitionPairing``): a single GLOBAL greedy max-probability,
+    one-partner-per-base matching over the whole molecule. This avoids the
+    per-window re-fold + >50% MasterModel consensus vote, which double-attenuated
+    the calibrated, sparse signal.
+
+    The dot plot stores ``-log10(p)``; candidate pairs ``(p, i, j)`` (1-based,
+    global) are taken for ``p >= tau`` and ``|i-j| >= 4`` (min loop length 3).
+    The 99%-confident partition pairs (``dsConstraints``) are force-included
+    first so they survive the binarization. No model re-run, no reactivity
+    re-application (the veto/penalty already propagated into the merged dot plot
+    during partition).
+    """
+    print('Using RiNALMo-giga-ss (LLM-native, evidence-aware) single-pass global fold\n')
+
+    # 1) Force-include the 99%-confident partition pairs (global 1-based) first.
+    used = {}
+    pairs = []
+    if dsConstraints:
+        for u, v in zip(dsConstraints.get(0, []), dsConstraints.get(1, [])):
+            u, v = int(u), int(v)
+            i, j = min(u, v), max(u, v)
+            if abs(i - j) < 4:
+                continue
+            if used.get(i) or used.get(j):
+                continue
+            used[i] = True
+            used[j] = True
+            pairs.append((i, j))
+
+    # 2) Build the global candidate list from the merged dot plot. The dp stores
+    #    -log10(p); convert back to p and keep p >= tau, |i-j| >= 4.
+    dp = partitionPairing.dp
+    n = len(dp['i'])
+    candidates = []
+    for k in range(n):
+        i = int(dp['i'][k])
+        j = int(dp['j'][k])
+        if abs(i - j) < 4:
+            continue
+        p = 10.0 ** (-float(dp['logBP'][k]))
+        if p >= tau:
+            candidates.append((p, min(i, j), max(i, j)))
+
+    # 3) ONE global greedy max-probability one-partner-per-base matching.
+    candidates.sort(reverse=True)
+    for p, i, j in candidates:
+        if used.get(i) or used.get(j):
+            continue
+        used[i] = True
+        used[j] = True
+        pairs.append((i, j))
+
+    print("Global fold: {0} candidate pairs at tau={1} -> {2} final pairs".format(
+        len(candidates), tau, len(pairs)))
+
+    masterModelStructure = CT()
+    masterModelStructure.pair2CT(pairs, "".join(mapObj.seq), 'ConsensusModel')
     return masterModelStructure
 
 
@@ -1408,7 +1830,7 @@ def genFiles(mapObj, ssConstraints, dsConstraints, ntStart, ntEnd, fName):
     create_bpp2seq(mapObj, ntStart, ntEnd, fName + ".bpp2seq", ssConstraints=renumSS, dsConstraints=renumDS)
     
 
-def mainAssemble(folderPath, trim=300):
+def mainAssemble(folderPath, trim=300, mergeMode="coverage"):
     print("Assembling dotPlot objects from folder:", folderPath)
 
     targetDP = {}
@@ -1483,14 +1905,30 @@ def mainAssemble(folderPath, trim=300):
 
     print("Coverage details:", coverage)
     
-    finalDP = concatonateDP(finalDP, coverage)
+    finalDP = concatonateDP(finalDP, coverage, mergeMode=mergeMode)
     print("Assembly complete. Final coverage reported.")
     return finalDP
 
 
-def concatonateDP(dpObj, coverage):
+def concatonateDP(dpObj, coverage, mergeMode="coverage"):
     """
-    merges duplicate entries in a dp file by averaging
+    merges duplicate entries in a dp file across overlapping windows.
+
+    ``mergeMode`` selects HOW a pair's probability is combined across the windows
+    that touch it. The DEFAULT ("coverage") is the historical behavior and is
+    kept byte-identical -- the eternafold and rnastructure engines depend on it
+    to reproduce their committed goldens, so it must never change:
+      * "coverage"     : sum(prob) / (#windows whose span covers BOTH endpoints).
+                         This divides by full window COVERAGE, including windows
+                         where the model scored the pair ~0, diluting a sparse,
+                         calibrated signal. Default -- do not touch.
+      * "mean_present" : sum(prob) / (#windows where the pair actually APPEARS in
+                         the dot plot). Used ONLY by the rinalmo (LLM) engine,
+                         whose SS-head probabilities are already calibrated and
+                         fire in only a few windows; dividing by full coverage
+                         crushes real pairs. (A "max" variant -- max over present
+                         windows -- recovers a similar pair count; mean_present is
+                         the more principled choice.)
     """
     def calcCoverage(i, j, coverage):
         # Count how many windows actually cover BOTH ends of the pair. The old
@@ -1518,32 +1956,43 @@ def concatonateDP(dpObj, coverage):
         'prob': probs
     })
     
-    print("merging dotplots via pandas groupby...")
-    # group by and sum probabilities
-    grouped = df.groupby(['i', 'j'])['prob'].sum().reset_index()
-    
+    print("merging dotplots via pandas groupby (mergeMode={0})...".format(mergeMode))
+    # group by and sum probabilities (also keep the count of PRESENT windows --
+    # i.e. how many window dot plots actually listed this pair -- for mean_present).
+    agg = df.groupby(['i', 'j'])['prob'].agg(['sum', 'count']).reset_index()
+
     # sort by i, then j for consistency
-    grouped = grouped.sort_values(by=['i', 'j']).reset_index(drop=True)
-    
+    grouped = agg.sort_values(by=['i', 'j']).reset_index(drop=True)
+
     fullSize = len(grouped)
     outObj        = dotPlot()
     outObj.length = dpObj.length
     outObj.name   = dpObj.name
-    
+
     outObj.dp['i'] = grouped['i'].values.astype(float)
     outObj.dp['j'] = grouped['j'].values.astype(float)
-    
-    # Calculate coverage
+
+    # Calculate full-window coverage (kept for both modes so the coverage column
+    # is populated identically to before for the default path).
     coverages = np.array([calcCoverage(int(i), int(j), coverage) for i, j in zip(outObj.dp['i'], outObj.dp['j'])])
     outObj.dp['coverage'] = coverages.astype(float)
-    
-    # Average the probabilities using calculated coverages
-    avg_probs = grouped['prob'].values / np.where(coverages > 0, coverages, 1.0)
+
+    if mergeMode == "mean_present":
+        # LLM path: average over the windows where the pair ACTUALLY APPEARS, not
+        # over full window coverage. Calibrated, sparse probabilities are no
+        # longer diluted by windows that scored the pair ~0 (and never wrote it).
+        present = grouped['count'].values.astype(float)
+        avg_probs = grouped['sum'].values / np.where(present > 0, present, 1.0)
+    else:
+        # DEFAULT ("coverage") -- historical, byte-identical behavior. Eternafold
+        # and rnastructure goldens depend on this exact division.
+        avg_probs = grouped['sum'].values / np.where(coverages > 0, coverages, 1.0)
+
     avg_probs = np.clip(avg_probs, 1e-10, 1.0)
-    
+
     outObj.dp['logBP'] = -np.log10(avg_probs)
     print("DONE!")
-    
+
     return outObj
     
 
