@@ -73,3 +73,34 @@ Full Sequence + SHAPE Data
 1. **Cached Global Physics Pass**: Generate full-length base-pair probabilities using SuperFold/EternaFold with experimental SHAPE constraints.
 2. **Local Neural Passes**: Run DGRNA (or any RNA language model) out-of-the-box on overlapping 320 nt windows.
 3. **Global Assembly & Masking**: Assemble overlapping windows into a full-length contact map while using the global out-of-window partner vector ($R_{\text{out}}$) to suppress false local pairs inside tiles.
+
+---
+
+## 5. Next-Gen Architecture Upgrades for DGRNA
+
+By discovering that **DGRNA excels at local micro-precision (0–320 nt)** while **SuperFold/EternaFold excels at global macro-contacts (>320 nt)**, we can design specialized auxiliary heads and fine-tuning losses tailored directly to DGRNA's strengths:
+
+### 3 Promising Next-Gen Architecture Upgrades:
+
+1. **Dual-Route Auxiliary Head (`Local Micro-Head` + `Global Macro-Head`)**:
+   * **Local Micro-Head**: Focuses 100% of its parameters on local secondary structure elements (hairpins, internal loops, bulges, and tight pseudoknots within 320 nt).
+   * **Global Macro-Head**: Reads the cached full-length SuperFold/EternaFold BPP matrix to handle multi-domain helix packing across 1,000+ nt.
+
+2. **Distance-Aware Penalty Loss ($\mathcal{L}_{\text{dist}}$)**:
+   * During LoRA fine-tuning, add a loss term that penalizes DGRNA if it tries to form a local base pair $(i, j)$ when the global SHAPE data shows that position $i$ or $j$ is already bound to a long-range partner 800 letters away!
+   $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{BCE}} + \gamma \cdot \mathcal{L}_{\text{out-of-window-penalty}}$$
+
+3. **Probing-Reactivity Auxiliary Decoder**:
+   * Add a 1D auxiliary prediction head that predicts wet-lab SHAPE reactivity directly from DGRNA's hidden states, forcing the Mamba2 backbone to internalize chemical reactivity rules!
+
+---
+
+## 6. Dataset Strategy & Fine-Tuning Workflow
+
+Based on the field-wide RNA dataset audit:
+
+### 3-Stage Fine-Tuning Workflow:
+1. **Stage 1 (SHAPE Pre-Training)**: Train `train_shape_predictor.py` on Ribonanza (~2.1M sequences) to learn general sequence-to-reactivity mappings.
+2. **Stage 2 (Tiled Hybrid Fine-Tuning)**: Train `train_dgrna_shape_gated_tiled.py` on `split_60_30_10_thr0.2.json` (28,370 clan-decontaminated sequences from bpRNA-1m(90) + ArchiveII) using 320 nt sliding tiles, global physics matrix slicing, and pseudo-SHAPE reactivities.
+3. **Stage 3 (Strict Zero-Leakage Benchmark)**: Evaluate exclusively on the unseen 8-molecule RME benchmark suite and ShapeKnots 24-triple set.
+
