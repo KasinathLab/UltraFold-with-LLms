@@ -1,0 +1,252 @@
+{
+  "total_examined": 29070,
+  "clean_kept": 604,
+  "leaked_discarded": 28466,
+  "reasons_summary": {
+    "SEQUENCE_SIMILARITY_LEAK": 28366,
+    "SEQUENCE_TOO_SHORT": 98,
+    "RFAM_FAMILY_LEAK": 2
+  },
+  "sample_leaked_records": [
+    {
+      "id": "bpRNA_RFAM_1",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=29.41%, local=29.41%)"
+      ],
+      "max_identity": 0.29411764705882354,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_4",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=32.03%, local=32.03%)"
+      ],
+      "max_identity": 0.3202614379084967,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_7",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=36.60%, local=40.58%)"
+      ],
+      "max_identity": 0.3660130718954248,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_8",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_GLYCFN, global=31.31%, local=35.63%)"
+      ],
+      "max_identity": 0.31313131313131315,
+      "matched_target": "RME_GLYCFN"
+    },
+    {
+      "id": "bpRNA_RFAM_10",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=28.76%, local=29.14%)"
+      ],
+      "max_identity": 0.2875816993464052,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_11",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=28.76%, local=44.00%)"
+      ],
+      "max_identity": 0.2875816993464052,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_15",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=37.91%, local=38.16%)"
+      ],
+      "max_identity": 0.3790849673202614,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_16",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=22.88%, local=23.49%)"
+      ],
+      "max_identity": 0.22875816993464052,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_17",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=45.75%, local=45.75%)"
+      ],
+      "max_identity": 0.45751633986928103,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_19",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=37.25%, local=40.14%)"
+      ],
+      "max_identity": 0.37254901960784315,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_20",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=37.91%, local=40.85%)"
+      ],
+      "max_identity": 0.3790849673202614,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_21",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=36.60%, local=37.58%)"
+      ],
+      "max_identity": 0.3660130718954248,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_22",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=27.45%, local=28.00%)"
+      ],
+      "max_identity": 0.27450980392156865,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_23",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=28.10%, local=28.67%)"
+      ],
+      "max_identity": 0.28104575163398693,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_24",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=30.07%, local=30.67%)"
+      ],
+      "max_identity": 0.3006535947712418,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_25",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=29.41%, local=30.00%)"
+      ],
+      "max_identity": 0.29411764705882354,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_26",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=41.18%, local=41.72%)"
+      ],
+      "max_identity": 0.4117647058823529,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_27",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=26.80%, local=26.80%)"
+      ],
+      "max_identity": 0.2679738562091503,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_28",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=39.22%, local=39.22%)"
+      ],
+      "max_identity": 0.39215686274509803,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_29",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=26.80%, local=28.28%)"
+      ],
+      "max_identity": 0.2679738562091503,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_30",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=42.48%, local=55.08%)"
+      ],
+      "max_identity": 0.42483660130718953,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_32",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=32.68%, local=32.68%)"
+      ],
+      "max_identity": 0.32679738562091504,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_33",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=34.64%, local=37.32%)"
+      ],
+      "max_identity": 0.3464052287581699,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_34",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=33.99%, local=34.21%)"
+      ],
+      "max_identity": 0.33986928104575165,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_35",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=33.99%, local=36.62%)"
+      ],
+      "max_identity": 0.33986928104575165,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_36",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=37.25%, local=40.14%)"
+      ],
+      "max_identity": 0.37254901960784315,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_38",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=37.91%, local=38.93%)"
+      ],
+      "max_identity": 0.3790849673202614,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_39",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=27.45%, local=28.77%)"
+      ],
+      "max_identity": 0.27450980392156865,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_40",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=37.91%, local=40.85%)"
+      ],
+      "max_identity": 0.3790849673202614,
+      "matched_target": "RME_ASH1-E1"
+    },
+    {
+      "id": "bpRNA_RFAM_43",
+      "reasons": [
+        "SEQUENCE_SIMILARITY_LEAK (RME_ASH1-E1, global=30.72%, local=30.72%)"
+      ],
+      "max_identity": 0.30718954248366015,
+      "matched_target": "RME_ASH1-E1"
+    }
+  ]
+}

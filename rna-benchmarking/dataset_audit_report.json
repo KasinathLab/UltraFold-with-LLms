@@ -1,0 +1,192 @@
+{
+  "dataset_audited": "long_rnas_clean_with_shape.json",
+  "total_records": 256,
+  "kept_count": 0,
+  "discarded_count": 256,
+  "discard_reasons_summary": {
+    "LEAK_TO_TEST_SET": 256,
+    "SECONDARY_STRUCTURE_MISSING": 256
+  },
+  "discarded_records_sample": [
+    {
+      "id": "bpRNA_RFAM_43131",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_RPS28B, identity=100.00%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 1.0,
+      "matched_test": "RME_RPS28B"
+    },
+    {
+      "id": "bpRNA_RFAM_43167",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_ASH1-E2A, identity=99.16%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.9915966386554622,
+      "matched_test": "RME_ASH1-E2A"
+    },
+    {
+      "id": "bpRNA_RFAM_43130",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_ASH1-E2A, identity=90.76%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.907563025210084,
+      "matched_test": "RME_ASH1-E2A"
+    },
+    {
+      "id": "bpRNA_RFAM_43147",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_CIDGMP, identity=92.59%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.9259259259259259,
+      "matched_test": "RME_CIDGMP"
+    },
+    {
+      "id": "bpRNA_RFAM_43112",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_RPS28B, identity=100.00%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 1.0,
+      "matched_test": "RME_RPS28B"
+    },
+    {
+      "id": "bpRNA_RFAM_43161",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_RPS28B, identity=96.23%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.9622641509433962,
+      "matched_test": "RME_RPS28B"
+    },
+    {
+      "id": "bpRNA_RFAM_43146",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_RPS28B, identity=96.23%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.9622641509433962,
+      "matched_test": "RME_RPS28B"
+    },
+    {
+      "id": "bpRNA_RFAM_43124",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_CIDGMP, identity=90.37%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.9037037037037037,
+      "matched_test": "RME_CIDGMP"
+    },
+    {
+      "id": "bpRNA_RFAM_43152",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_RPS28B, identity=98.11%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.9811320754716981,
+      "matched_test": "RME_RPS28B"
+    },
+    {
+      "id": "bpRNA_RFAM_43144",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_RPS28B, identity=100.00%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 1.0,
+      "matched_test": "RME_RPS28B"
+    },
+    {
+      "id": "bpRNA_RFAM_43111",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_RPS28B, identity=100.00%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 1.0,
+      "matched_test": "RME_RPS28B"
+    },
+    {
+      "id": "bpRNA_RFAM_43153",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_HCV_domain2, identity=90.53%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.9052631578947369,
+      "matched_test": "RME_HCV_domain2"
+    },
+    {
+      "id": "bpRNA_RFAM_43097",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_RPS28B, identity=100.00%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 1.0,
+      "matched_test": "RME_RPS28B"
+    },
+    {
+      "id": "bpRNA_RFAM_43163",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_GLYCFN, identity=92.42%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.9242424242424242,
+      "matched_test": "RME_GLYCFN"
+    },
+    {
+      "id": "bpRNA_RFAM_43156",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_ASH1-E2A, identity=92.44%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.9243697478991597,
+      "matched_test": "RME_ASH1-E2A"
+    },
+    {
+      "id": "bpRNA_RFAM_43158",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_RPS28B, identity=100.00%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 1.0,
+      "matched_test": "RME_RPS28B"
+    },
+    {
+      "id": "bpRNA_RFAM_43143",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_HCV_domain2, identity=92.63%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.9263157894736842,
+      "matched_test": "RME_HCV_domain2"
+    },
+    {
+      "id": "bpRNA_RFAM_42845",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_RPS28B, identity=75.47%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.7547169811320755,
+      "matched_test": "RME_RPS28B"
+    },
+    {
+      "id": "bpRNA_RFAM_43145",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_RPS28B, identity=100.00%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 1.0,
+      "matched_test": "RME_RPS28B"
+    },
+    {
+      "id": "bpRNA_RFAM_42955",
+      "reasons": [
+        "LEAK_TO_TEST_SET (RME_RPS28B, identity=98.11%)",
+        "SECONDARY_STRUCTURE_MISSING"
+      ],
+      "max_test_identity": 0.9811320754716981,
+      "matched_test": "RME_RPS28B"
+    }
+  ]
+}
