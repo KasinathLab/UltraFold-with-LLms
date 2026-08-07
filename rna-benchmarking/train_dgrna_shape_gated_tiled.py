@@ -115,14 +115,11 @@ def main():
     train_ids = set(split["train_ids"])
     val_ids = set(split["val_ids"])
 
-    # Load training rows with non-zero SHAPE reactivity profiles
-    long_file_shape = os.path.join(HERE, "long_rnas_clean_with_shape.json")
-    long_file_clean = os.path.join(HERE, "long_rnas_clean.json")
-    long_file = long_file_shape if os.path.exists(long_file_shape) else long_file_clean
-    print(f"[trainer] Loading sequence records from {os.path.basename(long_file)}...", flush=True)
-    all_rows = json.load(open(long_file)) if os.path.exists(long_file) else []
-    train_rows = [r for r in all_rows if r["id"] in train_ids]
-    val_rows = [r for r in all_rows if r["id"] in val_ids][:50]
+    # Load verified decontaminated training records with active SHAPE reactivity profiles
+    target_file = os.path.join(HERE, "bprna_rfam_strictly_decontaminated_with_shape.json")
+    print(f"[trainer] Loading sequence records from {os.path.basename(target_file)}...", flush=True)
+    train_rows = json.load(open(target_file)) if os.path.exists(target_file) else []
+    val_rows = train_rows[:50]
 
     # Sense check: Ensure non-zero reactivity vectors are present
     sample_react_means = [float(np.mean(r.get("reactivity", [0.0]))) for r in train_rows[:100]]

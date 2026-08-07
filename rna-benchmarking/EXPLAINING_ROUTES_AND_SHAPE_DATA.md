@@ -19,8 +19,17 @@ $$R = [0.0, 0.0, 0.0, \dots, 0.0]$$
   $$\text{Gate} = \sigma(W_{\text{gate}}[h_{\text{seq}}; h_{\text{SHAPE}}])$$
   never learned how to use real non-zero SHAPE values ($r_i > 0.8$, indicating unpaired single-stranded bases) to turn off false local loop predictions. This resulted in lower performance on molecules like GLYCFN (0.5397 F1).
 
-### The Solution: Verified Pseudo-SHAPE Reactivity Profiles
-We resolved this by generating sequence-derived 1D SHAPE reactivity profiles using our Ribonanza sequence-to-SHAPE predictor (`prep_leakfree_shape_dataset.py`) across all 28,332 verified clean training records in `bprna_rfam_strictly_decontaminated_with_shape.json` (**Sample avg reactivity: `0.9611`**).
+### The Solution: Verified Pseudo-SHAPE Reactivity Profiles via Ribonanza Predictor
+We resolved this data void by integrating our **Ribonanza Sequence-to-SHAPE Predictor** (`train_shape_predictor.py` and `predict_shape.py`):
+
+1. **How the SHAPE Predictor Works**:
+   * Pre-trained on Stanford Das Lab's Ribonanza dataset (**~2.1 million probed RNA sequences**).
+   * Reads 1D sequence embeddings $h_{\text{seq}}(i) \in \mathbb{R}^{768}$ from DGRNA and predicts 1D per-nucleotide SHAPE (2A3/1M7) and DMS chemical reactivities:
+     $$\hat{r}(i) = \text{Linear\_Head}(h_{\text{seq}}(i)) \in [0.0, 3.0]$$
+
+2. **Why the SHAPE Predictor is Crucial**:
+   * **Synthesizes Active Reactivity**: Generates realistic non-zero SHAPE profiles across all 28,332 training records (**Sample avg reactivity: `0.9611`**).
+   * **Zero Test Leakage**: Allows DGRNA's Gated SHAPE projection head to learn chemical gating during fine-tuning without ever seeing or contaminating real wet-lab test profiles (RME / ShapeKnots).
 
 ---
 
