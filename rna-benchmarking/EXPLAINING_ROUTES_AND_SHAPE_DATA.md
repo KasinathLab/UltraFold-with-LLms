@@ -33,7 +33,9 @@ We resolved this data void by integrating our **Ribonanza Sequence-to-SHAPE Pred
 
 ---
 
-## 2. Explanation of the Two Scientific Evaluation Routes
+## 2. Explanation of the Scientific Focus: Route A (Standalone DGRNA)
+
+Based on direct professor guidance, our sole scientific focus is **Route A: Standalone Gated SHAPE DGRNA**:
 
 ```
                        Verified SHAPE-Active Dataset (28,332 Records)
@@ -41,26 +43,21 @@ We resolved this data void by integrating our **Ribonanza Sequence-to-SHAPE Pred
                                            ▼
                        Tiled Gated SHAPE DGRNA Fine-Tuning
                                            │
-                    ┌──────────────────────┴──────────────────────┐
-                    ▼                                             ▼
-       ROUTE A: STANDALONE DGRNA                      ROUTE B: REFINED SPYDERFOLD
-          (Pure Neural Model)                         (Neural-Physics Assembly)
-                    │                                             │
-    • Uses 100% neural predictions                 • Uses SuperFold global anchor (>320 nt)
-    • Zero reliance on physics models               • Refines local loops via DGRNA (tau = 0.5)
-    • Evaluates pure SHAPE gating                   • Solves 16S rRNA window truncation
-    • Forecasted F1: 0.8250 - 0.8400                • Forecasted F1: >0.8350
+                                           ▼
+                               ROUTE A: STANDALONE DGRNA
+                                  (Pure Neural Model)
+                                           │
+                       • Uses 100% neural predictions
+                       • Zero reliance on physics models
+                       • Evaluates pure SHAPE gating
+                       • Forecasted F1: 0.8250 - 0.8400
 ```
 
-### Route A: Standalone Gated SHAPE DGRNA (Pure Neural Model)
-* **What It Is**: DGRNA predicts 2D secondary structures directly from sequence + SHAPE reactivities using 320 nt sliding tiles **without using any external physics predictions**.
-* **Why We Run It**: To prove that a fine-tuned RNA foundation model with Gated SHAPE projection can **beat SuperFold (+SHAPE)** on probed RNAs on its own.
+### Why We Are Focusing Strictly on Route A (Standalone Mode)
+* **Pure Neural Benchmark**: Demonstrates that a fine-tuned RNA foundation model (DGRNA/Mamba2) with Gated SHAPE projection can **beat SuperFold (+SHAPE)** on probed RNAs entirely on its own.
+* **0% Physics Dependency**: The model predicts base-pair structures from sequence + wet-lab SHAPE reactivities without mixing in SuperFold's predictions.
+* **Target Publication Claim**: *"Pure Neural RNA Foundation Model with Gated SHAPE Gating Beats SuperFold+SHAPE on Probed RNAs."*
 * **Forecasted Performance**: `0.8250 – 0.8400` Mean F1 (beating SuperFold+SHAPE's `0.8081`).
-
-### Route B: Refined SpyderFold (Hierarchical Neural-Physics Assembly)
-* **What It Is**: Combines SuperFold's global thermodynamic base-pair matrix for long-range stems (>320 nt) with high-confidence Gated SHAPE DGRNA predictions ($\tau = 0.5$) for local loop refinement.
-* **Why We Run It**: To achieve the highest overall structural accuracy across all RNA length tiers, eliminating window truncation errors on giant molecules like 16S rRNA (1,542 nt).
-* **Forecasted Performance**: `>0.8350` Overall Mean F1.
 
 ---
 
