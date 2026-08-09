@@ -53,10 +53,10 @@ Based on direct professor guidance, our sole scientific focus is **Route A: Stan
                        • Forecasted F1: 0.8250 - 0.8400
 ```
 
-### Why We Are Focusing Strictly on Route A (Standalone Mode)
-* **Pure Neural Benchmark**: Demonstrates that a fine-tuned RNA foundation model (DGRNA/Mamba2) with Gated SHAPE projection can **beat SuperFold (+SHAPE)** on probed RNAs entirely on its own.
-* **0% Physics Dependency**: The model predicts base-pair structures from sequence + wet-lab SHAPE reactivities without mixing in SuperFold's predictions.
-* **Target Publication Claim**: *"Pure Neural RNA Foundation Model with Gated SHAPE Gating Beats SuperFold+SHAPE on Probed RNAs."*
+### Why We Are Focusing on Physics-Conditioned Gated SHAPE DGRNA
+* **Physics-Conditioned Feature Input**: The model feeds the full EternaFold/SuperFold Base-Pair Probability (BPP) matrix ($1$ channel) into the 2D ResNet probe head alongside DGRNA's 2D pair embeddings ($128$ channels).
+* **End-to-End Decision**: The 2D ResNet convolutional blocks learn directly from data how to weight sequence features, Gated SHAPE reactivities, and EternaFold physics energy maps to project the final output logit $z(i, j)$.
+* **Target Publication Claim**: *"Physics-Conditioned Gated SHAPE Foundation Model Beats SuperFold+SHAPE on Probed RNAs."*
 * **Forecasted Performance**: `0.8250 – 0.8400` Mean F1 (beating SuperFold+SHAPE's `0.8081`).
 
 ---
