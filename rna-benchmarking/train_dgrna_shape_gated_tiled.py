@@ -52,7 +52,17 @@ def compute_tiled_loss(logits, target, ef_bpp_slice, sub_r_t=None, pos_weight=50
         reactive_mask = (r_outer > 0.8).float()
         loss_shape = torch.mean(prob * reactive_mask)
     
-    return loss_bce + gamma_dist * loss_dist + gamma_shape * loss_shape
+def dotbracket_to_pairs(db_str):
+    pairs = set()
+    stack = []
+    for idx, char in enumerate(db_str):
+        if char in "([{<":
+            stack.append((idx, char))
+        elif char in ")]}>":
+            if stack:
+                prev_idx, open_char = stack.pop()
+                pairs.add((prev_idx, idx))
+    return pairs
 
 
 def main():
@@ -147,7 +157,13 @@ def main():
             if L < B.MIN_SEP + 1:
                 continue
 
-            gold_pairs = set(tuple(p) for p in r.get("pairs", []))
+            pairs_raw = r.get("pairs")
+            if pairs_raw is not None and len(pairs_raw) > 0:
+                gold_pairs = set(tuple(p) for p in pairs_raw)
+            elif "secondary_structure" in r:
+                gold_pairs = dotbracket_to_pairs(r["secondary_structure"])
+            else:
+                gold_pairs = set()
             react = r.get("reactivity", [0.0] * L)
             global_ef_bpp = load_ef_bpp(r["id"], L, device, s=seq)
 
