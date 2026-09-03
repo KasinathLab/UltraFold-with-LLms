@@ -1,0 +1,8 @@
+{
+  "total_shared_tensors": 146,
+  "all_exact_match": true,
+  "seed": 0,
+  "lora_tensors_count": 124,
+  "pair_head_shared_count": 21,
+  "foundation_embedding_count": 1
+}

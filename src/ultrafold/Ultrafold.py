@@ -947,7 +947,7 @@ UF_VERSION = "2.1.0"
 DEFAULT_ETERNAFOLD_PARAMS = '/opt/conda/envs/eternafold/lib/eternafold-lib/parameters/EternaFoldParams_PLUS_POTENTIALS.v1'
 
 
-def _contrafoldCmd(fname, eternafoldParams, kappa, tail, constraints=False):
+def _contrafoldCmd(input_file, eternafoldParams, kappa, tail, constraints=False, evidence=True):
     """A ``contrafold predict`` command with a configurable params path and an
     optional chemical-mapping weight (--kappa; contrafold's own default is 1.0).
     ``tail`` is the already-formatted command suffix (a redirect or
@@ -955,11 +955,26 @@ def _contrafoldCmd(fname, eternafoldParams, kappa, tail, constraints=False):
     string is identical to the previously hardcoded command."""
     kappaArg = " --kappa {0}".format(kappa) if kappa is not None else ""
     if constraints:
-        return ("contrafold predict {0}.bpp2seq --constraints --numdatasources 1{1} "
-                "--params {2} {3}").format(fname, kappaArg, eternafoldParams, tail)
+        return ("contrafold predict {0} --constraints --numdatasources 1{1} "
+                "--params {2} {3}").format(input_file, kappaArg, eternafoldParams, tail)
+    elif evidence:
+        return ("contrafold predict {0} --evidence --numdatasources 1{1} "
+                "--params {2} {3}").format(input_file, kappaArg, eternafoldParams, tail)
     else:
-        return ("contrafold predict {0}.bpp2seq --evidence --numdatasources 1{1} "
-                "--params {2} {3}").format(fname, kappaArg, eternafoldParams, tail)
+        return ("contrafold predict {0} --params {1} {2}").format(input_file, eternafoldParams, tail)
+
+
+def _has_valid_evidence(mapObj):
+    if not hasattr(mapObj, "shape") or mapObj.shape is None:
+        return False
+    for val in mapObj.shape:
+        try:
+            v = float(val)
+            if v > -500:
+                return True
+        except (ValueError, TypeError):
+            continue
+    return False
 
 
 def generateAndRunFold(mapObj, usedms, constraints, dsConstraints, windowSize, stepSize, prefix, shapeSlope, shapeIntercept, nprocs, maxDist, eternafoldParams=DEFAULT_ETERNAFOLD_PARAMS, kappa=None):
@@ -981,40 +996,42 @@ def generateAndRunFold(mapObj, usedms, constraints, dsConstraints, windowSize, s
     if dsConstraints and (len(dsConstraints.get(0, [])) > 0 or len(dsConstraints.get(1, [])) > 0):
         has_const = True
 
+    has_ev = _has_valid_evidence(mapObj)
+
+    def _queue_fold_job(cut_i, cut_j, fname):
+        genFiles(mapObj, constraints, dsConstraints, cut_i, cut_j, fname)
+        if has_ev or has_const:
+            input_file = "{0}.bpp2seq".format(fname)
+        else:
+            seq_seg = "".join(mapObj.seq[cut_i-1:cut_j])
+            with open("{0}.fasta".format(fname), "w") as f:
+                f.write(">{0}\n{1}\n".format(fname, seq_seg))
+            input_file = "{0}.fasta".format(fname)
+        foldCMD = _contrafoldCmd(input_file, eternafoldParams, kappa, "> {0}.db".format(fname), constraints=has_const, evidence=has_ev)
+        jobQueue1.append((foldCMD, "{0}.db".format(fname), "{0}.ct".format(fname)))
+
     debug_print("Initial RNA sequence processing", rna_length=rnaLength, window_size=windowSize, step_size=stepSize, has_constraints=has_const)
 
     if rnaLength - windowSize < 200:
         cut_i, cut_j = 1, rnaLength
         fname = "{0}/{1}_{2}_{3}".format(dirname, prefix, cut_i, cut_j)
-        genFiles(mapObj, constraints, dsConstraints, cut_i, cut_j, fname)
-
-        foldCMD = _contrafoldCmd(fname, eternafoldParams, kappa, "> {0}.db".format(fname), constraints=has_const)
-        jobQueue1.append((foldCMD, "{0}.db".format(fname), "{0}.ct".format(fname)))
+        _queue_fold_job(cut_i, cut_j, fname)
     else:
         for i in range(1, rnaLength - windowSize, stepSize):
             cut_i, cut_j = i, i + windowSize - 1
             fname = "{0}/{1}_{2}_{3}".format(dirname, prefix, cut_i, cut_j)
-            genFiles(mapObj, constraints, dsConstraints, cut_i, cut_j, fname)
-
-            foldCMD = _contrafoldCmd(fname, eternafoldParams, kappa, "> {0}.db".format(fname), constraints=has_const)
-            jobQueue1.append((foldCMD, "{0}.db".format(fname), "{0}.ct".format(fname)))
+            _queue_fold_job(cut_i, cut_j, fname)
             debug_print("Queued job for fold generation", file_name=fname, cut_range=(cut_i, cut_j))
 
         for i in [-100, -50, 50, 100]:
             cut5prime_j = windowSize + i
             fname = "{0}/{1}_{2}_{3}".format(dirname, prefix, 1, cut5prime_j)
-            genFiles(mapObj, constraints, dsConstraints, 1, cut5prime_j, fname)
-
-            foldCMD = _contrafoldCmd(fname, eternafoldParams, kappa, "> {0}.db".format(fname), constraints=has_const)
-            jobQueue1.append((foldCMD, "{0}.db".format(fname), "{0}.ct".format(fname)))
+            _queue_fold_job(1, cut5prime_j, fname)
             debug_print("Queued 5' end job for fold generation", file_name=fname, cut_range=(1, cut5prime_j))
 
             cut3prime_i = rnaLength - windowSize + i
             fname = "{0}/{1}_{2}_{3}".format(dirname, prefix, cut3prime_i, rnaLength)
-            genFiles(mapObj, constraints, dsConstraints, cut3prime_i, rnaLength, fname)
-
-            foldCMD = _contrafoldCmd(fname, eternafoldParams, kappa, "> {0}.db".format(fname), constraints=has_const)
-            jobQueue1.append((foldCMD, "{0}.db".format(fname), "{0}.ct".format(fname)))
+            _queue_fold_job(cut3prime_i, rnaLength, fname)
             debug_print("Queued 3' end job for fold generation", file_name=fname, cut_range=(cut3prime_i, rnaLength))
 
     # run the fold commands concurrently (each window is independent); honors --np
@@ -1056,20 +1073,24 @@ def generateAndRunPartition(mapObj, usedms, constraints, windowSize, stepSize, p
     print("Expected length of the sequence:", len(mapObj.seq))
 
     jobQueue1 = []
+    has_ev = _has_valid_evidence(mapObj)
 
     def addJobToQueue(cut_i, cut_j, fname):
         print("Processing segment from {} to {}".format(cut_i, cut_j))
-        create_bpp2seq(mapObj, cut_i, cut_j, "{0}.bpp2seq".format(fname))
+        if has_ev:
+            create_bpp2seq(mapObj, cut_i, cut_j, "{0}.bpp2seq".format(fname))
+            input_file = "{0}.bpp2seq".format(fname)
+        else:
+            seq_seg = "".join(mapObj.seq[cut_i-1:cut_j])
+            with open("{0}.fasta".format(fname), "w") as f:
+                f.write(">{0}\n{1}\n".format(fname, seq_seg))
+            input_file = "{0}.fasta".format(fname)
         print("Generated files for:", fname)
 
         output_bps_file = "{0}/{1}.bps".format(dirname, fname)
         cutoff_value = "0.000001"
 
-        # --evidence makes contrafold actually use the SHAPE/DMS reactivity column of the
-        # .bpp2seq file. Without it the partition posteriors (and therefore the merged dot
-        # plot, the 99% constraint pairs, and the Shannon-entropy/region analysis) are
-        # computed sequence-only. See issue #1.
-        foldCMD = _contrafoldCmd(fname, eternafoldParams, kappa, "--posteriors {0} {1}".format(cutoff_value, output_bps_file))
+        foldCMD = _contrafoldCmd(input_file, eternafoldParams, kappa, "--posteriors {0} {1}".format(cutoff_value, output_bps_file), evidence=has_ev)
         jobQueue1.append(foldCMD)
 
     if rnaLength - windowSize < 200:

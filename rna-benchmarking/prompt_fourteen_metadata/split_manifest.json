@@ -1,0 +1,56 @@
+{
+  "split_policy": "INTERNAL_DEV_LENGTH_STRATIFIED",
+  "family_clan_status": "NOT PROVEN FAMILY/CLAN DISJOINT",
+  "seed": 20260827,
+  "target_dev_fraction": 0.05,
+  "dataset_sha256": "3f7150b5594dd0e56481c581c6eef84aab7f3dd5221c0abd751a24906b55b899",
+  "total_eligible": 35124,
+  "train_count": 33367,
+  "dev_count": 1757,
+  "train_ids_sha256": "b650cba15975862eb3bbcca5fb9be20c65a46d233213c885d2b1491e227e16c2",
+  "dev_ids_sha256": "986e664e1412d0fcdce6cdd9e26053f89f9164a9591b221f3b171673028fcbba",
+  "length_bin_statistics": [
+    {
+      "length_bin": "<=100",
+      "total_count": 17929,
+      "train_count": 17033,
+      "dev_count": 896,
+      "dev_fraction": 0.05
+    },
+    {
+      "length_bin": "101-200",
+      "total_count": 14335,
+      "train_count": 13618,
+      "dev_count": 717,
+      "dev_fraction": 0.05
+    },
+    {
+      "length_bin": "201-400",
+      "total_count": 2456,
+      "train_count": 2333,
+      "dev_count": 123,
+      "dev_fraction": 0.0501
+    },
+    {
+      "length_bin": "401-800",
+      "total_count": 379,
+      "train_count": 360,
+      "dev_count": 19,
+      "dev_fraction": 0.0501
+    },
+    {
+      "length_bin": "801-1200",
+      "total_count": 14,
+      "train_count": 13,
+      "dev_count": 1,
+      "dev_fraction": 0.0714
+    },
+    {
+      "length_bin": "1201-1600",
+      "total_count": 11,
+      "train_count": 10,
+      "dev_count": 1,
+      "dev_fraction": 0.0909
+    }
+  ]
+}

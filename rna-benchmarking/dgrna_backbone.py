@@ -52,10 +52,10 @@ def _patch_runtime():
         tlib.wrap_triton = lambda fn: fn
 
 
-def load_dgrna(device="cuda"):
-    """Return (model, alphabet, hidden_size=768), cached per device. bf16 on CUDA."""
+def load_dgrna(device="cuda", fresh=False):
+    """Return (model, alphabet, hidden_size=768), cached per device unless fresh=True. bf16 on CUDA."""
     key = str(device)
-    if key in _CACHE:
+    if not fresh and key in _CACHE:
         return _CACHE[key]
     if not str(device).startswith("cuda"):
         raise RuntimeError("DGRNA requires CUDA (mamba-ssm triton kernels + flash-attn).")

@@ -1,0 +1,30 @@
+{
+  "prompt_number": "14",
+  "experiment_title": "Full Matched Run A vs Run B Training",
+  "timestamp_utc": "2026-08-27T11:22:00Z",
+  "gpu_device": "NVIDIA GeForce RTX 3090",
+  "run_output_dir": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/prompt fourteen/run_20260827_071151",
+  "verdict": {
+    "runA_completed": true,
+    "runB_completed": true,
+    "runA_best_epoch": 3,
+    "runB_best_epoch": 3,
+    "runA_best_internal_dev_f1": 0.7329880963056042,
+    "runB_best_internal_dev_f1": 0.9373508264151342,
+    "internal_dev_delta_B_minus_A": 0.20436273010953,
+    "runA_six_real_f1": 0.7433493654483296,
+    "runB_six_real_f1": 0.3504383945358965,
+    "six_real_delta_B_minus_A": -0.39291097091243316,
+    "shared_initialization_exact": true,
+    "train_dev_ids_exact_match": true,
+    "bpp_bytes_exact_match": true,
+    "training_order_exact_match": true,
+    "runA_reactivity_unchanged": true,
+    "runB_reactivity_updated": true,
+    "nonfinite_count_A": 0,
+    "nonfinite_count_B": 0,
+    "scientific_interpretation": "ORDINAL_PROXY_BENEFIT_SUPPORTED_IN_MATCHED_EXPERIMENT",
+    "next_recommended_phase": "HUMAN_REVIEW_FULL_AB_RESULTS",
+    "final_gate": "READY_TO_REVIEW_FULL_AB_RESULTS"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "selection_policy": "HIGHEST_INTERNAL_DEV_MACRO_F1_TIEBREAK_LOWER_LOSS",
+  "runA": {
+    "best_epoch": 3,
+    "dev_macro_f1": 0.7329880963056042,
+    "dev_loss": 0.10302566170219499,
+    "checkpoint_file": "epoch_3.pt",
+    "best_val_checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/prompt fourteen/run_20260827_071151/runA/best_val.pt",
+    "best_val_sha256": "eb493a76ce0f0d9c4d465dc562a148e2da26f76556a2b750b370b738739114d9"
+  },
+  "runB": {
+    "best_epoch": 3,
+    "dev_macro_f1": 0.9373508264151342,
+    "dev_loss": 0.02404068093518062,
+    "checkpoint_file": "epoch_3.pt",
+    "best_val_checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/prompt fourteen/run_20260827_071151/runB/best_val.pt",
+    "best_val_sha256": "05be19975cfdb3ba710b8e98e3203ebac018a777b0dfc8c9f2bb2e11c2f2b4a6"
+  },
+  "delta_internal_dev_f1_B_minus_A": 0.20436273010953
+}

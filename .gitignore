@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caching and virtual environments
+.venv/
+venv/
+ENV/
+env/
+.cache/
+
+# PyTorch / ML Checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Large Archives and Compressed Packages
+*.tar.gz
+*.zip
+*.tgz
+*.gz
+
+# Local logs
+*.log
