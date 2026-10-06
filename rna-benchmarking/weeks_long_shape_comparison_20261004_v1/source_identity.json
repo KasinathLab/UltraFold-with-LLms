@@ -1,0 +1,24 @@
+{
+  "source_panel": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/panel_all22.json",
+  "source_commit": "88b900844016717a71b6ec8e4f2d10d8888600ce",
+  "input_signal": "Measured published Weeks SHAPE",
+  "reference_usage": "Scoring only",
+  "RNAs": [
+    {
+      "id": "ecoli_23S",
+      "length": 2904
+    },
+    {
+      "id": "cdiff_16S",
+      "length": 1503
+    },
+    {
+      "id": "hvol_16S",
+      "length": 1474
+    },
+    {
+      "id": "ecoli_16S",
+      "length": 1542
+    }
+  ]
+}

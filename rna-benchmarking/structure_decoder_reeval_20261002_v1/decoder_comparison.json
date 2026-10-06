@@ -1,0 +1,122 @@
+[
+  {
+    "condition": "D1",
+    "historical_contact_macro_f1": 0.6438085523917996,
+    "fresh_contact_macro_f1_same_epoch3": 0.643852786130642,
+    "structure_macro_f1_same_epoch3": 0.7160857371569356,
+    "paired_decoder_delta": 0.07223295102629357,
+    "best_structure_epoch": 3,
+    "best_structure_macro_f1": 0.7160857371569356,
+    "fresh_minus_historical_contact": 4.423373884243631e-05
+  },
+  {
+    "condition": "D2",
+    "historical_contact_macro_f1": 0.6095734555808656,
+    "fresh_contact_macro_f1_same_epoch3": 0.6093525190874477,
+    "structure_macro_f1_same_epoch3": 0.7153434455963513,
+    "paired_decoder_delta": 0.10599092650890363,
+    "best_structure_epoch": 3,
+    "best_structure_macro_f1": 0.7153434455963513,
+    "fresh_minus_historical_contact": -0.00022093649341792254
+  },
+  {
+    "condition": "D3",
+    "historical_contact_macro_f1": 0.6708608001138953,
+    "fresh_contact_macro_f1_same_epoch3": 0.6708932029004292,
+    "structure_macro_f1_same_epoch3": 0.7885132883924816,
+    "paired_decoder_delta": 0.11762008549205238,
+    "best_structure_epoch": 3,
+    "best_structure_macro_f1": 0.7885132883924816,
+    "fresh_minus_historical_contact": 3.240278653393602e-05
+  },
+  {
+    "condition": "D4",
+    "historical_contact_macro_f1": 0.6095755267653757,
+    "fresh_contact_macro_f1_same_epoch3": 0.6093915600471485,
+    "structure_macro_f1_same_epoch3": 0.7609749423837185,
+    "paired_decoder_delta": 0.1515833823365701,
+    "best_structure_epoch": 3,
+    "best_structure_macro_f1": 0.7609749423837185,
+    "fresh_minus_historical_contact": -0.00018396671822729083
+  },
+  {
+    "condition": "D5",
+    "historical_contact_macro_f1": 0.7754431987471526,
+    "fresh_contact_macro_f1_same_epoch3": 0.775423118702649,
+    "structure_macro_f1_same_epoch3": 0.8664205033746696,
+    "paired_decoder_delta": 0.09099738467202056,
+    "best_structure_epoch": 3,
+    "best_structure_macro_f1": 0.8664205033746696,
+    "fresh_minus_historical_contact": -2.0080044503600902e-05
+  },
+  {
+    "condition": "D6",
+    "historical_contact_macro_f1": 0.7659603462414579,
+    "fresh_contact_macro_f1_same_epoch3": 0.7658648215619296,
+    "structure_macro_f1_same_epoch3": 0.8763318225907565,
+    "paired_decoder_delta": 0.1104670010288269,
+    "best_structure_epoch": 3,
+    "best_structure_macro_f1": 0.8763318225907565,
+    "fresh_minus_historical_contact": -9.552467952833599e-05
+  },
+  {
+    "condition": "C1",
+    "historical_contact_macro_f1": 0.7518822129840548,
+    "fresh_contact_macro_f1_same_epoch3": 0.7518821947712494,
+    "structure_macro_f1_same_epoch3": 0.8162815074450317,
+    "paired_decoder_delta": 0.0643993126737823,
+    "best_structure_epoch": 3,
+    "best_structure_macro_f1": 0.8162815074450317,
+    "fresh_minus_historical_contact": -1.8212805374950847e-08
+  },
+  {
+    "condition": "C2",
+    "historical_contact_macro_f1": 0.735466985763098,
+    "fresh_contact_macro_f1_same_epoch3": 0.7354669622849346,
+    "structure_macro_f1_same_epoch3": 0.8172424324177219,
+    "paired_decoder_delta": 0.0817754701327873,
+    "best_structure_epoch": 3,
+    "best_structure_macro_f1": 0.8172424324177219,
+    "fresh_minus_historical_contact": -2.3478163413415132e-08
+  },
+  {
+    "condition": "C3",
+    "historical_contact_macro_f1": 0.7749566093394078,
+    "fresh_contact_macro_f1_same_epoch3": 0.7749565937954574,
+    "structure_macro_f1_same_epoch3": 0.862757629436678,
+    "paired_decoder_delta": 0.08780103564122055,
+    "best_structure_epoch": 3,
+    "best_structure_macro_f1": 0.862757629436678,
+    "fresh_minus_historical_contact": -1.5543950349083957e-08
+  },
+  {
+    "condition": "C4",
+    "historical_contact_macro_f1": 0.7702526241457859,
+    "fresh_contact_macro_f1_same_epoch3": 0.7702526211184098,
+    "structure_macro_f1_same_epoch3": 0.863453965534971,
+    "paired_decoder_delta": 0.09320134441656125,
+    "best_structure_epoch": 3,
+    "best_structure_macro_f1": 0.863453965534971,
+    "fresh_minus_historical_contact": -3.02737612756232e-09
+  },
+  {
+    "condition": "C5",
+    "historical_contact_macro_f1": 0.7732563861047836,
+    "fresh_contact_macro_f1_same_epoch3": 0.7732563736469656,
+    "structure_macro_f1_same_epoch3": 0.8629517423963537,
+    "paired_decoder_delta": 0.0896953687493881,
+    "best_structure_epoch": 3,
+    "best_structure_macro_f1": 0.8629517423963537,
+    "fresh_minus_historical_contact": -1.2457817999411702e-08
+  },
+  {
+    "condition": "C6",
+    "historical_contact_macro_f1": 0.7632374470387244,
+    "fresh_contact_macro_f1_same_epoch3": 0.7632374345042062,
+    "structure_macro_f1_same_epoch3": 0.8564309822182208,
+    "paired_decoder_delta": 0.09319354771401456,
+    "best_structure_epoch": 3,
+    "best_structure_macro_f1": 0.8564309822182208,
+    "fresh_minus_historical_contact": -1.2534518201157141e-08
+  }
+]

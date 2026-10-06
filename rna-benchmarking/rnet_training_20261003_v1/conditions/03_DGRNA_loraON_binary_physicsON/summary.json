@@ -1,0 +1,120 @@
+{
+  "status": "COMPLETE",
+  "condition": {
+    "family": "DGRNA",
+    "lora": true,
+    "encoding": "binary",
+    "physics": true,
+    "epochs": 3,
+    "seeds": 1,
+    "fresh_initialization": true,
+    "id": "03_DGRNA_loraON_binary_physicsON"
+  },
+  "smoke": false,
+  "lock_sha256": "0c707a83be05996f2503f796da3a457d3cf0a6baf2f8fac6c3a92f0ff03189bc",
+  "best_epoch": 3,
+  "best_dev_macro_f1": 0.7213901255190756,
+  "history": [
+    {
+      "epoch": 1,
+      "train_rnas": 33356,
+      "train_mean_loss": 0.14558054628340455,
+      "train_seconds": 2214.973875015974,
+      "dev_seconds": 43.546470194123685,
+      "metrics": {
+        "structure": {
+          "macro_f1": 0.6264994218760225,
+          "micro_f1": 0.5744625565160151,
+          "tp": 33162,
+          "fp": 35223,
+          "fn": 13907,
+          "n_rnas": 1756
+        },
+        "contact": {
+          "macro_f1": 0.535245487237915,
+          "micro_f1": 0.4012102534797339,
+          "tp": 39317,
+          "fp": 109606,
+          "fn": 7752,
+          "n_rnas": 1756
+        }
+      },
+      "peak_vram_gb": 12.66761064529419
+    },
+    {
+      "epoch": 2,
+      "train_rnas": 33356,
+      "train_mean_loss": 0.10013357956767806,
+      "train_seconds": 2186.374394929968,
+      "dev_seconds": 43.035109844990075,
+      "metrics": {
+        "structure": {
+          "macro_f1": 0.6316511300407375,
+          "micro_f1": 0.5746331448572967,
+          "tp": 34147,
+          "fp": 37632,
+          "fn": 12922,
+          "n_rnas": 1756
+        },
+        "contact": {
+          "macro_f1": 0.5156018838674595,
+          "micro_f1": 0.34036379596215743,
+          "tp": 41877,
+          "fp": 157126,
+          "fn": 5192,
+          "n_rnas": 1756
+        }
+      },
+      "peak_vram_gb": 12.667402744293213
+    },
+    {
+      "epoch": 3,
+      "train_rnas": 33356,
+      "train_mean_loss": 0.07295074465917874,
+      "train_seconds": 2185.289544538129,
+      "dev_seconds": 42.61963237402961,
+      "metrics": {
+        "structure": {
+          "macro_f1": 0.7213901255190756,
+          "micro_f1": 0.6544706979777031,
+          "tp": 36133,
+          "fp": 27217,
+          "fn": 10936,
+          "n_rnas": 1756
+        },
+        "contact": {
+          "macro_f1": 0.659226521631455,
+          "micro_f1": 0.5051170858629662,
+          "tp": 40768,
+          "fp": 73583,
+          "fn": 6301,
+          "n_rnas": 1756
+        }
+      },
+      "peak_vram_gb": 12.667402744293213
+    }
+  ],
+  "best_checkpoint_sha256": "67a533899ff3495edd9156f6e5bd158779357cca1ffb4f66ff3d6eaf64f629e6",
+  "legacy_diagnostic": {
+    "structure": {
+      "macro_f1": 0.8010171620222964,
+      "micro_f1": 0.7899159663865546,
+      "tp": 141,
+      "fp": 55,
+      "fn": 20,
+      "n_rnas": 6
+    },
+    "contact": {
+      "macro_f1": 0.6242679751791381,
+      "micro_f1": 0.56,
+      "tp": 147,
+      "fp": 217,
+      "fn": 14,
+      "n_rnas": 6
+    }
+  },
+  "diagnostic_policy": "Predicted RNet 2A3; six previously inspected RNAs; descriptive only, never selected on these",
+  "train_rnas_per_epoch": 33356,
+  "dev_rnas": 1756,
+  "finished_utc": "2026-10-04T04:14:08.979077+00:00"
+}

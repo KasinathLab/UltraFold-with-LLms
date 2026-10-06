@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "rna_id": "bpRNA_RFAM_8897",
+      "length": 30,
+      "encoding": "continuous",
+      "physics": "ON",
+      "step_seconds": 0.057466542813926935,
+      "repeat_seconds": [
+        16.296737011056393,
+        0.058580804616212845,
+        0.056352281011641026
+      ],
+      "peak_vram_gb": 0.5338540077209473
+    },
+    {
+      "rna_id": "bpRNA_RFAM_7",
+      "length": 120,
+      "encoding": "continuous",
+      "physics": "ON",
+      "step_seconds": 0.05931799253448844,
+      "repeat_seconds": [
+        0.11860220786184072,
+        0.059589034877717495,
+        0.059046950191259384
+      ],
+      "peak_vram_gb": 1.0482454299926758
+    },
+    {
+      "rna_id": "bpRNA_RFAM_3379",
+      "length": 300,
+      "encoding": "continuous",
+      "physics": "ON",
+      "step_seconds": 0.0851840463001281,
+      "repeat_seconds": [
+        0.11893025413155556,
+        0.08546786475926638,
+        0.08490022784098983
+      ],
+      "peak_vram_gb": 1.5358500480651855
+    },
+    {
+      "rna_id": "357",
+      "length": 601,
+      "encoding": "continuous",
+      "physics": "ON",
+      "step_seconds": 0.22857416374608874,
+      "repeat_seconds": [
+        0.2550231530331075,
+        0.22785002319142222,
+        0.22929830430075526
+      ],
+      "peak_vram_gb": 4.791733264923096
+    },
+    {
+      "rna_id": "bpRNA_RFAM_24848",
+      "length": 1014,
+      "encoding": "continuous",
+      "physics": "ON",
+      "step_seconds": 0.5759401675313711,
+      "repeat_seconds": [
+        0.612946948967874,
+        0.5806974819861352,
+        0.571182853076607
+      ],
+      "peak_vram_gb": 12.673539161682129
+    }
+  ],
+  "trainable_parameters": 7971457,
+  "weights_usage": "Pilot updates discarded; full training must start fresh."
+}

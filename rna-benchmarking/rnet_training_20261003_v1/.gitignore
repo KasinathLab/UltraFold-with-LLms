@@ -1,0 +1,10 @@
+# Local generated artifacts remain outside the publication.
+*.log
+*.lock
+*.pt
+*.npy
+__pycache__/
+smoke/
+conditions/*/progress.json
+results_so_far.json
+conditions/*/epoch_*_dev.json

@@ -1,0 +1,742 @@
+[
+  {
+    "rna_id": "ADDRSW",
+    "sequence": "GGAAAGGAAAGGGAAAGAAACGCUUCAUAUAAUCCUAAUGAUAUGGUUUGGGAGUUUCUACCAAGAGCCUUAAACUCUUGAUUAUGAAGUGAAAACAAAACAAAGAAACAACAACAACAAC",
+    "pairs": [
+      [
+        20,
+        90
+      ],
+      [
+        21,
+        89
+      ],
+      [
+        22,
+        88
+      ],
+      [
+        23,
+        87
+      ],
+      [
+        24,
+        86
+      ],
+      [
+        25,
+        85
+      ],
+      [
+        26,
+        84
+      ],
+      [
+        27,
+        83
+      ],
+      [
+        28,
+        82
+      ],
+      [
+        32,
+        52
+      ],
+      [
+        33,
+        51
+      ],
+      [
+        34,
+        50
+      ],
+      [
+        35,
+        49
+      ],
+      [
+        36,
+        48
+      ],
+      [
+        37,
+        47
+      ],
+      [
+        61,
+        79
+      ],
+      [
+        62,
+        78
+      ],
+      [
+        63,
+        77
+      ],
+      [
+        64,
+        76
+      ],
+      [
+        65,
+        75
+      ],
+      [
+        66,
+        74
+      ]
+    ],
+    "profile_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostic_profiles/ADDRSW.npy",
+    "profile_sha256": "dbbecaf27ab942ac4ae37e2560aaa873deec9e19f678e21639c83d6fdc2f3f03",
+    "validity_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostic_profiles/ADDRSW.valid.npy",
+    "validity_sha256": "7d0d7d44f12a9990ee7e8a3eea0ed496914f1fdf084f920e8c6f3dcfdddf8201",
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/prompt fourteen/run_20260827_071151/full_run/bpp/ADDRSW_bpp.npy",
+    "bpp_sha256": "3a0d1d936a19bddf7722165fb11ce55174f1fee1a3b49df841e3ea8656f1a48d",
+    "gold_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/shape_benchmark/data/ADDRSW/gold.json",
+    "gold_sha256": "5de87b1d746c2cc4c53e049fecab8c9edc4f2e84778f8860c37875f8b390213c",
+    "conditioning": "Predicted RNet 2A3, not measured probing",
+    "panel_status": "Legacy development diagnostic, not blind test"
+  },
+  {
+    "rna_id": "CIDGMP",
+    "sequence": "GGAAAAAUGUCACGCACAGGGCAAACCAUUCGAAAGAGUGGGACGCAAAGCCUCCGGCCUAAACCAGAAGACAUGGUAGGUAGCGGGGUUACCGAUGGCAAAAUGCAUACAAACCAAAGAAACAACAACAACAAC",
+    "pairs": [
+      [
+        10,
+        96
+      ],
+      [
+        11,
+        95
+      ],
+      [
+        12,
+        93
+      ],
+      [
+        13,
+        92
+      ],
+      [
+        20,
+        45
+      ],
+      [
+        21,
+        44
+      ],
+      [
+        25,
+        40
+      ],
+      [
+        26,
+        39
+      ],
+      [
+        27,
+        38
+      ],
+      [
+        28,
+        37
+      ],
+      [
+        29,
+        36
+      ],
+      [
+        30,
+        35
+      ],
+      [
+        49,
+        88
+      ],
+      [
+        50,
+        87
+      ],
+      [
+        51,
+        86
+      ],
+      [
+        53,
+        85
+      ],
+      [
+        54,
+        84
+      ],
+      [
+        55,
+        83
+      ],
+      [
+        56,
+        80
+      ],
+      [
+        57,
+        79
+      ],
+      [
+        58,
+        78
+      ],
+      [
+        59,
+        77
+      ],
+      [
+        60,
+        76
+      ],
+      [
+        63,
+        75
+      ],
+      [
+        64,
+        74
+      ]
+    ],
+    "profile_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostic_profiles/CIDGMP.npy",
+    "profile_sha256": "38f40425e08f15dac92cc1eda4a625a01b15b7c72281606e3f225f1da1ebe476",
+    "validity_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostic_profiles/CIDGMP.valid.npy",
+    "validity_sha256": "59367909bd78ae6c64011fc5abbf7c76c186c126cc14cde8946b51a7f010dbf4",
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/prompt fourteen/run_20260827_071151/full_run/bpp/CIDGMP_bpp.npy",
+    "bpp_sha256": "094035a358797005d0888d4e57039a7bef6387410abae374d1308cd54faf87b1",
+    "gold_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/shape_benchmark/data/CIDGMP/gold.json",
+    "gold_sha256": "833a00ad0b97dc90509656baa96cae6a7214be7a28d542b429f28a9bc1a90e3f",
+    "conditioning": "Predicted RNet 2A3, not measured probing",
+    "panel_status": "Legacy development diagnostic, not blind test"
+  },
+  {
+    "rna_id": "HCV_domain2",
+    "sequence": "CCAUGAAUCACUCCCCUGUGAGGAACUACUGUCUUCACGCAGAAAGCGUCUAGCCAUGGCGUUAGUAUGAGUGUCGUGCAGCCUCCAGGACCCCC",
+    "pairs": [
+      [
+        14,
+        88
+      ],
+      [
+        15,
+        87
+      ],
+      [
+        16,
+        86
+      ],
+      [
+        17,
+        85
+      ],
+      [
+        19,
+        84
+      ],
+      [
+        20,
+        83
+      ],
+      [
+        21,
+        82
+      ],
+      [
+        22,
+        81
+      ],
+      [
+        28,
+        80
+      ],
+      [
+        29,
+        79
+      ],
+      [
+        30,
+        78
+      ],
+      [
+        31,
+        77
+      ],
+      [
+        32,
+        75
+      ],
+      [
+        33,
+        74
+      ],
+      [
+        34,
+        73
+      ],
+      [
+        35,
+        72
+      ],
+      [
+        36,
+        71
+      ],
+      [
+        37,
+        70
+      ],
+      [
+        38,
+        69
+      ],
+      [
+        39,
+        68
+      ],
+      [
+        40,
+        67
+      ],
+      [
+        41,
+        66
+      ],
+      [
+        42,
+        65
+      ],
+      [
+        43,
+        63
+      ],
+      [
+        44,
+        62
+      ],
+      [
+        45,
+        61
+      ],
+      [
+        46,
+        60
+      ],
+      [
+        47,
+        59
+      ],
+      [
+        48,
+        58
+      ],
+      [
+        49,
+        57
+      ]
+    ],
+    "profile_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostic_profiles/HCV_domain2.npy",
+    "profile_sha256": "628add6c5d170c1da5d76cd948c3bbdd17d3220270f100906e7d346e9c7b4896",
+    "validity_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostic_profiles/HCV_domain2.valid.npy",
+    "validity_sha256": "213d313a92bc6dae84d9f68b1c88fc3a4e1ea75b922fb5bdd5e2b4a336368013",
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/prompt fourteen/run_20260827_071151/full_run/bpp/HCV_domain2_bpp.npy",
+    "bpp_sha256": "7dd84220e32728d8259738cf6f07ff1ea4e13a3948e7b58398e669c1c8794850",
+    "gold_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/shape_benchmark/data/HCV_domain2/gold.json",
+    "gold_sha256": "c95b0b5e658b7a7cc7e02d18934a12c783dab5c23eb311d1293cae52a7feed8f",
+    "conditioning": "Predicted RNet 2A3, not measured probing",
+    "panel_status": "Legacy development diagnostic, not blind test"
+  },
+  {
+    "rna_id": "GLYCFN",
+    "sequence": "GGACAGAGAGGAUAUGAGGAGAGAUUUCAUUUUAAUGAAACACCGAAGAAGUAAAUCUUUCAGGUAAAAAGGACUCAUAUUGGACGAACCUCUGGAGAGCUUAUCUAAGAGAUAACACCGAAGGAGCAAAGCUAAUUUUAGCCUAAACUCUCAGGUAAAAGGACGGAGAAAACACAACAAAGAAACAACAACAACAAC",
+    "pairs": [
+      [
+        10,
+        80
+      ],
+      [
+        11,
+        79
+      ],
+      [
+        12,
+        78
+      ],
+      [
+        13,
+        77
+      ],
+      [
+        14,
+        76
+      ],
+      [
+        15,
+        75
+      ],
+      [
+        16,
+        74
+      ],
+      [
+        17,
+        73
+      ],
+      [
+        24,
+        39
+      ],
+      [
+        25,
+        38
+      ],
+      [
+        26,
+        37
+      ],
+      [
+        27,
+        36
+      ],
+      [
+        28,
+        35
+      ],
+      [
+        29,
+        34
+      ],
+      [
+        41,
+        64
+      ],
+      [
+        42,
+        63
+      ],
+      [
+        43,
+        62
+      ],
+      [
+        48,
+        58
+      ],
+      [
+        49,
+        57
+      ],
+      [
+        50,
+        56
+      ],
+      [
+        89,
+        167
+      ],
+      [
+        90,
+        166
+      ],
+      [
+        91,
+        165
+      ],
+      [
+        92,
+        164
+      ],
+      [
+        93,
+        163
+      ],
+      [
+        100,
+        114
+      ],
+      [
+        101,
+        113
+      ],
+      [
+        102,
+        112
+      ],
+      [
+        103,
+        111
+      ],
+      [
+        104,
+        110
+      ],
+      [
+        116,
+        155
+      ],
+      [
+        117,
+        154
+      ],
+      [
+        118,
+        153
+      ],
+      [
+        123,
+        149
+      ],
+      [
+        124,
+        148
+      ],
+      [
+        125,
+        147
+      ],
+      [
+        130,
+        141
+      ],
+      [
+        131,
+        140
+      ],
+      [
+        132,
+        139
+      ],
+      [
+        133,
+        138
+      ]
+    ],
+    "profile_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostic_profiles/GLYCFN.npy",
+    "profile_sha256": "161e2c1d4ff086311f208c32842f08422e0472250bf917d2420ecdfece4aa6e9",
+    "validity_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostic_profiles/GLYCFN.valid.npy",
+    "validity_sha256": "a81164478921f877f587cd32241dfa32e29694ea9c2ad5ab3173bcdea1e972a9",
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/prompt fourteen/run_20260827_071151/full_run/bpp/GLYCFN_bpp.npy",
+    "bpp_sha256": "3ab74044c9c4e70877dab844d69e11764f1a70505ba40451f701b537e0dd1605",
+    "gold_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/shape_benchmark/data/GLYCFN/gold.json",
+    "gold_sha256": "e99bfaea98465178df63c02f514fbf6000c825e3957c005b52e954f39257ac15",
+    "conditioning": "Predicted RNet 2A3, not measured probing",
+    "panel_status": "Legacy development diagnostic, not blind test"
+  },
+  {
+    "rna_id": "ASH1-E2A",
+    "sequence": "UUCAAAGCUUUGCAAAUAAAAAAAUUGCUUGCGAAUAGAGACAUUCUAUCGAACAAUUCCAAAUCUAAUGUAAGGAAACCAUCUAAGAACAAAAUCUCAAAGCAAGCAUCAAAUGUUUU",
+    "pairs": [
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        25,
+        107
+      ],
+      [
+        26,
+        106
+      ],
+      [
+        27,
+        105
+      ],
+      [
+        28,
+        104
+      ],
+      [
+        29,
+        103
+      ],
+      [
+        30,
+        102
+      ],
+      [
+        31,
+        101
+      ],
+      [
+        37,
+        97
+      ],
+      [
+        38,
+        96
+      ],
+      [
+        39,
+        95
+      ],
+      [
+        40,
+        94
+      ],
+      [
+        43,
+        88
+      ],
+      [
+        44,
+        87
+      ],
+      [
+        45,
+        86
+      ],
+      [
+        46,
+        85
+      ],
+      [
+        56,
+        76
+      ],
+      [
+        57,
+        75
+      ],
+      [
+        58,
+        74
+      ],
+      [
+        59,
+        73
+      ]
+    ],
+    "profile_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostic_profiles/ASH1-E2A.npy",
+    "profile_sha256": "6bb109e1db8265fddd5372ec8159333c92ac9879e6a6cd5961470c066e92439d",
+    "validity_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostic_profiles/ASH1-E2A.valid.npy",
+    "validity_sha256": "76b1a718e277683d7242fdb9cfe1d6de2f2120f5dc6720dd26be042477dff5fe",
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/prompt fourteen/run_20260827_071151/full_run/bpp/ASH1-E2A_bpp.npy",
+    "bpp_sha256": "92bc82b7ff807d39ddc69dfe45364ffe03c46b26812455e0a9f7dc0401e1f39e",
+    "gold_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/shape_benchmark/data/ASH1-E2A/gold.json",
+    "gold_sha256": "a08bc768bf1d1e523ab58a4325cfd0106358fc208bacd3e1ce9c824d7247792e",
+    "conditioning": "Predicted RNet 2A3, not measured probing",
+    "panel_status": "Legacy development diagnostic, not blind test"
+  },
+  {
+    "rna_id": "RPS28B_UTR",
+    "sequence": "UUCAAAAAAUGAAUUAAAUGAUUGAAGUCACUUAAUUUUUGUGGUUUUUUGGA",
+    "pairs": [
+      [
+        0,
+        52
+      ],
+      [
+        1,
+        51
+      ],
+      [
+        2,
+        50
+      ],
+      [
+        3,
+        49
+      ],
+      [
+        4,
+        48
+      ],
+      [
+        5,
+        47
+      ],
+      [
+        6,
+        46
+      ],
+      [
+        7,
+        45
+      ],
+      [
+        8,
+        44
+      ],
+      [
+        9,
+        43
+      ],
+      [
+        10,
+        37
+      ],
+      [
+        11,
+        36
+      ],
+      [
+        12,
+        35
+      ],
+      [
+        13,
+        34
+      ],
+      [
+        14,
+        33
+      ],
+      [
+        15,
+        32
+      ],
+      [
+        16,
+        31
+      ],
+      [
+        18,
+        29
+      ],
+      [
+        19,
+        28
+      ],
+      [
+        20,
+        27
+      ],
+      [
+        21,
+        26
+      ]
+    ],
+    "profile_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostic_profiles/RPS28B_UTR.npy",
+    "profile_sha256": "dd711c01fcaaf5688de6df4c84cc78d1e52e5914a274156acbca17bb64475a40",
+    "validity_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostic_profiles/RPS28B_UTR.valid.npy",
+    "validity_sha256": "9c798c87677b222c2d95db387994e86dffa93306dd909634ff1187114bde1129",
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/prompt fourteen/run_20260827_071151/full_run/bpp/RPS28B_UTR_bpp.npy",
+    "bpp_sha256": "eb7401d6c2761aafa0af6d433c0366936c1d7fe8733372357aadcaa3a27a3613",
+    "gold_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/shape_benchmark/data/RPS28B/gold.json",
+    "gold_sha256": "4a99e50b0f26d43afc587e9d5d1a2be215343f5c6bb6aeef1b474bfd706f5596",
+    "conditioning": "Predicted RNet 2A3, not measured probing",
+    "panel_status": "Legacy development diagnostic, not blind test"
+  }
+]

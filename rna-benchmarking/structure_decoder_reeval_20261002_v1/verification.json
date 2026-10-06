@@ -1,0 +1,428 @@
+{
+  "status": "VERIFIED_PAIRED_DECODER_COMPARISON",
+  "validated_checkpoints": 36,
+  "validated_rnas_per_checkpoint": 1756,
+  "checkpoint_hashes_match_historical_manifest": true,
+  "source_hashes_unchanged": true,
+  "foundations": [
+    {
+      "path": "/home/vemu9934/.cache/torch/hub/checkpoints/checkpoint_best_100M.pt",
+      "sha256": "479cf6fb0f4b93a10dd6fd2d870862e8806eff2a86d5399ca942f1f50668708d",
+      "matches_historical": true
+    },
+    {
+      "path": "/home/vemu9934/.cache/huggingface/hub/models--multimolecule--rinalmo-giga-ss/snapshots/91fb955de36712b0910b4ea058bb08679eb6edf9/model.safetensors",
+      "sha256": "1a614f0ae5a865f7ba0f7b550b599b89c324854c4662086a0c594df2c8921b3c",
+      "matches_historical": true
+    }
+  ],
+  "details": [
+    {
+      "condition": "D1",
+      "epoch": 1,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "D1",
+      "epoch": 2,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "D1",
+      "epoch": 3,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": 464
+    },
+    {
+      "condition": "D2",
+      "epoch": 1,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "D2",
+      "epoch": 2,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "D2",
+      "epoch": 3,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": 545
+    },
+    {
+      "condition": "D3",
+      "epoch": 1,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "D3",
+      "epoch": 2,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "D3",
+      "epoch": 3,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": 432
+    },
+    {
+      "condition": "D4",
+      "epoch": 1,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "D4",
+      "epoch": 2,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "D4",
+      "epoch": 3,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": 599
+    },
+    {
+      "condition": "D5",
+      "epoch": 1,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "D5",
+      "epoch": 2,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "D5",
+      "epoch": 3,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": 287
+    },
+    {
+      "condition": "D6",
+      "epoch": 1,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "D6",
+      "epoch": 2,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "D6",
+      "epoch": 3,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": 300
+    },
+    {
+      "condition": "C1",
+      "epoch": 1,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "C1",
+      "epoch": 2,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "C1",
+      "epoch": 3,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": 0
+    },
+    {
+      "condition": "C2",
+      "epoch": 1,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "C2",
+      "epoch": 2,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "C2",
+      "epoch": 3,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": 0
+    },
+    {
+      "condition": "C3",
+      "epoch": 1,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "C3",
+      "epoch": 2,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "C3",
+      "epoch": 3,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": 0
+    },
+    {
+      "condition": "C4",
+      "epoch": 1,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "C4",
+      "epoch": 2,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "C4",
+      "epoch": 3,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": 0
+    },
+    {
+      "condition": "C5",
+      "epoch": 1,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "C5",
+      "epoch": 2,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "C5",
+      "epoch": 3,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": 0
+    },
+    {
+      "condition": "C6",
+      "epoch": 1,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "C6",
+      "epoch": 2,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": null
+    },
+    {
+      "condition": "C6",
+      "epoch": 3,
+      "validated_predictions": 1756,
+      "invalid_structures": 0,
+      "metric_max_error": 0.0,
+      "historical_contact_count_changes_epoch3": 0
+    }
+  ],
+  "best_epoch3_weight_equivalence": [
+    {
+      "condition": "D1",
+      "matched_state_dicts": [
+        "lora_state_dict",
+        "head_state_dict"
+      ],
+      "best_sha256": "7a6d3147d1080989023c4fe1d230f4a4011cd0b08098e926108f327c643d9616",
+      "epoch3_sha256": "7a6d3147d1080989023c4fe1d230f4a4011cd0b08098e926108f327c643d9616"
+    },
+    {
+      "condition": "D2",
+      "matched_state_dicts": [
+        "lora_state_dict",
+        "head_state_dict"
+      ],
+      "best_sha256": "ce890023d550bdfa2027d7e58af1e89d734f1b3f669a44dba404fccbc6322612",
+      "epoch3_sha256": "ce890023d550bdfa2027d7e58af1e89d734f1b3f669a44dba404fccbc6322612"
+    },
+    {
+      "condition": "D3",
+      "matched_state_dicts": [
+        "lora_state_dict",
+        "head_state_dict",
+        "late_state_dict"
+      ],
+      "best_sha256": "64e4906f56b179481928c2cb14a5ce6156da36b574c470ea4b4db6ec69485b91",
+      "epoch3_sha256": "64e4906f56b179481928c2cb14a5ce6156da36b574c470ea4b4db6ec69485b91"
+    },
+    {
+      "condition": "D4",
+      "matched_state_dicts": [
+        "lora_state_dict",
+        "head_state_dict",
+        "late_state_dict"
+      ],
+      "best_sha256": "8d683894d4d721e703dfe2dfc91eda5f10cd25cf85c079a4d620ad453d2ad4d1",
+      "epoch3_sha256": "8d683894d4d721e703dfe2dfc91eda5f10cd25cf85c079a4d620ad453d2ad4d1"
+    },
+    {
+      "condition": "D5",
+      "matched_state_dicts": [
+        "lora_state_dict",
+        "head_state_dict",
+        "early_state_dict",
+        "late_state_dict"
+      ],
+      "best_sha256": "117b765555f02ba2034e625b3c410f6384170c5a6b8ce6b13a9b36e3d8f29f74",
+      "epoch3_sha256": "117b765555f02ba2034e625b3c410f6384170c5a6b8ce6b13a9b36e3d8f29f74"
+    },
+    {
+      "condition": "D6",
+      "matched_state_dicts": [
+        "lora_state_dict",
+        "head_state_dict",
+        "early_state_dict",
+        "late_state_dict"
+      ],
+      "best_sha256": "7d05f901d779b8471ba9b0e7415bf58f56e420d77f7efddd9b2f060f137a4a8f",
+      "epoch3_sha256": "7d05f901d779b8471ba9b0e7415bf58f56e420d77f7efddd9b2f060f137a4a8f"
+    },
+    {
+      "condition": "C1",
+      "matched_state_dicts": [
+        "head_state_dict"
+      ],
+      "best_sha256": "e682ccbbbf24f6c39156b2eff0a6e95f7e8278656c66f1d9f193962da42673e3",
+      "epoch3_sha256": "eac8647a675071eb15edd2b164f509d673cdb7a425175353e19ac857c8903809"
+    },
+    {
+      "condition": "C2",
+      "matched_state_dicts": [
+        "head_state_dict"
+      ],
+      "best_sha256": "b4c97fb54a75c56b21a6e9ae3539d630f789ec3eb57d7dfa0ada63f0c8045233",
+      "epoch3_sha256": "ef39fb3805c5d1a6f035f6edb57b7031c611204edfd6a2e3314a4a4594e8a982"
+    },
+    {
+      "condition": "C3",
+      "matched_state_dicts": [
+        "head_state_dict",
+        "late_state_dict"
+      ],
+      "best_sha256": "73379da600affe7bdd5bd00db9e38b5ba6da3d250297f5334a250448c73c79af",
+      "epoch3_sha256": "2dcdda790ebb5c062da87f7ab016244cb06f5a83af950b4c768950f3e92dcc91"
+    },
+    {
+      "condition": "C4",
+      "matched_state_dicts": [
+        "head_state_dict",
+        "late_state_dict"
+      ],
+      "best_sha256": "7afb1a8c09500c0c4777e193eb603248e916b7fa6d807ecb60c3d31e5fd764cf",
+      "epoch3_sha256": "f91d11946912a60ca7f7a8177061ac9dc8ba8bacd5483471db5a6a8cc5a8828a"
+    },
+    {
+      "condition": "C5",
+      "matched_state_dicts": [
+        "head_state_dict",
+        "early_state_dict",
+        "late_state_dict"
+      ],
+      "best_sha256": "3debbcfd2bd4e2ce6dc1987fb4cf5a0217e1e3604a127cffbcf393a59d1eb5a2",
+      "epoch3_sha256": "699fb00976a87572c76dee5869cdcae63fc352218ef8f1349f321aba2a6c17fd"
+    },
+    {
+      "condition": "C6",
+      "matched_state_dicts": [
+        "head_state_dict",
+        "early_state_dict",
+        "late_state_dict"
+      ],
+      "best_sha256": "b1a06efb5451ec7920d6e57c927dd7bde32bb1ae082d0b905697b3f9e0bcb3dd",
+      "epoch3_sha256": "a58f59e8edfb15cc604ed1d473cb12323b26c2dd9810c2c26f3b22b7418bcbf8"
+    }
+  ],
+  "strict_historical_contact_reproduction_status": "NOT_CLAIMED; measured deltas are in decoder_comparison.tsv",
+  "selection": "old best was epoch3 under contact metric; structural best chosen using dev only, not an independent test",
+  "input_modifications": "No historical checkpoint, dataset, manifest, cache or source-of-truth document was written by the evaluation."
+}

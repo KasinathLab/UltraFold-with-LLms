@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "verified_on": "2026-10-06",
+  "scope": "Publication contents and saved-result consistency; no new training or inference.",
+  "python_sources_parsed": 70,
+  "json_artifacts_parsed": 68,
+  "completed_training_conditions": 18,
+  "epochs_per_condition": 3,
+  "matched_train_rnas": 33356,
+  "matched_dev_rnas": 1756,
+  "published_per_rna_score_rows": {
+    "weeks_measured_shape_comparison_20261004_v1": 540,
+    "weeks_long_shape_comparison_20261004_v1": 120
+  },
+  "combined22_conditions_verified": 30,
+  "selected_report_rows_verified": 5,
+  "parameter_ratio_arithmetic_verified": true,
+  "credential_scan": "No credential patterns found in selected files",
+  "file_size_gate": "All selected files below 50 MB",
+  "excluded_artifacts": "Checkpoints, optimizer state, array caches, bulky per-epoch pair lists, unrelated pending workspace changes."
+}

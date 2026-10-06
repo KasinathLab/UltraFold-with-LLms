@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "condition": "01_DGRNA_loraON_none_physicsON",
+  "production_epoch": 1,
+  "production_checkpoint_step": 1000,
+  "checkpoint_optimizer_finite": true,
+  "checkpoint_loss_count_matches_cursor": true,
+  "supervisor_process": "2158290 2158289 2158290 Ssl+ /mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/.venv/bin/python -u /mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/src/worker.py",
+  "tmux_server_process": "2158289       1 2158289 Ss   tmux new-session -d -s rna-rnet-20261003-v1 -c /mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1 exec /mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/.venv/bin/python -u /mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/src/worker.py >> /mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/worker.log 2>&1",
+  "detached_tmux_session": "rna-rnet-20261003-v1",
+  "verified_utc": "2026-10-03T22:45:52.188410+00:00"
+}

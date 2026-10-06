@@ -1,0 +1,1406 @@
+[
+  {
+    "rna_id": "bpRNA_RFAM_38",
+    "split": "train",
+    "length": 128,
+    "symbols": "RWY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_39",
+    "split": "train",
+    "length": 124,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_61",
+    "split": "train",
+    "length": 114,
+    "symbols": "S"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_75",
+    "split": "train",
+    "length": 123,
+    "symbols": "NW"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_138",
+    "split": "train",
+    "length": 119,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_189",
+    "split": "train",
+    "length": 117,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_512",
+    "split": "train",
+    "length": 114,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_625",
+    "split": "train",
+    "length": 112,
+    "symbols": "S"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_1284",
+    "split": "train",
+    "length": 73,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_3184",
+    "split": "train",
+    "length": 132,
+    "symbols": "W"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_3349",
+    "split": "train",
+    "length": 130,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_3771",
+    "split": "train",
+    "length": 117,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_4521",
+    "split": "train",
+    "length": 105,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_5001",
+    "split": "train",
+    "length": 36,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_5395",
+    "split": "train",
+    "length": 78,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_5833",
+    "split": "train",
+    "length": 111,
+    "symbols": "S"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_6025",
+    "split": "train",
+    "length": 63,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_6202",
+    "split": "train",
+    "length": 88,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_6403",
+    "split": "train",
+    "length": 130,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_7454",
+    "split": "train",
+    "length": 90,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_7916",
+    "split": "train",
+    "length": 69,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_7942",
+    "split": "train",
+    "length": 64,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_8390",
+    "split": "train",
+    "length": 45,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_8418",
+    "split": "train",
+    "length": 43,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_8467",
+    "split": "train",
+    "length": 119,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_9399",
+    "split": "train",
+    "length": 40,
+    "symbols": "S"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_9418",
+    "split": "train",
+    "length": 40,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_9966",
+    "split": "train",
+    "length": 68,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_10285",
+    "split": "train",
+    "length": 90,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_10861",
+    "split": "train",
+    "length": 70,
+    "symbols": "M"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_11042",
+    "split": "train",
+    "length": 61,
+    "symbols": "HR"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_11284",
+    "split": "train",
+    "length": 133,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_11616",
+    "split": "train",
+    "length": 80,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_12532",
+    "split": "train",
+    "length": 99,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_12573",
+    "split": "train",
+    "length": 99,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_12596",
+    "split": "train",
+    "length": 99,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_12597",
+    "split": "train",
+    "length": 99,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_12598",
+    "split": "train",
+    "length": 99,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_12599",
+    "split": "train",
+    "length": 99,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_12600",
+    "split": "train",
+    "length": 99,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_12601",
+    "split": "train",
+    "length": 99,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_12608",
+    "split": "train",
+    "length": 99,
+    "symbols": "MS"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_12652",
+    "split": "train",
+    "length": 83,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_13201",
+    "split": "train",
+    "length": 91,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_13202",
+    "split": "train",
+    "length": 73,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_13203",
+    "split": "train",
+    "length": 90,
+    "symbols": "NR"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_13205",
+    "split": "train",
+    "length": 91,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_13207",
+    "split": "train",
+    "length": 91,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_13208",
+    "split": "train",
+    "length": 91,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_13209",
+    "split": "train",
+    "length": 91,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_13884",
+    "split": "train",
+    "length": 135,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_14277",
+    "split": "train",
+    "length": 54,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_14348",
+    "split": "train",
+    "length": 102,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_14920",
+    "split": "train",
+    "length": 37,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15170",
+    "split": "train",
+    "length": 52,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15175",
+    "split": "train",
+    "length": 52,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15178",
+    "split": "train",
+    "length": 52,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15182",
+    "split": "train",
+    "length": 52,
+    "symbols": "MRY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15183",
+    "split": "train",
+    "length": 52,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15188",
+    "split": "train",
+    "length": 52,
+    "symbols": "W"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15202",
+    "split": "train",
+    "length": 52,
+    "symbols": "RS"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15214",
+    "split": "train",
+    "length": 52,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15217",
+    "split": "train",
+    "length": 52,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15221",
+    "split": "train",
+    "length": 52,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15223",
+    "split": "train",
+    "length": 52,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15224",
+    "split": "train",
+    "length": 52,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15225",
+    "split": "train",
+    "length": 52,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15228",
+    "split": "train",
+    "length": 52,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15230",
+    "split": "train",
+    "length": 52,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15231",
+    "split": "train",
+    "length": 52,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15235",
+    "split": "train",
+    "length": 52,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15236",
+    "split": "train",
+    "length": 52,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15242",
+    "split": "train",
+    "length": 52,
+    "symbols": "KRW"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15286",
+    "split": "train",
+    "length": 121,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_16133",
+    "split": "train",
+    "length": 40,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_16134",
+    "split": "train",
+    "length": 43,
+    "symbols": "W"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_16751",
+    "split": "train",
+    "length": 147,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_17979",
+    "split": "train",
+    "length": 135,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_18210",
+    "split": "train",
+    "length": 127,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_18817",
+    "split": "train",
+    "length": 101,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_18822",
+    "split": "train",
+    "length": 134,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_18929",
+    "split": "train",
+    "length": 107,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_18935",
+    "split": "train",
+    "length": 122,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_18943",
+    "split": "train",
+    "length": 103,
+    "symbols": "K"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_19901",
+    "split": "train",
+    "length": 108,
+    "symbols": "W"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_19921",
+    "split": "train",
+    "length": 146,
+    "symbols": "W"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_21822",
+    "split": "train",
+    "length": 133,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_22865",
+    "split": "train",
+    "length": 145,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_23561",
+    "split": "train",
+    "length": 108,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_23564",
+    "split": "train",
+    "length": 107,
+    "symbols": "K"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_23628",
+    "split": "train",
+    "length": 108,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_23658",
+    "split": "train",
+    "length": 108,
+    "symbols": "MR"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_23676",
+    "split": "train",
+    "length": 108,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_24946",
+    "split": "train",
+    "length": 82,
+    "symbols": "SY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25979",
+    "split": "train",
+    "length": 113,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25980",
+    "split": "train",
+    "length": 113,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25982",
+    "split": "train",
+    "length": 113,
+    "symbols": "MRY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25983",
+    "split": "train",
+    "length": 113,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25984",
+    "split": "train",
+    "length": 113,
+    "symbols": "MRY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25985",
+    "split": "train",
+    "length": 113,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25986",
+    "split": "train",
+    "length": 113,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25987",
+    "split": "train",
+    "length": 113,
+    "symbols": "KW"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25988",
+    "split": "train",
+    "length": 113,
+    "symbols": "MN"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25989",
+    "split": "train",
+    "length": 113,
+    "symbols": "KRY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25991",
+    "split": "train",
+    "length": 113,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25993",
+    "split": "train",
+    "length": 113,
+    "symbols": "MN"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25994",
+    "split": "train",
+    "length": 113,
+    "symbols": "KMNVY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25995",
+    "split": "train",
+    "length": 113,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25996",
+    "split": "train",
+    "length": 113,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25997",
+    "split": "train",
+    "length": 113,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25998",
+    "split": "train",
+    "length": 113,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_25999",
+    "split": "train",
+    "length": 113,
+    "symbols": "RW"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26000",
+    "split": "train",
+    "length": 113,
+    "symbols": "KMR"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26001",
+    "split": "train",
+    "length": 113,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26003",
+    "split": "train",
+    "length": 113,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26004",
+    "split": "train",
+    "length": 113,
+    "symbols": "KMRVWY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26005",
+    "split": "train",
+    "length": 113,
+    "symbols": "KMRVWY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26340",
+    "split": "train",
+    "length": 92,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26381",
+    "split": "train",
+    "length": 148,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26813",
+    "split": "train",
+    "length": 149,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_28104",
+    "split": "train",
+    "length": 82,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_28113",
+    "split": "train",
+    "length": 83,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_29819",
+    "split": "train",
+    "length": 70,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_29839",
+    "split": "train",
+    "length": 80,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_29982",
+    "split": "train",
+    "length": 91,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_31964",
+    "split": "train",
+    "length": 71,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_36051",
+    "split": "train",
+    "length": 90,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_36052",
+    "split": "train",
+    "length": 90,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_36053",
+    "split": "train",
+    "length": 90,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_36145",
+    "split": "train",
+    "length": 106,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_36149",
+    "split": "train",
+    "length": 106,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_37203",
+    "split": "train",
+    "length": 38,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_37294",
+    "split": "train",
+    "length": 85,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_38651",
+    "split": "train",
+    "length": 149,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_39760",
+    "split": "train",
+    "length": 58,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_40253",
+    "split": "train",
+    "length": 88,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_40789",
+    "split": "train",
+    "length": 66,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_40845",
+    "split": "train",
+    "length": 135,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_40873",
+    "split": "train",
+    "length": 130,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_40885",
+    "split": "train",
+    "length": 134,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_41087",
+    "split": "train",
+    "length": 119,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_41325",
+    "split": "train",
+    "length": 36,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_41718",
+    "split": "train",
+    "length": 68,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_42053",
+    "split": "train",
+    "length": 95,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_1034",
+    "split": "train",
+    "length": 196,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_1072",
+    "split": "train",
+    "length": 192,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_2848",
+    "split": "train",
+    "length": 302,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_5888",
+    "split": "train",
+    "length": 191,
+    "symbols": "KS"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_5945",
+    "split": "train",
+    "length": 261,
+    "symbols": "KMR"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_6690",
+    "split": "train",
+    "length": 160,
+    "symbols": "BM"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_9397",
+    "split": "train",
+    "length": 215,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_10523",
+    "split": "train",
+    "length": 252,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_10525",
+    "split": "train",
+    "length": 252,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_10526",
+    "split": "train",
+    "length": 252,
+    "symbols": "MNRY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_10527",
+    "split": "train",
+    "length": 252,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_10530",
+    "split": "train",
+    "length": 252,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_10533",
+    "split": "train",
+    "length": 253,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_10535",
+    "split": "train",
+    "length": 252,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_10536",
+    "split": "train",
+    "length": 252,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_10549",
+    "split": "train",
+    "length": 251,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_11937",
+    "split": "train",
+    "length": 184,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_12968",
+    "split": "train",
+    "length": 175,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_14536",
+    "split": "train",
+    "length": 217,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15054",
+    "split": "train",
+    "length": 280,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15394",
+    "split": "train",
+    "length": 209,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_18523",
+    "split": "train",
+    "length": 189,
+    "symbols": "M"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_18526",
+    "split": "train",
+    "length": 195,
+    "symbols": "KS"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26124",
+    "split": "train",
+    "length": 187,
+    "symbols": "RW"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26161",
+    "split": "train",
+    "length": 178,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26162",
+    "split": "train",
+    "length": 171,
+    "symbols": "W"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26163",
+    "split": "train",
+    "length": 191,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26164",
+    "split": "train",
+    "length": 195,
+    "symbols": "SWY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26179",
+    "split": "train",
+    "length": 187,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26180",
+    "split": "train",
+    "length": 187,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26187",
+    "split": "train",
+    "length": 187,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26188",
+    "split": "train",
+    "length": 187,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26189",
+    "split": "train",
+    "length": 187,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26191",
+    "split": "train",
+    "length": 187,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26197",
+    "split": "train",
+    "length": 187,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26199",
+    "split": "train",
+    "length": 187,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26213",
+    "split": "train",
+    "length": 187,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_26240",
+    "split": "train",
+    "length": 187,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_28074",
+    "split": "train",
+    "length": 182,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_28739",
+    "split": "train",
+    "length": 166,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_28742",
+    "split": "train",
+    "length": 167,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_28753",
+    "split": "train",
+    "length": 167,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_28760",
+    "split": "train",
+    "length": 176,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_28768",
+    "split": "train",
+    "length": 177,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_28773",
+    "split": "train",
+    "length": 170,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_28793",
+    "split": "train",
+    "length": 168,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_28810",
+    "split": "train",
+    "length": 174,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_28814",
+    "split": "train",
+    "length": 197,
+    "symbols": "S"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_31611",
+    "split": "train",
+    "length": 164,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_31613",
+    "split": "train",
+    "length": 166,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_31627",
+    "split": "train",
+    "length": 170,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_31698",
+    "split": "train",
+    "length": 165,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_31700",
+    "split": "train",
+    "length": 170,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_31756",
+    "split": "train",
+    "length": 172,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_36307",
+    "split": "train",
+    "length": 298,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_36308",
+    "split": "train",
+    "length": 303,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_36315",
+    "split": "train",
+    "length": 303,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_36345",
+    "split": "train",
+    "length": 317,
+    "symbols": "S"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_37686",
+    "split": "train",
+    "length": 170,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_37775",
+    "split": "train",
+    "length": 170,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_37778",
+    "split": "train",
+    "length": 170,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_37789",
+    "split": "train",
+    "length": 171,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_37870",
+    "split": "train",
+    "length": 174,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_37879",
+    "split": "train",
+    "length": 172,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_37887",
+    "split": "train",
+    "length": 197,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_38255",
+    "split": "train",
+    "length": 196,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_38260",
+    "split": "train",
+    "length": 210,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_38263",
+    "split": "train",
+    "length": 196,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_38264",
+    "split": "train",
+    "length": 214,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_38265",
+    "split": "train",
+    "length": 201,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_38380",
+    "split": "train",
+    "length": 255,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_38645",
+    "split": "train",
+    "length": 154,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_39821",
+    "split": "train",
+    "length": 158,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_39937",
+    "split": "train",
+    "length": 210,
+    "symbols": "KMRSWY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_40071",
+    "split": "train",
+    "length": 199,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_42610",
+    "split": "train",
+    "length": 292,
+    "symbols": "WY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_42615",
+    "split": "train",
+    "length": 292,
+    "symbols": "HR"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_42616",
+    "split": "train",
+    "length": 294,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "183",
+    "split": "train",
+    "length": 631,
+    "symbols": "X"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_6673",
+    "split": "train",
+    "length": 328,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_35810",
+    "split": "train",
+    "length": 323,
+    "symbols": "N"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_12595",
+    "split": "dev",
+    "length": 99,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15128",
+    "split": "dev",
+    "length": 52,
+    "symbols": "NWY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15213",
+    "split": "dev",
+    "length": 52,
+    "symbols": "RY"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15232",
+    "split": "dev",
+    "length": 52,
+    "symbols": "R"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_18930",
+    "split": "dev",
+    "length": 110,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_18934",
+    "split": "dev",
+    "length": 97,
+    "symbols": "S"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_36154",
+    "split": "dev",
+    "length": 106,
+    "symbols": "KRS"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_15509",
+    "split": "dev",
+    "length": 215,
+    "symbols": "Y"
+  },
+  {
+    "rna_id": "bpRNA_RFAM_31609",
+    "split": "dev",
+    "length": 170,
+    "symbols": "N"
+  }
+]

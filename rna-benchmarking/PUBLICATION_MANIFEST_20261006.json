@@ -1,0 +1,877 @@
+{
+  "publication_date": "2026-10-06",
+  "files": [
+    {
+      "path": "rna-benchmarking/PROJECT_UPDATE_20261006.md",
+      "bytes": 9557,
+      "sha256": "c460d35cad078cef485f9621590ef1c42e1e28c4802edd0c36eccacec22a7fc2"
+    },
+    {
+      "path": "rna-benchmarking/PUBLICATION_VERIFICATION_20261006.json",
+      "bytes": 872,
+      "sha256": "c63d771d582c620dcc1ca46f05facdf232e12e9839cee1ee800cbbd16b386f51"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/DGRNA_FULL_BPP_MANIFEST.tsv",
+      "bytes": 8669742,
+      "sha256": "b5f48f2bc562a40cb6b64b47ed35d45743350e5c581e418abcb8eaf1672c474d"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/DGRNA_MODEL_IDENTITY.json",
+      "bytes": 862,
+      "sha256": "962ae7e29eae711ef8319938b56b5762441015f0ce004998d1ad0feeb53600f0"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/DGRNA_RUNTIME_GATE.py",
+      "bytes": 10654,
+      "sha256": "3a962849a84347855367f63ae3f26d61c1a64ac1560438b07051e2783b7124ad"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/benchmark_real.py",
+      "bytes": 17412,
+      "sha256": "978594a9976b933642742460e3d65c4f783eda18865450f52989be3c015c5bb7"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/binary_adapter.py",
+      "bytes": 6106,
+      "sha256": "431303e9f1a0bd79612e74d828b046f3d07f60b87c0322d22869a4cc19b1c3b9"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/binary_reactivity.py",
+      "bytes": 4098,
+      "sha256": "c5a590137cb6a63ed04ef84147a766cb3fe0c0265778109f0f17181fb3f72446"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/dgrna_backbone.py",
+      "bytes": 4861,
+      "sha256": "4a7570cf0f61391535c9050c6e029433fa990cf60cd190b7d59e858ebf8c2e96"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/dgrna_probe_head.py",
+      "bytes": 3744,
+      "sha256": "cc90d759f41103b1104ed4b83e2811623d1c157616aadad06b07f7bfab19fad7"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/execute_dgrna_identity_and_bypass_tests.py",
+      "bytes": 10262,
+      "sha256": "4cd7f2b29a128249e43680e82236b08c54d734e3d24b61f0df2a24891c36ddf3"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/execute_dgrna_preflights.py",
+      "bytes": 10422,
+      "sha256": "1af41828a031eb32482c910d107e43369c13258db398728266acf0cd6124e7a3"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/finalize_and_package_unified.py",
+      "bytes": 21741,
+      "sha256": "af48d764d5396c7f53081a1d5ff4c69b80d7bf324898aee134ba87dd566443a9"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/lora_dgrna.py",
+      "bytes": 4971,
+      "sha256": "0b0226387cf0e473a8ba625ef941f9df0fcdbddc8fe68b7feaafa0fd729e62a7"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/mamba2_pretrained.py",
+      "bytes": 28560,
+      "sha256": "6a33cdca8747866858bf53420d353e4a24adad99538d282e53fb2ff140c5001b"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/run_dgrna_6way_training.py",
+      "bytes": 32855,
+      "sha256": "b99d0feed7a31eba8e4aed97b331e99d68a86429b133345b34b42f03f002ece4"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/setup_and_audit_existing.py",
+      "bytes": 8724,
+      "sha256": "deb3c0aaa67c6a3f3ce3c12d74624dcf7d07f6ec6b44d12273cd4b789b3ba5f9"
+    },
+    {
+      "path": "rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/test_early_shape_connection.py",
+      "bytes": 4861,
+      "sha256": "9f17ad2776e137075803c9c62e18b2baf7e7a9a2cbf29702b73a7c33e5464285"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/RINALMO_MATCHED_DEV_IDS.txt",
+      "bytes": 29417,
+      "sha256": "ce35fde12a00849ace40c2e446754288dd96f94ec617646ac434d40bc2458024"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/RINALMO_MATCHED_SUBSET_MANIFEST.json",
+      "bytes": 1156,
+      "sha256": "b74e60542524226cafa4178ea3a5221930e9eb579fd9571a1db3a3582832c083"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/RINALMO_MATCHED_TRAIN_IDS.txt",
+      "bytes": 558907,
+      "sha256": "f05a5500562631526525128dd2a561b532ce15f19f91e396b6ebea030ec60c6a"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/RINALMO_MODEL_IDENTITY.json",
+      "bytes": 1606,
+      "sha256": "326547d236f7bf9f3d5d79968d2b7458edec1dff198cc9939eb009a8742f2283"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/source_evidence/RINALMO_FINAL_6WAY_GATE.py",
+      "bytes": 10586,
+      "sha256": "9cb3aac8409d5bc67f88523c1b2a1f2375ee3b19c0d8104f25eb2c27a1f5cdb7"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/source_evidence/RINALMO_RUNTIME_GATE.py",
+      "bytes": 9559,
+      "sha256": "c3b6d83db6aad943f87409608a6667c3d526e8a8f44666596e68d4e6b154e095"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/source_evidence/audit_shape_source.py",
+      "bytes": 1571,
+      "sha256": "ae720069d33eb4243cfe311421b66c1e1eae47118fc176e043051eb1eb15f465"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/source_evidence/execute_phase_a_gates.py",
+      "bytes": 25970,
+      "sha256": "8047682f62a638c946c1623cb668eac1b2e4190b63d982ce1a17b4809257a121"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/source_evidence/measure_step_speed.py",
+      "bytes": 3314,
+      "sha256": "3885dc14112a0e15c239198c2d952589d395bb1b1c80a433e565a22bf735c40c"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/source_evidence/package_and_verify_archive.py",
+      "bytes": 7241,
+      "sha256": "6eb66fda74eee3e352e206d5f8d9aaf76e965e32b1fdcf73285ed840d2fa8283"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/source_evidence/rinalmo_binary_adapter.py",
+      "bytes": 6937,
+      "sha256": "0783df7f1e1404a775b482d888bf58ea1fb807e1e8bb0f4d1d3331cb572f3641"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/source_evidence/rinalmo_probe_head.py",
+      "bytes": 2827,
+      "sha256": "9ff56d305efa8d0add9cd8355c66f6d31bd8816a3fcae9a0ca74c2f977bcaee4"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/source_evidence/run_complete_workflow.py",
+      "bytes": 2062,
+      "sha256": "a0a40e83c0f8077c6ca1e21b6ffe9c7f4e1b6119fd16e2116b2ae1ee0fe708af"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/source_evidence/run_full_6way_experiment.py",
+      "bytes": 34250,
+      "sha256": "42b2d9936d33e4fed812d402841c32ac874437346f70f7e13c42e2c91a502077"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/source_evidence/run_master_repair.py",
+      "bytes": 37675,
+      "sha256": "ee55e0553a1736a4f38a60f51c2802b1581e7a044a9c92a28826a2aee05437b3"
+    },
+    {
+      "path": "rna-benchmarking/rinalmo professor 6way repair/source_evidence/run_preflight_remedies.py",
+      "bytes": 36349,
+      "sha256": "1fbd294b180d47cbd43ad2eecc3d8cde5675e0bbc5ccc59b12d1b1a54fda24fd"
+    },
+    {
+      "path": "rna-benchmarking/rnet_audit_20261002_v1/.gitignore",
+      "bytes": 79,
+      "sha256": "e3c62a89c35b600a4349c668d7ecb34ffbf334f9eb08a0b23d5adee18db27503"
+    },
+    {
+      "path": "rna-benchmarking/rnet_audit_20261002_v1/AUDIT_REPORT.md",
+      "bytes": 7978,
+      "sha256": "fa1eef4f9bfaa25529955db5ac3e5e0eeceb3fff43befd7550a23a1a5e4eb6dd"
+    },
+    {
+      "path": "rna-benchmarking/rnet_audit_20261002_v1/SHA256SUMS",
+      "bytes": 864,
+      "sha256": "0c84d751f698baf7c31deac653ec2a4b67225d36a24e233d2608c6b1afc62c24"
+    },
+    {
+      "path": "rna-benchmarking/rnet_audit_20261002_v1/ambiguous_sequences.json",
+      "bytes": 24020,
+      "sha256": "697d2be9dadea76308fb895f93c53b01c6e6e3ef0458ed2ecb0a2f9488b1435b"
+    },
+    {
+      "path": "rna-benchmarking/rnet_audit_20261002_v1/audit_prior_runs.py",
+      "bytes": 10842,
+      "sha256": "5137ecc8263358f284ff5379e49f915a41de17e90cc772c7abf80abca868d5a9"
+    },
+    {
+      "path": "rna-benchmarking/rnet_audit_20261002_v1/audit_results.json",
+      "bytes": 16355,
+      "sha256": "ccbc1908c6c7fc791627f48bc916ed621135d413d53ac98caa49af5b8b70819a"
+    },
+    {
+      "path": "rna-benchmarking/rnet_audit_20261002_v1/checkpoint_audit.json",
+      "bytes": 7213,
+      "sha256": "fc0fd1ca992b0fb4761e7802273ca6dae758f42505b7b76ec3e7c30a2fc30643"
+    },
+    {
+      "path": "rna-benchmarking/rnet_audit_20261002_v1/encoder_audit.json",
+      "bytes": 1218,
+      "sha256": "952b00c3661cc466b4759aef02cb6860c81ff4aef8d15c89dd15b09778305e24"
+    },
+    {
+      "path": "rna-benchmarking/rnet_audit_20261002_v1/historical_results.json",
+      "bytes": 10435,
+      "sha256": "c920c97ec9dcc40d2a3eeaa5b735f873e40a720bf5ffde2ead33570e8d8d6175"
+    },
+    {
+      "path": "rna-benchmarking/rnet_audit_20261002_v1/input_sha256.json",
+      "bytes": 3418,
+      "sha256": "40012b6ffe5224f14fc5e4775f147145a64a59c1f89a95094fd9279d464b0142"
+    },
+    {
+      "path": "rna-benchmarking/rnet_audit_20261002_v1/token_alignment_audit.json",
+      "bytes": 1449,
+      "sha256": "44457032b76720e867248f434de82af2f2aed57c74c54607014d4008a8d9a3cf"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/.gitignore",
+      "bytes": 180,
+      "sha256": "70d72eee9b326db54e22551537380425b2a27530fbc44736c0cf79367d04b5ab"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/PREFLIGHT_REPORT.md",
+      "bytes": 1935,
+      "sha256": "255b219eab0d7e0e4f8213e61bb4da2671054c730d8b905b567e8bef630eabb1"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/dgrna_preflight.json",
+      "bytes": 1780,
+      "sha256": "ab55a8467a7798f1d545c83556ba40af13e726a4b8f1f29184ffcdbb44449f23"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/generate_rnet_cache.py",
+      "bytes": 4279,
+      "sha256": "a713f5c48295e9f15a8ded43e0fada500dbf5e153ffac0fb06d168d56048bd0e"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/lora_preflight.json",
+      "bytes": 4812,
+      "sha256": "b916a7bc79e4835472f192fe02bb4ee91c62f45c4391bd50370f656622909a0b"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/make_review_plan.py",
+      "bytes": 9091,
+      "sha256": "7bde0ecaf747a5b2ef3ee1f1386b6de4c2dd45014450db1e5c132cdfd2818ff3"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/matched_rnet_cache/generation_summary.json",
+      "bytes": 627,
+      "sha256": "c13fd777a23759f5d8d8c150c79405e302e6feebf09fe0db08043bff391427b4"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/matched_rnet_cache/identity_manifest.json",
+      "bytes": 3457,
+      "sha256": "b6acc17aff63c3f892148d77adf58ec54119b887e0ad784cb29064cb48de394a"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/matched_rnet_cache/per_rna_manifest.tsv",
+      "bytes": 18785238,
+      "sha256": "ba8c67a15dd995908b82226f62cc2bd9da126069fee463b1c06720286dcb49ee"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/matched_rnet_cache/verification.json",
+      "bytes": 199,
+      "sha256": "89f66e1307670f2d8d28a9c609fe8235bdd3e5a2732997819673d60d059fe32f"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/overnight_worker.py",
+      "bytes": 1892,
+      "sha256": "cce7d20a9050e0a50c661f9eb24d0f2bd4bfc42b380e8475aa568bc4f61a8749"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/pilot_rnet.py",
+      "bytes": 3568,
+      "sha256": "500561b240c17385431794f8077f01aa23a8ebfec0f8b3598ccd0a65cf1698e9"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/pilot_rnet_v2.py",
+      "bytes": 2866,
+      "sha256": "ca949a39373c079f7a52d658e842f1e6c405d6666c8b3841c0573f181813966f"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/preflight_lora.py",
+      "bytes": 5439,
+      "sha256": "8780196024e038ca2affff0336b544af9dd3ac23b663d93e6b46ba23fd703dd5"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/rinalmo_lora_module_audit.json",
+      "bytes": 45821,
+      "sha256": "6c8ff70f882601d02e2b56a900bc1cf9993d67b38b9a18647c6eb34eb37aa83d"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/rnet_common.py",
+      "bytes": 3699,
+      "sha256": "c5b587e390df6f15effcfda5cb229e5874be3b81bd73ebcb179f5d677156ed04"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/rnet_pipeline.py",
+      "bytes": 9757,
+      "sha256": "629c1da20d5e44b0824c9bbc8cca905b7c4f1ced1bf3fa0070dc9479cb25f393"
+    },
+    {
+      "path": "rna-benchmarking/rnet_preflight_20261002_v1/verify_cache.py",
+      "bytes": 1329,
+      "sha256": "e696f825b993abd712ddaba3333fee90fd06373daeaacbd4ee21cb92e768eaf2"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/.gitignore",
+      "bytes": 181,
+      "sha256": "361b94ca347167aa73b9ebb066a7f9b9ee56a7a72a859da838dca893847e1350"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/RUN_NOTES.md",
+      "bytes": 3780,
+      "sha256": "15daeba6740765ff81ab6e69837cf7017128985a767b4c7e692d1d521e44427e"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/STATIC_SHA256SUMS",
+      "bytes": 5042,
+      "sha256": "a5ce7d31068e99798f04e3dea71fc39fdcbc7d11fe09ddb70cc84ad7f40a782c"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/approved_plan.json",
+      "bytes": 7100,
+      "sha256": "63841d65cbcc1933fdf29c4fb8d5c9b479d788adff3fee80ec4f5165df6b6d33"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/01_DGRNA_loraON_none_physicsON/summary.json",
+      "bytes": 3140,
+      "sha256": "87ce68b70361ffbec00eb8c0250d40b85aabdad623de4e7ef3df0d747073a8cd"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/02_DGRNA_loraON_none_physicsOFF/summary.json",
+      "bytes": 3150,
+      "sha256": "c3900d27bc66c1ac66117fc122598c9efd2c3e7512324c7f9cd94a4840c2d65c"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/03_DGRNA_loraON_binary_physicsON/summary.json",
+      "bytes": 3134,
+      "sha256": "95ce52835ad5d7126dc8000b92f91ced1dc1ec22f25dcd5f7b8f1a8d55b4c3d4"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/04_DGRNA_loraON_binary_physicsOFF/summary.json",
+      "bytes": 3152,
+      "sha256": "ae34322c4f5659aea7fcb70935362d45903e88b6c54507a759befbd9f1c6de49"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/05_DGRNA_loraON_continuous_physicsON/summary.json",
+      "bytes": 3157,
+      "sha256": "739dbee67f4911507372ce1060c8edc0cd4bb81e16f0ab383b440583f1b957e4"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/06_DGRNA_loraON_continuous_physicsOFF/summary.json",
+      "bytes": 3160,
+      "sha256": "a62f2912835308279693c03b1a9d9066f71673ef65870881d30a94326b241c01"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/07_RiNALMo_loraON_none_physicsON/summary.json",
+      "bytes": 3142,
+      "sha256": "6f0da54a9cc7b23b92ee8265a15b9c44a3ddde522f33cdeefe6b73dad65b8ea5"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/08_RiNALMo_loraON_none_physicsOFF/summary.json",
+      "bytes": 3150,
+      "sha256": "ab4a1e6ede555e54faff794ce9e6260c414d01088387c625eaa774eaad7c0ad9"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/09_RiNALMo_loraON_binary_physicsON/summary.json",
+      "bytes": 3150,
+      "sha256": "cd7c0b6474817960d9831a2c25d15117a7bf1560d3d2f6f87b7077df6e400df5"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/10_RiNALMo_loraON_binary_physicsOFF/summary.json",
+      "bytes": 3151,
+      "sha256": "d04a948adc83dfc649932f00b0250ad8b4e721181aa6787c81faf7c2a1a90d73"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/11_RiNALMo_loraON_continuous_physicsON/summary.json",
+      "bytes": 3156,
+      "sha256": "02f797ae9c468da0c4037ada749202cce2c39305a695ee4fa7274bab23630d69"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/12_RiNALMo_loraON_continuous_physicsOFF/summary.json",
+      "bytes": 3160,
+      "sha256": "cc159529b50ad6f754567fa318532d6afe3533dea81d3caaba4433fb7041bd5d"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/13_RiNALMo_loraOFF_none_physicsON/summary.json",
+      "bytes": 3144,
+      "sha256": "f500e6c6c5d5757a9e28f7f3c3db7e741f2b3cb97a9c3ab53332ef25228a488a"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/14_RiNALMo_loraOFF_none_physicsOFF/summary.json",
+      "bytes": 3149,
+      "sha256": "ad42808d3d34f8e472564811cf7109dfc3c083a129e92ca215a00ba2d4939ceb"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/15_RiNALMo_loraOFF_binary_physicsON/summary.json",
+      "bytes": 3148,
+      "sha256": "d016424a42673c2cd5257de94a1dbd59fefd03660606b3a15f07ae2cc30c8462"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/16_RiNALMo_loraOFF_binary_physicsOFF/summary.json",
+      "bytes": 3148,
+      "sha256": "581b4e0a64076dec996db68866c9a44a15236fe9f00b7b16884dc23156c8f79f"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/17_RiNALMo_loraOFF_continuous_physicsON/summary.json",
+      "bytes": 3157,
+      "sha256": "6211aeb49caa2ec70dac9d496b7f44294b05cb5574d5e73135fc8bfbb8fee81e"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/conditions/18_RiNALMo_loraOFF_continuous_physicsOFF/summary.json",
+      "bytes": 3153,
+      "sha256": "021b31f16d73973682f5b2d5e1825b2ded32cbf84e370ffe09197967cf7b8b96"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/environment_versions.json",
+      "bytes": 187,
+      "sha256": "37b0db99f0a3e4ba15797ee34490cdac699d4e908021a14195c67aa768908bc0"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/final_results.json",
+      "bytes": 65462,
+      "sha256": "f192f1fcde875f69863a615aebf49b1f262d5f18cba94c8810d200a2a76c7798"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/input_lock.json",
+      "bytes": 15405,
+      "sha256": "0c707a83be05996f2503f796da3a457d3cf0a6baf2f8fac6c3a92f0ff03189bc"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/inputs/diagnostics.json",
+      "bytes": 13925,
+      "sha256": "1a8cbe1b1e5eb3f825d213d31e3a2555f90d8dfefbe22849a9b18b0da27963a0"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/inputs/smoke_ids.json",
+      "bytes": 660,
+      "sha256": "89fc296525c4f4dbdd86621b97ee00f747889f998ecab59380ffa440e7a4d09e"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/launch_gate.json",
+      "bytes": 1468,
+      "sha256": "8a15d530c2a677abce2b9ab3893e95f12a9726d07eccfb37c3b1f58c6779e808"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/parameter_counts_20261006.json",
+      "bytes": 1103,
+      "sha256": "6c7b7cdb02c9458724c1433e102d844c96013c9bb1610352bbeb9474a0f6ebb5"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/production_launch_verification.json",
+      "bytes": 1031,
+      "sha256": "59b2434fd565a8ebf5ec25269e5b80db83549c082306caf640a493e0c754e840"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/src/launch.py",
+      "bytes": 645,
+      "sha256": "e7557c115d34df86b80582c93fd357664f18d4829e955409c7f291c63e6257bf"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/src/locked_decoder.py",
+      "bytes": 17412,
+      "sha256": "978594a9976b933642742460e3d65c4f783eda18865450f52989be3c015c5bb7"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/src/prepare_inputs.py",
+      "bytes": 6722,
+      "sha256": "da3e72be422d15a3380023599432e40e6400e23aaba9a839d7cce0d101c41891"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/src/rnet_common.py",
+      "bytes": 3699,
+      "sha256": "c5b587e390df6f15effcfda5cb229e5874be3b81bd73ebcb179f5d677156ed04"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/src/rnet_pipeline.py",
+      "bytes": 9757,
+      "sha256": "629c1da20d5e44b0824c9bbc8cca905b7c4f1ced1bf3fa0070dc9479cb25f393"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/src/status.py",
+      "bytes": 842,
+      "sha256": "60443f0e55cbb8015a2f0ad4d36174b9d01e8b721e32ec7137ab3a4f607b7bcb"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/src/train.py",
+      "bytes": 19475,
+      "sha256": "9086854e8eca5e908198633e6526322eba09b9822f6a50a457d9235d2c2d5c50"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/src/validate_launch.py",
+      "bytes": 3409,
+      "sha256": "4ecae94995338d4325c365455effa7b0fefcf8089f121ee8461756588690ea17"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/src/worker.py",
+      "bytes": 3600,
+      "sha256": "b63eb86fd98b29aa20f065488c280edfeb21f47075295f1e110db886c3829f45"
+    },
+    {
+      "path": "rna-benchmarking/rnet_training_20261003_v1/status.json",
+      "bytes": 145,
+      "sha256": "1cd1a19547099bcd395d4c41eec5d1ad204c41b35af97b5a2c546edead9a1cbe"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/.gitignore",
+      "bytes": 101,
+      "sha256": "6b6e7fdf1f4fa0234518e4aafb539181f0d9ba5dfab37b8fb7817e8a2394d52f"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/DECODER_COMPARISON_REPORT.md",
+      "bytes": 6004,
+      "sha256": "ef11e5e31383e9074a8350f301405d23de00f4ac192a4f83955894e044a307fb"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/SHA256SUMS",
+      "bytes": 7151748,
+      "sha256": "9990ae597a3f16c167a6af0975554f1047c66ceb9b3f07a4488a06ffc5e0f080"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/all_epoch_summary.json",
+      "bytes": 47489,
+      "sha256": "9dc8690254e327baf0550e060ab0feb33987aca21bc61b6f0ae808d303edeb7f"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/decoder_comparison.json",
+      "bytes": 4784,
+      "sha256": "e46c5929213b545aec409cb024af1961b71c33a58f4c8eca0198e3bbea2a43b1"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/decoder_comparison.tsv",
+      "bytes": 1695,
+      "sha256": "35ee33b3fbef8dc77d5fb12ee63fb25834e702097e5f9d349ce9cf960e7bcead"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/diagnostic_verification.json",
+      "bytes": 153,
+      "sha256": "b816146998c24a7388f28d0266293d1a8b48b9c2998593589ec2692772b2ebc3"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/diagnostics/summary.json",
+      "bytes": 2779,
+      "sha256": "4a1825cb790aedf4f84817352421b9521f1282da234615a65abd413d15068715"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/identity_manifest.json",
+      "bytes": 44328,
+      "sha256": "b2a397bdd92347b74e0f031682f50ce97b9b735fd767c20786e49b97ee64101a"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/pilot_identity.json",
+      "bytes": 2831,
+      "sha256": "3c1a758de9a5329f4cfb81b3fb992e30820bf235b85433f0aaeed889b7b1f3c3"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/pilot_summary.json",
+      "bytes": 2620,
+      "sha256": "f1589b69f9e4e83a85a537b300a37d47e1ae9eb500cf01aaea79e59c60a889eb"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/reevaluate.py",
+      "bytes": 13451,
+      "sha256": "5b7b5c98705d1d00f8b61813e57676b5271664d5e741b93972c2cd4c043e9fae"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/reevaluate_diagnostics.py",
+      "bytes": 3837,
+      "sha256": "6e649865a45dbb0c49734f58a99418223ce5d50df21530d88dddf7b6b09d5782"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_and_environment.json",
+      "bytes": 5688,
+      "sha256": "7b917baa9e31feda5908f9611d20c3721eb6503920c85a42934759e867852916"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/DGRNA_vendor/__init__.py",
+      "bytes": 704,
+      "sha256": "b719d10464f681c31f541136e589a71143929de4a1b914ee2f13cde851a32895"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/DGRNA_vendor/constants.py",
+      "bytes": 461,
+      "sha256": "c31d449f0150d9fa45a04555af6a191c133729235b22520feed8d2a33bbe2e9c"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/DGRNA_vendor/data.py",
+      "bytes": 13860,
+      "sha256": "796e08cb2d48c8c90fc94085fdee5e63975b1f566c6f38519ab0ad75f337dc24"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/DGRNA_vendor/mamba2_pretrained.py",
+      "bytes": 28560,
+      "sha256": "6a33cdca8747866858bf53420d353e4a24adad99538d282e53fb2ff140c5001b"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/benchmark_real.py",
+      "bytes": 17412,
+      "sha256": "978594a9976b933642742460e3d65c4f783eda18865450f52989be3c015c5bb7"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/dgrna/binary_adapter.py",
+      "bytes": 6106,
+      "sha256": "431303e9f1a0bd79612e74d828b046f3d07f60b87c0322d22869a4cc19b1c3b9"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/dgrna/binary_reactivity.py",
+      "bytes": 4098,
+      "sha256": "c5a590137cb6a63ed04ef84147a766cb3fe0c0265778109f0f17181fb3f72446"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/dgrna/dgrna_backbone.py",
+      "bytes": 4861,
+      "sha256": "4a7570cf0f61391535c9050c6e029433fa990cf60cd190b7d59e858ebf8c2e96"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/dgrna/dgrna_probe_head.py",
+      "bytes": 3744,
+      "sha256": "cc90d759f41103b1104ed4b83e2811623d1c157616aadad06b07f7bfab19fad7"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/dgrna/lora_dgrna.py",
+      "bytes": 4971,
+      "sha256": "0b0226387cf0e473a8ba625ef941f9df0fcdbddc8fe68b7feaafa0fd729e62a7"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/dgrna/run_dgrna_6way_training.py",
+      "bytes": 32855,
+      "sha256": "b99d0feed7a31eba8e4aed97b331e99d68a86429b133345b34b42f03f002ece4"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/rinalmo/rinalmo_binary_adapter.py",
+      "bytes": 6937,
+      "sha256": "0783df7f1e1404a775b482d888bf58ea1fb807e1e8bb0f4d1d3331cb572f3641"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/rinalmo/rinalmo_probe_head.py",
+      "bytes": 2827,
+      "sha256": "9ff56d305efa8d0add9cd8355c66f6d31bd8816a3fcae9a0ca74c2f977bcaee4"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/rinalmo/run_full_6way_experiment.py",
+      "bytes": 34250,
+      "sha256": "42b2d9936d33e4fed812d402841c32ac874437346f70f7e13c42e2c91a502077"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/verification.json",
+      "bytes": 12567,
+      "sha256": "b4194b94484df832dc3b8144d20ba377a2fd724925fffda474cee6769a85281e"
+    },
+    {
+      "path": "rna-benchmarking/structure_decoder_reeval_20261002_v1/verify_results.py",
+      "bytes": 7801,
+      "sha256": "ff84a5f703eb8b5948ed9928add98441cbc2a06cf9440863072812f359b9d851"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/.gitignore",
+      "bytes": 153,
+      "sha256": "d23c3b3e98bb42272f0d3edbb701ed88c4b4e23142a50472b0561afd96d43873"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/COMPARISON_REPORT.md",
+      "bytes": 8510,
+      "sha256": "03eed75b6f882e81d6a556d914368eed6792aa0bc229ae7623db1354ee1fea7a"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/SHA256SUMS",
+      "bytes": 41172,
+      "sha256": "c179944132b321eb5d7ae8ef7f1b964daadb8731e0d120ebee9e9f3d37a582c8"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/all_results.json",
+      "bytes": 31377,
+      "sha256": "b3df3a342a929d852f46df0e602f25455c3beca9e0ef6bd1c73765fdf65259b1"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/combined22_results.json",
+      "bytes": 17206,
+      "sha256": "ad42a9cc765c02bd0f9f1a6afd8f51cbbbea359f2d96a611ee64b38265b1b219"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/comparison.tsv",
+      "bytes": 2600,
+      "sha256": "c2913cec45150b0654f819444758e2326b2d77183c3deef0f6c48b5b91267c2c"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/evaluate_long.py",
+      "bytes": 7906,
+      "sha256": "f6d1cff0846e9fabaec4d405d46548d6f031cb39f397e6c400ba01eaa65a34f7"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/long_rna_comparison.pdf",
+      "bytes": 22142,
+      "sha256": "87c3bb36db7b95b54430651c1391da85c50ad7aea2d0f814439c4840d5642471"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/long_rna_comparison.png",
+      "bytes": 222365,
+      "sha256": "ca32dd53f828db811d30c780d4c61b274403ea3840aed1463c89211dc9be584d"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/panel_long4.json",
+      "bytes": 302768,
+      "sha256": "eb77aa3948358aa7efd0a265606e003f500be6f6ecc54bb9be601961f4105de2"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/panel_with_coverage.json",
+      "bytes": 303775,
+      "sha256": "204f61ca2e4bf1bbf27aaf8f549f8abdd42197900d8ec99958d202f1bce28fb2"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/physics_manifest.json",
+      "bytes": 4879,
+      "sha256": "94cef8ecfbb948332fbe66bdabca6b77aa10062729ef51ad8e23c850c9da6dec"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/prepare_physics.py",
+      "bytes": 3283,
+      "sha256": "d35acd8afb6d57ef37ad73a6ba97b08a3c9fdcc7f4ef303933170438d9ebac9e"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/protocol.json",
+      "bytes": 1111,
+      "sha256": "d3d0df51baac417e2a89dfcf580d2f47091bdf514934731117ed159d97e4056e"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/published_per_rna_scores.tsv",
+      "bytes": 16953,
+      "sha256": "4c69bd3b557e91103eca4ab95ac55a0485fb659f5367fc1db33fd2dbc8ec48a1"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/source_identity.json",
+      "bytes": 546,
+      "sha256": "a7af7e68457552df0145c67dac338054bc52cae46137e52139d87825ab914980"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/verification.json",
+      "bytes": 699,
+      "sha256": "c6e93590b61b6ce886ba125750409064e119711baf594f92034906efbd531e92"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/verify_and_report.py",
+      "bytes": 12763,
+      "sha256": "fed6dd98fb853378a1cc2a0d2c4340787fc8719a5dc21d6caf7bd6f8de384585"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp_manifest.json",
+      "bytes": 4134,
+      "sha256": "78a9373b00027d1acbedfbae8dd6ab654842ed90b526edd4badbe5d95e294807"
+    },
+    {
+      "path": "rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_protocol.py",
+      "bytes": 4188,
+      "sha256": "a56a043f26eaa2c5883ac40c0ccfd139130b0ca75f300d1eff4eb3d2e34a32f4"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/.gitignore",
+      "bytes": 141,
+      "sha256": "f32727a1c40dae21733fbd876165a2281dabc95db43c027ce48b7e28630cd61c"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/COMPARISON_REPORT.md",
+      "bytes": 8591,
+      "sha256": "b126c94c0f38d143c2e0e8f30480cfe0f43f265c424fdbbae731ff4ba9f34f89"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/SHA256SUMS",
+      "bytes": 163248,
+      "sha256": "ac8e29cb4083867cc070e7a2079c5fc1b2d7c04ecda6584f14a4c33994772ed9"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/all_results.json",
+      "bytes": 83921,
+      "sha256": "74f37534fba15aae624875843a53f491c180560b9e043239d22a605782895533"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/comparison.tsv",
+      "bytes": 3723,
+      "sha256": "ea814f6153444cb57e1e5ca99eb5f26d62524c8a18e575ff7b67069b7e0b7b7c"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/evaluate_all.py",
+      "bytes": 9737,
+      "sha256": "197bf125d9cc14a42c16b59e8e1ad555445a2729f7a0c2f404a9ee76d4908e9e"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/measured_shape_comparison.pdf",
+      "bytes": 22801,
+      "sha256": "9486df4cb4633d8d921f57d14a7f80a94ad8df404bef6d46f2d808b3accfe46a"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/measured_shape_comparison.png",
+      "bytes": 232534,
+      "sha256": "5c657401d106aa8e1a14a321f8396064464eba836d2a32ade05a969cf4177ca5"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/panel_all22.json",
+      "bytes": 456248,
+      "sha256": "19b6cb802b9620bafd750b81b53a4c9c8432a8a694ec78f9781aef29d924ae35"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/panel_audit.json",
+      "bytes": 2593,
+      "sha256": "009766f0b07c0adcf9322453f85f7d9832e15a50490b7ce89de9b9cef6094a1f"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/patteRNA_tree.json",
+      "bytes": 11948,
+      "sha256": "02a96afe320094ed997622d0fb31c3fc5eab87f67f8ed063146b91f2ea0a3f1c"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_manifest.json",
+      "bytes": 22161,
+      "sha256": "b96c5790bf8d677a637a1d3413c48c875a9042bd2dd6bbfe67de9c3683345d60"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/prepare_panel.py",
+      "bytes": 6125,
+      "sha256": "599c987322ee3ffb14f54f474bfa84c68fff6b3c4b2dcb8afa08c6bbd68b4cfb"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/prepare_physics.py",
+      "bytes": 3219,
+      "sha256": "a7f7d6cf85dbb321db246b2b2ff350630c2e4441decf927f606d86d3020b81bc"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/published_per_rna_scores.tsv",
+      "bytes": 77496,
+      "sha256": "3c0120277605df850e7b925fe01e11c1daef443161668504a9e5a8685d3a8a88"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/upstream/LICENSE.txt",
+      "bytes": 1352,
+      "sha256": "b7a9daf5687d2545ece7754dd3d74e6e15fc70b09dd0116f9188ba563ce7b727"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/upstream/weeks_set.dot",
+      "bytes": 22686,
+      "sha256": "c47bf984c7b6412c4cdc7a429bfab7152e50fc9c93707aa2fc3ed5ebe9d52d32"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/upstream/weeks_set.fa",
+      "bytes": 11594,
+      "sha256": "81b907d63115aaae52f4ed047ad9cd76cd46b44df48fee1495b90cd8da59e002"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/upstream/weeks_set.shape",
+      "bytes": 84838,
+      "sha256": "6a69ba1cab8f4ddf8f02506c364051ac88435ea1ca3d9d4de96a7afbdfa77a44"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/verification.json",
+      "bytes": 808,
+      "sha256": "5d0053cc429f08c2a844f01736f4441c5748cf999d264be502f941e8271311e8"
+    },
+    {
+      "path": "rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/verify_and_report.py",
+      "bytes": 14415,
+      "sha256": "08ef7b45542b8a821a2a40970791e25672ec07c8802e9e9313f7f7452effef05"
+    }
+  ],
+  "total_bytes": 38545553,
+  "notes": "Lists the files in this update, excluding this manifest itself. Original run hash manifests additionally reference artifacts retained locally."
+}

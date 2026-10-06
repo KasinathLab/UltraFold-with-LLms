@@ -1,0 +1,496 @@
+{
+  "dataset": {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/dataset_35374_plus_22_WITH_SHAPE.json",
+    "sha256": "3f7150b5594dd0e56481c581c6eef84aab7f3dd5221c0abd751a24906b55b899",
+    "matches_historical_sha256": true,
+    "records": 35375,
+    "unique_ids": 35375,
+    "split_description": {
+      "split_policy": "INTERNAL_DEV_LENGTH_STRATIFIED",
+      "family_clan_status": "NOT PROVEN FAMILY/CLAN DISJOINT",
+      "seed": 20260827,
+      "target_dev_fraction": 0.05,
+      "dataset_sha256": "3f7150b5594dd0e56481c581c6eef84aab7f3dd5221c0abd751a24906b55b899",
+      "total_eligible": 35124,
+      "train_count": 33367,
+      "dev_count": 1757,
+      "train_ids_sha256": "b650cba15975862eb3bbcca5fb9be20c65a46d233213c885d2b1491e227e16c2",
+      "dev_ids_sha256": "986e664e1412d0fcdce6cdd9e26053f89f9164a9591b221f3b171673028fcbba",
+      "length_bin_statistics": [
+        {
+          "length_bin": "<=100",
+          "total_count": 17929,
+          "train_count": 17033,
+          "dev_count": 896,
+          "dev_fraction": 0.05
+        },
+        {
+          "length_bin": "101-200",
+          "total_count": 14335,
+          "train_count": 13618,
+          "dev_count": 717,
+          "dev_fraction": 0.05
+        },
+        {
+          "length_bin": "201-400",
+          "total_count": 2456,
+          "train_count": 2333,
+          "dev_count": 123,
+          "dev_fraction": 0.0501
+        },
+        {
+          "length_bin": "401-800",
+          "total_count": 379,
+          "train_count": 360,
+          "dev_count": 19,
+          "dev_fraction": 0.0501
+        },
+        {
+          "length_bin": "801-1200",
+          "total_count": 14,
+          "train_count": 13,
+          "dev_count": 1,
+          "dev_fraction": 0.0714
+        },
+        {
+          "length_bin": "1201-1600",
+          "total_count": 11,
+          "train_count": 10,
+          "dev_count": 1,
+          "dev_fraction": 0.0909
+        }
+      ]
+    }
+  },
+  "splits": {
+    "train_count": 33356,
+    "dev_count": 1756,
+    "train_duplicate_ids": 0,
+    "dev_duplicate_ids": 0,
+    "id_overlap": [],
+    "missing_from_dataset": [],
+    "train_sha256": "f05a5500562631526525128dd2a561b532ce15f19f91e396b6ebea030ec60c6a",
+    "dev_sha256": "ce35fde12a00849ace40c2e446754288dd96f94ec617646ac434d40bc2458024",
+    "train_hash_matches": true,
+    "dev_hash_matches": true,
+    "max_length": 1014,
+    "exact_sequence_overlap": [],
+    "normalized_sequence_overlap": [],
+    "family_clan_disjointness": "NOT_ESTABLISHED: family field is dataset source/length category, not biological family"
+  },
+  "record_integrity": {
+    "matched_count": 35112,
+    "issue_counts": {
+      "structure_pair_disagreement": 1,
+      "structure_length_mismatch": 1
+    },
+    "bad_records": [
+      {
+        "rna_id": "ASH1-E1",
+        "issues": [
+          "structure_length_mismatch",
+          "structure_pair_disagreement"
+        ]
+      }
+    ],
+    "ambiguous_sequence_counts": {
+      "train": 225,
+      "dev": 9
+    },
+    "ambiguous_symbols": [
+      "B",
+      "H",
+      "K",
+      "M",
+      "N",
+      "R",
+      "S",
+      "V",
+      "W",
+      "X",
+      "Y"
+    ],
+    "zero_pair_counts": {
+      "train": 31,
+      "dev": 0
+    }
+  },
+  "epoch_orders": [
+    {
+      "epoch": 1,
+      "source_sha256": "9543c6bd5bef939e30d88cf43eaa08eb4da8dcb121841541798021b784276248",
+      "count": 33356,
+      "duplicates": 0,
+      "missing_train_ids": 0,
+      "dev_ids_present": 0,
+      "length_mismatches": 0
+    },
+    {
+      "epoch": 2,
+      "source_sha256": "1f61912534339c708eae8aa845ad6d42d5477e8ad22e23e7bf5310a89ba5dd4a",
+      "count": 33356,
+      "duplicates": 0,
+      "missing_train_ids": 0,
+      "dev_ids_present": 0,
+      "length_mismatches": 0
+    },
+    {
+      "epoch": 3,
+      "source_sha256": "5d4b489951b7fc07dc8c3b1121ca4ff5bc4864ae259df5fa74bf87c57023209c",
+      "count": 33356,
+      "duplicates": 0,
+      "missing_train_ids": 0,
+      "dev_ids_present": 0,
+      "length_mismatches": 0
+    }
+  ],
+  "historical_results": [
+    {
+      "condition": "D1",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna_evidence_repair/DGRNA_DEV_PER_RNA_REEVAL.tsv",
+      "sha256": "7daff36a3c1a6669249e8b452458e52d7d32d0c9242cd6d7fcb17fce4f0a44f1",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.643808535486475,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 711,
+      "impossible_examples": [
+        "bpRNA_RFAM_84",
+        "bpRNA_RFAM_87",
+        "bpRNA_RFAM_120",
+        "bpRNA_RFAM_158",
+        "bpRNA_RFAM_164"
+      ]
+    },
+    {
+      "condition": "D2",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna_evidence_repair/DGRNA_DEV_PER_RNA_REEVAL.tsv",
+      "sha256": "7daff36a3c1a6669249e8b452458e52d7d32d0c9242cd6d7fcb17fce4f0a44f1",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.6095734415290104,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 786,
+      "impossible_examples": [
+        "bpRNA_RFAM_87",
+        "bpRNA_RFAM_120",
+        "bpRNA_RFAM_205",
+        "bpRNA_RFAM_277",
+        "bpRNA_RFAM_278"
+      ]
+    },
+    {
+      "condition": "D3",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna_evidence_repair/DGRNA_DEV_PER_RNA_REEVAL.tsv",
+      "sha256": "7daff36a3c1a6669249e8b452458e52d7d32d0c9242cd6d7fcb17fce4f0a44f1",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.6708607782330414,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 602,
+      "impossible_examples": [
+        "bpRNA_RFAM_84",
+        "bpRNA_RFAM_87",
+        "bpRNA_RFAM_120",
+        "bpRNA_RFAM_158",
+        "bpRNA_RFAM_164"
+      ]
+    },
+    {
+      "condition": "D4",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna_evidence_repair/DGRNA_DEV_PER_RNA_REEVAL.tsv",
+      "sha256": "7daff36a3c1a6669249e8b452458e52d7d32d0c9242cd6d7fcb17fce4f0a44f1",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.6095755135366856,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 798,
+      "impossible_examples": [
+        "bpRNA_RFAM_84",
+        "bpRNA_RFAM_87",
+        "bpRNA_RFAM_120",
+        "bpRNA_RFAM_158",
+        "bpRNA_RFAM_164"
+      ]
+    },
+    {
+      "condition": "D5",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna_evidence_repair/DGRNA_DEV_PER_RNA_REEVAL.tsv",
+      "sha256": "7daff36a3c1a6669249e8b452458e52d7d32d0c9242cd6d7fcb17fce4f0a44f1",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.7754431858361106,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 307,
+      "impossible_examples": [
+        "bpRNA_RFAM_120",
+        "bpRNA_RFAM_205",
+        "bpRNA_RFAM_277",
+        "bpRNA_RFAM_386",
+        "bpRNA_RFAM_723"
+      ]
+    },
+    {
+      "condition": "D6",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna_evidence_repair/DGRNA_DEV_PER_RNA_REEVAL.tsv",
+      "sha256": "7daff36a3c1a6669249e8b452458e52d7d32d0c9242cd6d7fcb17fce4f0a44f1",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.7659603284329267,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 334,
+      "impossible_examples": [
+        "bpRNA_RFAM_120",
+        "bpRNA_RFAM_205",
+        "bpRNA_RFAM_237",
+        "bpRNA_RFAM_386",
+        "bpRNA_RFAM_674"
+      ]
+    },
+    {
+      "condition": "C1",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/RINALMO_C1_DEV_SCORES.tsv",
+      "sha256": "3c970574334ea3cdb4ab99879f074292b3fa729b86fde4175b23d784f9c75613",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.7518821947712494,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 312,
+      "impossible_examples": [
+        "bpRNA_RFAM_3779",
+        "bpRNA_RFAM_5213",
+        "bpRNA_RFAM_6729",
+        "bpRNA_RFAM_7260",
+        "bpRNA_RFAM_9685"
+      ]
+    },
+    {
+      "condition": "C2",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/RINALMO_C2_DEV_SCORES.tsv",
+      "sha256": "1a2d92d84430c3293df313477274e17ab040f13df7c5ce25c750d8f78b73c508",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.7354669622849346,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 379,
+      "impossible_examples": [
+        "bpRNA_RFAM_2049",
+        "bpRNA_RFAM_2052",
+        "bpRNA_RFAM_3779",
+        "bpRNA_RFAM_5009",
+        "bpRNA_RFAM_5213"
+      ]
+    },
+    {
+      "condition": "C3",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/RINALMO_C3_DEV_SCORES.tsv",
+      "sha256": "b3886d01798e1497c47b58b7a5b3a25bc800db28cd5d9b162cda2c628672a257",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.7749565937954574,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 263,
+      "impossible_examples": [
+        "bpRNA_RFAM_3779",
+        "bpRNA_RFAM_5213",
+        "bpRNA_RFAM_6844",
+        "bpRNA_RFAM_7315",
+        "bpRNA_RFAM_7631"
+      ]
+    },
+    {
+      "condition": "C4",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/RINALMO_C4_DEV_SCORES.tsv",
+      "sha256": "db75a4ada6d6f54a722638e4e83b2098a6ac5ffc530000122865f319621798af",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.7702526211184098,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 309,
+      "impossible_examples": [
+        "bpRNA_RFAM_3779",
+        "bpRNA_RFAM_5213",
+        "bpRNA_RFAM_6844",
+        "bpRNA_RFAM_7315",
+        "bpRNA_RFAM_7631"
+      ]
+    },
+    {
+      "condition": "C5",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/RINALMO_C5_DEV_SCORES.tsv",
+      "sha256": "d9faf189e570ab014b3f9a2d4fb2f06bc7ab841da4ea55b40d785ad03e5dd268",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.7732563736469656,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 263,
+      "impossible_examples": [
+        "bpRNA_RFAM_164",
+        "bpRNA_RFAM_3779",
+        "bpRNA_RFAM_5213",
+        "bpRNA_RFAM_6844",
+        "bpRNA_RFAM_6952"
+      ]
+    },
+    {
+      "condition": "C6",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/RINALMO_C6_DEV_SCORES.tsv",
+      "sha256": "a0f5b765809aed02ee21d58a0590fde2b5a94279baa841ddb1f252a74fb46e2f",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.7632374345042062,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 319,
+      "impossible_examples": [
+        "bpRNA_RFAM_164",
+        "bpRNA_RFAM_2052",
+        "bpRNA_RFAM_3779",
+        "bpRNA_RFAM_5009",
+        "bpRNA_RFAM_5213"
+      ]
+    },
+    {
+      "condition": "SuperFold",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/superfold_ultrafold_matched_eval_20260929_140500/superfold_per_rna.tsv",
+      "sha256": "751a23ea2b776b15100f2c29aefa47365bef314a237b909df27fc8eb183902c5",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.5168292706417101,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 0,
+      "impossible_examples": []
+    },
+    {
+      "condition": "UltraFold",
+      "file": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/superfold_ultrafold_matched_eval_20260929_140500/ultrafold_per_rna.tsv",
+      "sha256": "8409f2e4e13dab85e895adcb733e1e83d0e7247d27d4a584e270df052b2b61d9",
+      "records": 1756,
+      "duplicate_ids": 0,
+      "missing_dev_ids": 0,
+      "unexpected_ids": 0,
+      "length_mismatch_count": 0,
+      "gold_count_mismatch_count": 0,
+      "gold_count_mismatch_examples": [],
+      "stored_f1_mismatch_count": 0,
+      "recomputed_macro_f1": 0.2692018509374986,
+      "predicted_pairs_exceed_one_partner_per_base_maximum": 0,
+      "impossible_examples": []
+    }
+  ],
+  "bpp": {
+    "rows": 35112,
+    "manifest_sha256": "b5f48f2bc562a40cb6b64b47ed35d45743350e5c581e418abcb8eaf1672c474d",
+    "rinalmo_manifest_identical": true,
+    "matrix_hash_mismatches": [],
+    "sequence_hash_mismatches": [],
+    "membership_equals_matched": true,
+    "engine_counts": {
+      "ETERNAFOLD_CACHED": 28332,
+      "VIENNARNA_COMPUTED_FROZEN": 6780
+    }
+  },
+  "historical_three_epoch_hours": {
+    "DGRNA": {
+      "D1": 1.7768555555555556,
+      "D2": 1.7701861111111112,
+      "D3": 1.782338888888889,
+      "D4": 1.7764222222222223,
+      "D5": 1.8210305555555555,
+      "D6": 1.8151666666666666
+    },
+    "RiNALMo": {
+      "C1": 0.6264555555555557,
+      "C2": 0.6161472222222223,
+      "C3": 0.6355361111111112,
+      "C4": 0.62205,
+      "C5": 1.1166833333333333,
+      "C6": 1.1092722222222222
+    }
+  },
+  "decoder_counterexample": {
+    "historical_threshold_pairs": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "canonical_pairs_deployed_pairs": [
+      [
+        0,
+        4
+      ]
+    ],
+    "same_output": false,
+    "historical_output_has_multiple_partners": true
+  },
+  "overall_status": "REQUIRES_PROTOCOL_REVIEW: historical decoder misidentified; no claim of bug-free prior runs"
+}

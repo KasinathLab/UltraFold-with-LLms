@@ -1,0 +1,29 @@
+{
+  "model_family": "DGRNA",
+  "foundation_checkpoint": "/home/vemu9934/.cache/torch/hub/checkpoints/checkpoint_best_100M.pt",
+  "foundation_sha256": "479cf6fb0f4b93a10dd6fd2d870862e8806eff2a86d5399ca942f1f50668708d",
+  "foundation_sha256_match": true,
+  "architecture": "rna_mamba2_L24 (100M)",
+  "foundation_param_count": 107507930,
+  "embedding_dim": 768,
+  "backbone_blocks": 24,
+  "fwd_layers": 12,
+  "bwd_layers": 12,
+  "attn_layers": 1,
+  "hidden_fc_layers": 12,
+  "lora_wrapped_sites": 62,
+  "lora_tensor_count": 124,
+  "lora_total_elements": 5965824,
+  "lora_rank": 32,
+  "lora_alpha": 32.0,
+  "lora_dropout": 0.0,
+  "lora_targets": [
+    "in_proj",
+    "out_proj",
+    "attn_layers",
+    "hidden_fc"
+  ],
+  "backbone_frozen": true,
+  "lora_trainable": true,
+  "python_env": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/.venv/bin/python"
+}

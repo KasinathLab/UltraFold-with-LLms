@@ -1,0 +1,18 @@
+{
+  "recorded_rows": 35112,
+  "counts": {
+    "train:RNET_INFERRED": 33131,
+    "train:MISSING_UNSUPPORTED_SEQUENCE_USER_APPROVED": 225,
+    "dev:RNET_INFERRED": 1747,
+    "dev:MISSING_UNSUPPORTED_SEQUENCE_USER_APPROVED": 9
+  },
+  "elapsed_seconds": 954.0530350310728,
+  "raw_output_ranges": {
+    "2A3_min": -0.005522139370441437,
+    "2A3_max": 1.0329856872558594,
+    "DMS_min": -0.02659374475479126,
+    "DMS_max": 1.0220224857330322
+  },
+  "manifest_sha256": "ba8c67a15dd995908b82226f62cc2bd9da126069fee463b1c06720286dcb49ee",
+  "weights_sha256_after": "c2aa45c14367863ece52d528d6c353ef40b66f7cb41539c19a042e87c7d3f215"
+}

@@ -1,0 +1,8 @@
+# Local generated artifacts remain outside the publication.
+*.log
+__pycache__/
+rnet-inference/
+rnet_pilot/
+rnet_pilot_v2/
+matched_rnet_cache/profiles/
+matched_rnet_cache/validity/

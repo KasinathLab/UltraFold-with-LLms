@@ -1,0 +1,6 @@
+# Local generated artifacts remain outside the publication.
+*.log
+__pycache__/
+results/
+pilot/
+*.npy

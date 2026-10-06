@@ -1,0 +1,72 @@
+[
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/dataset_35374_plus_22_WITH_SHAPE.json",
+    "sha256": "3f7150b5594dd0e56481c581c6eef84aab7f3dd5221c0abd751a24906b55b899",
+    "bytes": 127008608
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/benchmark_real.py",
+    "sha256": "978594a9976b933642742460e3d65c4f783eda18865450f52989be3c015c5bb7",
+    "bytes": 17412
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/source_evidence/run_full_6way_experiment.py",
+    "sha256": "42b2d9936d33e4fed812d402841c32ac874437346f70f7e13c42e2c91a502077",
+    "bytes": 34250
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/source_evidence/rinalmo_binary_adapter.py",
+    "sha256": "0783df7f1e1404a775b482d888bf58ea1fb807e1e8bb0f4d1d3331cb572f3641",
+    "bytes": 6937
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/source_evidence/RINALMO_FINAL_6WAY_GATE.py",
+    "sha256": "9cb3aac8409d5bc67f88523c1b2a1f2375ee3b19c0d8104f25eb2c27a1f5cdb7",
+    "bytes": 10586
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/run_dgrna_6way_training.py",
+    "sha256": "b99d0feed7a31eba8e4aed97b331e99d68a86429b133345b34b42f03f002ece4",
+    "bytes": 32855
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/dgrna_probe_head.py",
+    "sha256": "cc90d759f41103b1104ed4b83e2811623d1c157616aadad06b07f7bfab19fad7",
+    "bytes": 3744
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/binary_reactivity.py",
+    "sha256": "c5a590137cb6a63ed04ef84147a766cb3fe0c0265778109f0f17181fb3f72446",
+    "bytes": 4098
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/dgrna_backbone.py",
+    "sha256": "4a7570cf0f61391535c9050c6e029433fa990cf60cd190b7d59e858ebf8c2e96",
+    "bytes": 4861
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna_evidence_repair/PROFESSOR_12WAY_FINAL_GATE_V3.py",
+    "sha256": "a033d32fca3451775dc2882b37dc24368a515a086eff34059acd2182310b6f37",
+    "bytes": 15795
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/DGRNA_ALL_EPOCH_RESULTS.tsv",
+    "sha256": "1b119bc43848073c6eeebceebaf5955c3d8a2af1387d445f8104c39ae5ddcaa2",
+    "bytes": 2215
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/RINALMO_ALL_EPOCH_RESULTS.tsv",
+    "sha256": "e12c25887faef717536a73813e268843eb7e633b98697ba841d927222d86b410",
+    "bytes": 2207
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/master_workflow.log",
+    "sha256": "0e1cc16b305a92fff8ac79fdbaa17855b90ca9728483edbbbf5f45f4ffd0c350",
+    "bytes": 51773
+  },
+  {
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/dgrna_6way.log",
+    "sha256": "2b020fe7b6ef5c5c4085b71638fc6562436deb93dd10c0432d0c07c03f24a9ca",
+    "bytes": 48619
+  }
+]

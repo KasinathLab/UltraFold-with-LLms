@@ -1,0 +1,86 @@
+[
+  {
+    "rna_id": "ecoli_23S",
+    "length": 2904,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/bpp/ecoli_23S_bpp.npy",
+    "sha256": "aabff52748e003ca928851f82d009d6ab695812972d331220b4dbac2c9888a8e",
+    "policy": "New full-sequence EternaFold; no SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/physics_raw/ecoli_23S.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/physics_raw/ecoli_23S.posterior.txt"
+    ],
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "params_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a",
+    "posterior_sha256": "a7d39df6afc5e41bc7f69d28c849ca37fd920191f02b3deeaa5951b57dce6af5",
+    "seconds": 59.04145610611886
+  },
+  {
+    "rna_id": "cdiff_16S",
+    "length": 1503,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/bpp/cdiff_16S_bpp.npy",
+    "sha256": "93db5ab68149113fad1f5dd1750f8d93a1b64a3c0545818ac6d2d3df55e38b79",
+    "policy": "New full-sequence EternaFold; no SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/physics_raw/cdiff_16S.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/physics_raw/cdiff_16S.posterior.txt"
+    ],
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "params_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a",
+    "posterior_sha256": "a1159120b59ec2051e6c153209b22e98d942bc556e82331596535c937a2bd1f5",
+    "seconds": 9.964958361815661
+  },
+  {
+    "rna_id": "hvol_16S",
+    "length": 1474,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/bpp/hvol_16S_bpp.npy",
+    "sha256": "ec0c7161341f9ae92be04e66d84057d4851893731bfd1461c8cb30ed7254581f",
+    "policy": "New full-sequence EternaFold; no SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/physics_raw/hvol_16S.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/physics_raw/hvol_16S.posterior.txt"
+    ],
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "params_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a",
+    "posterior_sha256": "eea37c2228dbb7825af3be28da1c75ed91e2a78157ea11a8f757d2623cd3d4fb",
+    "seconds": 8.339123029261827
+  },
+  {
+    "rna_id": "ecoli_16S",
+    "length": 1542,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/bpp/ecoli_16S_bpp.npy",
+    "sha256": "a97f6daf21553766f28c0ab69ee4cd1a77b76cb861e60ff45b17fb37d51e349a",
+    "policy": "New full-sequence EternaFold; no SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/physics_raw/ecoli_16S.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/physics_raw/ecoli_16S.posterior.txt"
+    ],
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "params_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a",
+    "posterior_sha256": "30b8ec5f727d0f5197af492043dc3527968652379436121eb9ae98eabc7cd1b0",
+    "seconds": 10.00065124919638
+  }
+]

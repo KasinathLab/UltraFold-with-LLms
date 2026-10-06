@@ -1,0 +1,86 @@
+[
+  {
+    "condition": "D1",
+    "n_rnas": 6,
+    "contact_macro_f1": 0.6529984601244685,
+    "structure_macro_f1": 0.7533023517280135,
+    "checkpoint_sha256": "7a6d3147d1080989023c4fe1d230f4a4011cd0b08098e926108f327c643d9616"
+  },
+  {
+    "condition": "D2",
+    "n_rnas": 6,
+    "contact_macro_f1": 0.44384202933310074,
+    "structure_macro_f1": 0.5437270657644465,
+    "checkpoint_sha256": "ce890023d550bdfa2027d7e58af1e89d734f1b3f669a44dba404fccbc6322612"
+  },
+  {
+    "condition": "D3",
+    "n_rnas": 6,
+    "contact_macro_f1": 0.5111260553022378,
+    "structure_macro_f1": 0.7621062318096216,
+    "checkpoint_sha256": "64e4906f56b179481928c2cb14a5ce6156da36b574c470ea4b4db6ec69485b91"
+  },
+  {
+    "condition": "D4",
+    "n_rnas": 6,
+    "contact_macro_f1": 0.28142128990877596,
+    "structure_macro_f1": 0.454255415380397,
+    "checkpoint_sha256": "8d683894d4d721e703dfe2dfc91eda5f10cd25cf85c079a4d620ad453d2ad4d1"
+  },
+  {
+    "condition": "D5",
+    "n_rnas": 6,
+    "contact_macro_f1": 0.41147839849477313,
+    "structure_macro_f1": 0.5573624111544436,
+    "checkpoint_sha256": "117b765555f02ba2034e625b3c410f6384170c5a6b8ce6b13a9b36e3d8f29f74"
+  },
+  {
+    "condition": "D6",
+    "n_rnas": 6,
+    "contact_macro_f1": 0.2895300984958782,
+    "structure_macro_f1": 0.33520836028543516,
+    "checkpoint_sha256": "7d05f901d779b8471ba9b0e7415bf58f56e420d77f7efddd9b2f060f137a4a8f"
+  },
+  {
+    "condition": "C1",
+    "n_rnas": 6,
+    "contact_macro_f1": 0.6563527774593348,
+    "structure_macro_f1": 0.7490552773571642,
+    "checkpoint_sha256": "e682ccbbbf24f6c39156b2eff0a6e95f7e8278656c66f1d9f193962da42673e3"
+  },
+  {
+    "condition": "C2",
+    "n_rnas": 6,
+    "contact_macro_f1": 0.47784517249770536,
+    "structure_macro_f1": 0.5871295536513318,
+    "checkpoint_sha256": "b4c97fb54a75c56b21a6e9ae3539d630f789ec3eb57d7dfa0ada63f0c8045233"
+  },
+  {
+    "condition": "C3",
+    "n_rnas": 6,
+    "contact_macro_f1": 0.5519174825898584,
+    "structure_macro_f1": 0.7164518616633044,
+    "checkpoint_sha256": "73379da600affe7bdd5bd00db9e38b5ba6da3d250297f5334a250448c73c79af"
+  },
+  {
+    "condition": "C4",
+    "n_rnas": 6,
+    "contact_macro_f1": 0.40307771001690673,
+    "structure_macro_f1": 0.6450145124425475,
+    "checkpoint_sha256": "7afb1a8c09500c0c4777e193eb603248e916b7fa6d807ecb60c3d31e5fd764cf"
+  },
+  {
+    "condition": "C5",
+    "n_rnas": 6,
+    "contact_macro_f1": 0.4954917207003697,
+    "structure_macro_f1": 0.734177744025653,
+    "checkpoint_sha256": "3debbcfd2bd4e2ce6dc1987fb4cf5a0217e1e3604a127cffbcf393a59d1eb5a2"
+  },
+  {
+    "condition": "C6",
+    "n_rnas": 6,
+    "contact_macro_f1": 0.4272463640110699,
+    "structure_macro_f1": 0.5996864445789177,
+    "checkpoint_sha256": "b1a06efb5451ec7920d6e57c927dd7bde32bb1ae082d0b905697b3f9e0bcb3dd"
+  }
+]

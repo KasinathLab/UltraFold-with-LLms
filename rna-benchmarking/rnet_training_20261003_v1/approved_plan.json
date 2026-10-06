@@ -1,0 +1,257 @@
+{
+  "status": "USER_APPROVED_20261003",
+  "matrix": [
+    {
+      "family": "DGRNA",
+      "lora": true,
+      "encoding": "none",
+      "physics": true,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "01_DGRNA_loraON_none_physicsON"
+    },
+    {
+      "family": "DGRNA",
+      "lora": true,
+      "encoding": "none",
+      "physics": false,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "02_DGRNA_loraON_none_physicsOFF"
+    },
+    {
+      "family": "DGRNA",
+      "lora": true,
+      "encoding": "binary",
+      "physics": true,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "03_DGRNA_loraON_binary_physicsON"
+    },
+    {
+      "family": "DGRNA",
+      "lora": true,
+      "encoding": "binary",
+      "physics": false,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "04_DGRNA_loraON_binary_physicsOFF"
+    },
+    {
+      "family": "DGRNA",
+      "lora": true,
+      "encoding": "continuous",
+      "physics": true,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "05_DGRNA_loraON_continuous_physicsON"
+    },
+    {
+      "family": "DGRNA",
+      "lora": true,
+      "encoding": "continuous",
+      "physics": false,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "06_DGRNA_loraON_continuous_physicsOFF"
+    },
+    {
+      "family": "RiNALMo",
+      "lora": true,
+      "encoding": "none",
+      "physics": true,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "07_RiNALMo_loraON_none_physicsON"
+    },
+    {
+      "family": "RiNALMo",
+      "lora": true,
+      "encoding": "none",
+      "physics": false,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "08_RiNALMo_loraON_none_physicsOFF"
+    },
+    {
+      "family": "RiNALMo",
+      "lora": true,
+      "encoding": "binary",
+      "physics": true,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "09_RiNALMo_loraON_binary_physicsON"
+    },
+    {
+      "family": "RiNALMo",
+      "lora": true,
+      "encoding": "binary",
+      "physics": false,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "10_RiNALMo_loraON_binary_physicsOFF"
+    },
+    {
+      "family": "RiNALMo",
+      "lora": true,
+      "encoding": "continuous",
+      "physics": true,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "11_RiNALMo_loraON_continuous_physicsON"
+    },
+    {
+      "family": "RiNALMo",
+      "lora": true,
+      "encoding": "continuous",
+      "physics": false,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "12_RiNALMo_loraON_continuous_physicsOFF"
+    },
+    {
+      "family": "RiNALMo",
+      "lora": false,
+      "encoding": "none",
+      "physics": true,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "13_RiNALMo_loraOFF_none_physicsON"
+    },
+    {
+      "family": "RiNALMo",
+      "lora": false,
+      "encoding": "none",
+      "physics": false,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "14_RiNALMo_loraOFF_none_physicsOFF"
+    },
+    {
+      "family": "RiNALMo",
+      "lora": false,
+      "encoding": "binary",
+      "physics": true,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "15_RiNALMo_loraOFF_binary_physicsON"
+    },
+    {
+      "family": "RiNALMo",
+      "lora": false,
+      "encoding": "binary",
+      "physics": false,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "16_RiNALMo_loraOFF_binary_physicsOFF"
+    },
+    {
+      "family": "RiNALMo",
+      "lora": false,
+      "encoding": "continuous",
+      "physics": true,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "17_RiNALMo_loraOFF_continuous_physicsON"
+    },
+    {
+      "family": "RiNALMo",
+      "lora": false,
+      "encoding": "continuous",
+      "physics": false,
+      "epochs": 3,
+      "seeds": 1,
+      "fresh_initialization": true,
+      "id": "18_RiNALMo_loraOFF_continuous_physicsOFF"
+    }
+  ],
+  "new_runs": 18,
+  "comparison": "Fresh no-reactivity controls and frozen RiNALMo controls isolate reactivity and LoRA gains.",
+  "output_channel": "Raw RNet 2A3/SHAPE column 0; not experimentally measured",
+  "signal_policy": {
+    "continuous": "Raw finite predictions, no clipping or normalization",
+    "binary": "Within-RNA average rank; percentile >= 0.5 HIGH; explicit validity mask",
+    "unsupported": "234 complete profiles MISSING; retain all 35,112 RNAs"
+  },
+  "rinalmo_lora": {
+    "targets": "All 33 layers query/value; 66 sites",
+    "rank": 32,
+    "alpha": 32,
+    "dropout": 0,
+    "parameters": 5406720,
+    "status": "Candidate passed real-data preflight"
+  },
+  "dgrna_lora": {
+    "rank": 32,
+    "alpha": 32,
+    "targets": "Historical in_proj/out_proj/attn_layers/hidden_fc"
+  },
+  "selection": "Corrected structure decoder, full 1,756 dev macro-F1 after each epoch, tau=0.5, min_sep=4",
+  "initialization": "Historical fresh INIT assets; zero LoRA B; never use trained checkpoints or pilot weights",
+  "optimizer": {
+    "name": "AdamW",
+    "lora_lr": 5e-05,
+    "head_adapter_lr": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "clip": 1
+  },
+  "precision": "DGRNA BF16 backbone, FP32 head; RiNALMo FP32; eval backbone; checkpoint long RiNALMo activations",
+  "runtime": {
+    "DGRNA": {
+      "measured_interpolated_three_epoch_hours": 1.7562467575899738,
+      "planning_range_hours": [
+        2.6343701363849608,
+        5.2687402727699215
+      ],
+      "caveat": "Rough pilot extrapolation; includes a planning allowance for I/O, dev decoding and checkpoints. Not a measured full run."
+    },
+    "RiNALMo": {
+      "measured_interpolated_three_epoch_hours": 2.5412801122798685,
+      "planning_range_hours": [
+        3.8119201684198027,
+        7.6238403368396055
+      ],
+      "caveat": "Rough pilot extrapolation; includes a planning allowance for I/O, dev decoding and checkpoints. Not a measured full run."
+    }
+  },
+  "total_planning_range_hours": [
+    61.54926283934739,
+    123.09852567869478
+  ],
+  "prior_rnet_training_exposure": "UNKNOWN; no leakage-free claim",
+  "six_rna_panel": "Legacy development diagnostic, not used for tuning or selection",
+  "approval_gate": "User approved full launch in this conversation on 2026-10-03.",
+  "authorization": "User: lets launch it make sure it is detachable; test training before detaching.",
+  "warmup": {
+    "DGRNA": "500 steps, both parameter groups",
+    "RiNALMo": "500 steps for new LoRA only; historical head/adapters constant 1e-4"
+  },
+  "seeds": {
+    "DGRNA": 20260914,
+    "RiNALMo": 20260912
+  },
+  "checkpoint_interval_steps": 1000,
+  "failure_policy": "No skipped RNAs or changed precision; restart same condition from atomic checkpoint at most twice."
+}

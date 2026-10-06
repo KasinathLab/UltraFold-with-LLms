@@ -1,0 +1,83 @@
+{
+  "sources": [
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/dgrna_backbone.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/dgrna/dgrna_backbone.py",
+      "sha256": "4a7570cf0f61391535c9050c6e029433fa990cf60cd190b7d59e858ebf8c2e96"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/lora_dgrna.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/dgrna/lora_dgrna.py",
+      "sha256": "0b0226387cf0e473a8ba625ef941f9df0fcdbddc8fe68b7feaafa0fd729e62a7"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/dgrna_probe_head.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/dgrna/dgrna_probe_head.py",
+      "sha256": "cc90d759f41103b1104ed4b83e2811623d1c157616aadad06b07f7bfab19fad7"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/binary_adapter.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/dgrna/binary_adapter.py",
+      "sha256": "431303e9f1a0bd79612e74d828b046f3d07f60b87c0322d22869a4cc19b1c3b9"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/binary_reactivity.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/dgrna/binary_reactivity.py",
+      "sha256": "c5a590137cb6a63ed04ef84147a766cb3fe0c0265778109f0f17181fb3f72446"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/run_dgrna_6way_training.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/dgrna/run_dgrna_6way_training.py",
+      "sha256": "b99d0feed7a31eba8e4aed97b331e99d68a86429b133345b34b42f03f002ece4"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/source_evidence/rinalmo_probe_head.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/rinalmo/rinalmo_probe_head.py",
+      "sha256": "9ff56d305efa8d0add9cd8355c66f6d31bd8816a3fcae9a0ca74c2f977bcaee4"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/source_evidence/rinalmo_binary_adapter.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/rinalmo/rinalmo_binary_adapter.py",
+      "sha256": "0783df7f1e1404a775b482d888bf58ea1fb807e1e8bb0f4d1d3331cb572f3641"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/source_evidence/run_full_6way_experiment.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/rinalmo/run_full_6way_experiment.py",
+      "sha256": "42b2d9936d33e4fed812d402841c32ac874437346f70f7e13c42e2c91a502077"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/third_party/DGRNA/__init__.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/DGRNA_vendor/__init__.py",
+      "sha256": "b719d10464f681c31f541136e589a71143929de4a1b914ee2f13cde851a32895"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/third_party/DGRNA/mamba2_pretrained.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/DGRNA_vendor/mamba2_pretrained.py",
+      "sha256": "6a33cdca8747866858bf53420d353e4a24adad99538d282e53fb2ff140c5001b"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/third_party/DGRNA/data.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/DGRNA_vendor/data.py",
+      "sha256": "796e08cb2d48c8c90fc94085fdee5e63975b1f566c6f38519ab0ad75f337dc24"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/third_party/DGRNA/constants.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/DGRNA_vendor/constants.py",
+      "sha256": "c31d449f0150d9fa45a04555af6a191c133729235b22520feed8d2a33bbe2e9c"
+    },
+    {
+      "source": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/benchmark_real.py",
+      "snapshot": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/source_snapshot/benchmark_real.py",
+      "sha256": "978594a9976b933642742460e3d65c4f783eda18865450f52989be3c015c5bb7"
+    }
+  ],
+  "versions": {
+    "torch": "2.5.1+cu121",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "transformers": "5.12.1",
+    "multimolecule": "0.2.0",
+    "mamba-ssm": "2.2.6.post3",
+    "flash-attn": "2.8.3.post1"
+  }
+}

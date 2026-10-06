@@ -1,0 +1,41 @@
+{
+  "task": "historical_checkpoints_paired_decoder_reevaluation",
+  "pilot": true,
+  "dataset_sha256": "3f7150b5594dd0e56481c581c6eef84aab7f3dd5221c0abd751a24906b55b899",
+  "dev_ids_sha256": "ce35fde12a00849ace40c2e446754288dd96f94ec617646ac434d40bc2458024",
+  "dev_count": 1756,
+  "evaluated_ids": [
+    "bpRNA_RFAM_40455",
+    "bpRNA_RFAM_31828",
+    "bpRNA_RFAM_6979",
+    "bpRNA_RFAM_27251",
+    "bpRNA_RFAM_5886",
+    "bpRNA_RFAM_42080",
+    "bpRNA_RFAM_40418",
+    "bpRNA_RFAM_38966",
+    "bpRNA_CRW_54683"
+  ],
+  "tau": 0.5,
+  "min_sep": 4,
+  "contact_decoder": "benchmark_real.pairs_threshold",
+  "structure_decoder": "benchmark_real.pairs_deployed: nested DP <=600; greedy >600",
+  "physics": "unchanged Prompt14 cache; ON in odd numbered conditions",
+  "reactivity": "historical SYNTHETIC_BINARY_REACTIVITY_PROXY with original per-backbone encoder",
+  "model_training": false,
+  "checkpoint_modification": false,
+  "torch_version": "2.5.1+cu121",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "tf32_matmul": true,
+  "tf32_cudnn": true,
+  "source_sha256": {
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/structure_decoder_reeval_20261002_v1/reevaluate.py": "5b7b5c98705d1d00f8b61813e57676b5271664d5e741b93972c2cd4c043e9fae",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/benchmark_real.py": "978594a9976b933642742460e3d65c4f783eda18865450f52989be3c015c5bb7",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/dgrna_backbone.py": "4a7570cf0f61391535c9050c6e029433fa990cf60cd190b7d59e858ebf8c2e96",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/dgrna_probe_head.py": "cc90d759f41103b1104ed4b83e2811623d1c157616aadad06b07f7bfab19fad7",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/binary_adapter.py": "431303e9f1a0bd79612e74d828b046f3d07f60b87c0322d22869a4cc19b1c3b9",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/binary_reactivity.py": "c5a590137cb6a63ed04ef84147a766cb3fe0c0265778109f0f17181fb3f72446",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/source_evidence/lora_dgrna.py": "0b0226387cf0e473a8ba625ef941f9df0fcdbddc8fe68b7feaafa0fd729e62a7",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/source_evidence/rinalmo_probe_head.py": "9ff56d305efa8d0add9cd8355c66f6d31bd8816a3fcae9a0ca74c2f977bcaee4",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/source_evidence/rinalmo_binary_adapter.py": "0783df7f1e1404a775b482d888bf58ea1fb807e1e8bb0f4d1d3331cb572f3641"
+  }
+}

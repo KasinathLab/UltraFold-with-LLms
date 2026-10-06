@@ -1,0 +1,1624 @@
+{
+  "foundation": "multimolecule/rinalmo-giga-ss",
+  "backbone_parameters": 649239051,
+  "config": {
+    "hidden_size": 1280,
+    "num_hidden_layers": 33,
+    "intermediate_size": 5120,
+    "num_attention_heads": 20,
+    "attention_dropout": 0.1,
+    "hidden_dropout": 0.1,
+    "max_position_embeddings": 1024,
+    "token_dropout": true
+  },
+  "linear_modules": [
+    {
+      "name": "encoder.layer.0.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.0.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.0.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.0.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.0.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.0.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.0.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.1.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.1.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.1.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.1.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.1.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.1.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.1.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.2.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.2.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.2.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.2.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.2.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.2.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.2.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.3.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.3.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.3.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.3.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.3.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.3.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.3.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.4.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.4.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.4.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.4.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.4.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.4.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.4.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.5.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.5.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.5.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.5.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.5.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.5.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.5.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.6.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.6.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.6.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.6.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.6.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.6.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.6.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.7.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.7.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.7.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.7.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.7.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.7.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.7.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.8.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.8.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.8.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.8.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.8.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.8.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.8.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.9.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.9.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.9.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.9.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.9.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.9.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.9.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.10.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.10.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.10.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.10.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.10.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.10.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.10.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.11.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.11.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.11.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.11.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.11.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.11.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.11.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.12.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.12.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.12.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.12.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.12.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.12.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.12.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.13.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.13.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.13.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.13.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.13.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.13.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.13.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.14.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.14.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.14.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.14.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.14.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.14.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.14.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.15.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.15.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.15.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.15.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.15.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.15.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.15.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.16.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.16.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.16.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.16.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.16.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.16.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.16.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.17.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.17.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.17.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.17.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.17.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.17.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.17.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.18.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.18.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.18.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.18.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.18.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.18.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.18.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.19.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.19.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.19.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.19.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.19.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.19.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.19.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.20.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.20.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.20.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.20.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.20.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.20.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.20.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.21.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.21.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.21.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.21.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.21.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.21.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.21.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.22.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.22.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.22.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.22.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.22.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.22.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.22.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.23.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.23.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.23.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.23.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.23.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.23.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.23.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.24.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.24.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.24.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.24.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.24.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.24.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.24.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.25.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.25.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.25.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.25.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.25.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.25.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.25.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.26.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.26.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.26.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.26.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.26.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.26.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.26.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.27.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.27.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.27.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.27.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.27.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.27.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.27.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.28.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.28.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.28.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.28.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.28.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.28.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.28.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.29.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.29.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.29.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.29.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.29.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.29.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.29.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.30.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.30.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.30.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.30.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.30.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.30.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.30.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.31.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.31.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.31.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.31.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.31.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.31.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.31.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.32.attention.self.query",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.32.attention.self.key",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.32.attention.self.value",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.32.attention.output.dense",
+      "in_features": 1280,
+      "out_features": 1280,
+      "base_elements": 1638400
+    },
+    {
+      "name": "encoder.layer.32.intermediate.linear",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.32.intermediate.linear_gate",
+      "in_features": 1280,
+      "out_features": 3413,
+      "base_elements": 4368640
+    },
+    {
+      "name": "encoder.layer.32.output.dense",
+      "in_features": 3413,
+      "out_features": 1280,
+      "base_elements": 4368640
+    }
+  ],
+  "candidate_plans": [
+    {
+      "name": "query_value_r32",
+      "rank": 32,
+      "alpha": 32,
+      "dropout": 0.0,
+      "sites": 66,
+      "lora_tensor_count": 132,
+      "lora_parameters": 5406720,
+      "targets": [
+        "encoder.layer.0.attention.self.query",
+        "encoder.layer.0.attention.self.value",
+        "encoder.layer.1.attention.self.query",
+        "encoder.layer.1.attention.self.value",
+        "encoder.layer.2.attention.self.query",
+        "encoder.layer.2.attention.self.value",
+        "encoder.layer.3.attention.self.query",
+        "encoder.layer.3.attention.self.value",
+        "encoder.layer.4.attention.self.query",
+        "encoder.layer.4.attention.self.value",
+        "encoder.layer.5.attention.self.query",
+        "encoder.layer.5.attention.self.value",
+        "encoder.layer.6.attention.self.query",
+        "encoder.layer.6.attention.self.value",
+        "encoder.layer.7.attention.self.query",
+        "encoder.layer.7.attention.self.value",
+        "encoder.layer.8.attention.self.query",
+        "encoder.layer.8.attention.self.value",
+        "encoder.layer.9.attention.self.query",
+        "encoder.layer.9.attention.self.value",
+        "encoder.layer.10.attention.self.query",
+        "encoder.layer.10.attention.self.value",
+        "encoder.layer.11.attention.self.query",
+        "encoder.layer.11.attention.self.value",
+        "encoder.layer.12.attention.self.query",
+        "encoder.layer.12.attention.self.value",
+        "encoder.layer.13.attention.self.query",
+        "encoder.layer.13.attention.self.value",
+        "encoder.layer.14.attention.self.query",
+        "encoder.layer.14.attention.self.value",
+        "encoder.layer.15.attention.self.query",
+        "encoder.layer.15.attention.self.value",
+        "encoder.layer.16.attention.self.query",
+        "encoder.layer.16.attention.self.value",
+        "encoder.layer.17.attention.self.query",
+        "encoder.layer.17.attention.self.value",
+        "encoder.layer.18.attention.self.query",
+        "encoder.layer.18.attention.self.value",
+        "encoder.layer.19.attention.self.query",
+        "encoder.layer.19.attention.self.value",
+        "encoder.layer.20.attention.self.query",
+        "encoder.layer.20.attention.self.value",
+        "encoder.layer.21.attention.self.query",
+        "encoder.layer.21.attention.self.value",
+        "encoder.layer.22.attention.self.query",
+        "encoder.layer.22.attention.self.value",
+        "encoder.layer.23.attention.self.query",
+        "encoder.layer.23.attention.self.value",
+        "encoder.layer.24.attention.self.query",
+        "encoder.layer.24.attention.self.value",
+        "encoder.layer.25.attention.self.query",
+        "encoder.layer.25.attention.self.value",
+        "encoder.layer.26.attention.self.query",
+        "encoder.layer.26.attention.self.value",
+        "encoder.layer.27.attention.self.query",
+        "encoder.layer.27.attention.self.value",
+        "encoder.layer.28.attention.self.query",
+        "encoder.layer.28.attention.self.value",
+        "encoder.layer.29.attention.self.query",
+        "encoder.layer.29.attention.self.value",
+        "encoder.layer.30.attention.self.query",
+        "encoder.layer.30.attention.self.value",
+        "encoder.layer.31.attention.self.query",
+        "encoder.layer.31.attention.self.value",
+        "encoder.layer.32.attention.self.query",
+        "encoder.layer.32.attention.self.value"
+      ]
+    },
+    {
+      "name": "query_key_value_output_r16",
+      "rank": 16,
+      "alpha": 16,
+      "dropout": 0.0,
+      "sites": 132,
+      "lora_tensor_count": 264,
+      "lora_parameters": 5406720,
+      "targets": [
+        "encoder.layer.0.attention.self.query",
+        "encoder.layer.0.attention.self.key",
+        "encoder.layer.0.attention.self.value",
+        "encoder.layer.0.attention.output.dense",
+        "encoder.layer.1.attention.self.query",
+        "encoder.layer.1.attention.self.key",
+        "encoder.layer.1.attention.self.value",
+        "encoder.layer.1.attention.output.dense",
+        "encoder.layer.2.attention.self.query",
+        "encoder.layer.2.attention.self.key",
+        "encoder.layer.2.attention.self.value",
+        "encoder.layer.2.attention.output.dense",
+        "encoder.layer.3.attention.self.query",
+        "encoder.layer.3.attention.self.key",
+        "encoder.layer.3.attention.self.value",
+        "encoder.layer.3.attention.output.dense",
+        "encoder.layer.4.attention.self.query",
+        "encoder.layer.4.attention.self.key",
+        "encoder.layer.4.attention.self.value",
+        "encoder.layer.4.attention.output.dense",
+        "encoder.layer.5.attention.self.query",
+        "encoder.layer.5.attention.self.key",
+        "encoder.layer.5.attention.self.value",
+        "encoder.layer.5.attention.output.dense",
+        "encoder.layer.6.attention.self.query",
+        "encoder.layer.6.attention.self.key",
+        "encoder.layer.6.attention.self.value",
+        "encoder.layer.6.attention.output.dense",
+        "encoder.layer.7.attention.self.query",
+        "encoder.layer.7.attention.self.key",
+        "encoder.layer.7.attention.self.value",
+        "encoder.layer.7.attention.output.dense",
+        "encoder.layer.8.attention.self.query",
+        "encoder.layer.8.attention.self.key",
+        "encoder.layer.8.attention.self.value",
+        "encoder.layer.8.attention.output.dense",
+        "encoder.layer.9.attention.self.query",
+        "encoder.layer.9.attention.self.key",
+        "encoder.layer.9.attention.self.value",
+        "encoder.layer.9.attention.output.dense",
+        "encoder.layer.10.attention.self.query",
+        "encoder.layer.10.attention.self.key",
+        "encoder.layer.10.attention.self.value",
+        "encoder.layer.10.attention.output.dense",
+        "encoder.layer.11.attention.self.query",
+        "encoder.layer.11.attention.self.key",
+        "encoder.layer.11.attention.self.value",
+        "encoder.layer.11.attention.output.dense",
+        "encoder.layer.12.attention.self.query",
+        "encoder.layer.12.attention.self.key",
+        "encoder.layer.12.attention.self.value",
+        "encoder.layer.12.attention.output.dense",
+        "encoder.layer.13.attention.self.query",
+        "encoder.layer.13.attention.self.key",
+        "encoder.layer.13.attention.self.value",
+        "encoder.layer.13.attention.output.dense",
+        "encoder.layer.14.attention.self.query",
+        "encoder.layer.14.attention.self.key",
+        "encoder.layer.14.attention.self.value",
+        "encoder.layer.14.attention.output.dense",
+        "encoder.layer.15.attention.self.query",
+        "encoder.layer.15.attention.self.key",
+        "encoder.layer.15.attention.self.value",
+        "encoder.layer.15.attention.output.dense",
+        "encoder.layer.16.attention.self.query",
+        "encoder.layer.16.attention.self.key",
+        "encoder.layer.16.attention.self.value",
+        "encoder.layer.16.attention.output.dense",
+        "encoder.layer.17.attention.self.query",
+        "encoder.layer.17.attention.self.key",
+        "encoder.layer.17.attention.self.value",
+        "encoder.layer.17.attention.output.dense",
+        "encoder.layer.18.attention.self.query",
+        "encoder.layer.18.attention.self.key",
+        "encoder.layer.18.attention.self.value",
+        "encoder.layer.18.attention.output.dense",
+        "encoder.layer.19.attention.self.query",
+        "encoder.layer.19.attention.self.key",
+        "encoder.layer.19.attention.self.value",
+        "encoder.layer.19.attention.output.dense",
+        "encoder.layer.20.attention.self.query",
+        "encoder.layer.20.attention.self.key",
+        "encoder.layer.20.attention.self.value",
+        "encoder.layer.20.attention.output.dense",
+        "encoder.layer.21.attention.self.query",
+        "encoder.layer.21.attention.self.key",
+        "encoder.layer.21.attention.self.value",
+        "encoder.layer.21.attention.output.dense",
+        "encoder.layer.22.attention.self.query",
+        "encoder.layer.22.attention.self.key",
+        "encoder.layer.22.attention.self.value",
+        "encoder.layer.22.attention.output.dense",
+        "encoder.layer.23.attention.self.query",
+        "encoder.layer.23.attention.self.key",
+        "encoder.layer.23.attention.self.value",
+        "encoder.layer.23.attention.output.dense",
+        "encoder.layer.24.attention.self.query",
+        "encoder.layer.24.attention.self.key",
+        "encoder.layer.24.attention.self.value",
+        "encoder.layer.24.attention.output.dense",
+        "encoder.layer.25.attention.self.query",
+        "encoder.layer.25.attention.self.key",
+        "encoder.layer.25.attention.self.value",
+        "encoder.layer.25.attention.output.dense",
+        "encoder.layer.26.attention.self.query",
+        "encoder.layer.26.attention.self.key",
+        "encoder.layer.26.attention.self.value",
+        "encoder.layer.26.attention.output.dense",
+        "encoder.layer.27.attention.self.query",
+        "encoder.layer.27.attention.self.key",
+        "encoder.layer.27.attention.self.value",
+        "encoder.layer.27.attention.output.dense",
+        "encoder.layer.28.attention.self.query",
+        "encoder.layer.28.attention.self.key",
+        "encoder.layer.28.attention.self.value",
+        "encoder.layer.28.attention.output.dense",
+        "encoder.layer.29.attention.self.query",
+        "encoder.layer.29.attention.self.key",
+        "encoder.layer.29.attention.self.value",
+        "encoder.layer.29.attention.output.dense",
+        "encoder.layer.30.attention.self.query",
+        "encoder.layer.30.attention.self.key",
+        "encoder.layer.30.attention.self.value",
+        "encoder.layer.30.attention.output.dense",
+        "encoder.layer.31.attention.self.query",
+        "encoder.layer.31.attention.self.key",
+        "encoder.layer.31.attention.self.value",
+        "encoder.layer.31.attention.output.dense",
+        "encoder.layer.32.attention.self.query",
+        "encoder.layer.32.attention.self.key",
+        "encoder.layer.32.attention.self.value",
+        "encoder.layer.32.attention.output.dense"
+      ]
+    }
+  ]
+}

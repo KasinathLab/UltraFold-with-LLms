@@ -1,0 +1,7 @@
+{
+  "verified_rows": 35112,
+  "inferred_rows": 34878,
+  "unsupported_missing_rows": 234,
+  "status": "PASS",
+  "manifest_sha256": "ba8c67a15dd995908b82226f62cc2bd9da126069fee463b1c06720286dcb49ee"
+}

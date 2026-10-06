@@ -1,0 +1,33 @@
+{
+  "exact_model_identifier": "multimolecule/rinalmo-giga-ss",
+  "exact_model_class": "multimolecule.models.rinalmo.modeling_rinalmo.RiNALMoForSecondaryStructurePrediction",
+  "tokenizer_class": "multimolecule.tokenisers.rna.tokenization_rna.RnaTokenizer",
+  "local_checkpoint_cache_path": "/home/vemu9934/.cache/huggingface/hub/models--multimolecule--rinalmo-giga-ss/snapshots/91fb955de36712b0910b4ea058bb08679eb6edf9",
+  "checkpoint_file_sha256": {
+    "config.json": "863bdd426aefb6a87f27bca8c99e90406a7b9cfccc1abf88b9877da317fd6191",
+    "model.safetensors": "1a614f0ae5a865f7ba0f7b550b599b89c324854c4662086a0c594df2c8921b3c",
+    "tokenizer_config.json": "a24dcb1791884b7227e37b14369a865c9885d2ec3d26819bc1be7bae846f12e8",
+    "vocab.txt": "f55f023afd2901f57ba508105ef48a699afc609b927812dc8f687df42a1ee5f1"
+  },
+  "config_file_sha256": "863bdd426aefb6a87f27bca8c99e90406a7b9cfccc1abf88b9877da317fd6191",
+  "hidden_dimension": 1280,
+  "number_of_layers": 33,
+  "parameter_count": 651171780,
+  "max_position_embeddings": 1024,
+  "positional_encoding_implementation": "multimolecule.modules.embeddings.rotary.RotaryEmbedding",
+  "position_embedding_type": "RoPE (Rotary Position Embeddings)",
+  "uses_learned_absolute_or_rope": "RoPE",
+  "tokenizer_bos_eos_behavior": {
+    "bos_token": "<s>",
+    "bos_token_id": 1,
+    "eos_token": "</s>",
+    "eos_token_id": 2,
+    "pad_token_id": 0,
+    "adds_bos_front": true,
+    "adds_eos_end": true
+  },
+  "sequence_to_token_offset": {
+    "description": "Token 0 is <s> (BOS), tokens 1 to L are sequence residues, token L+1 is </s> (EOS)",
+    "offset": 1
+  }
+}

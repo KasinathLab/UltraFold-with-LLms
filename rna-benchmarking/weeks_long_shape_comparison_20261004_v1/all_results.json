@@ -1,0 +1,1001 @@
+{
+  "status": "COMPLETE",
+  "full_RNA_references": 4,
+  "conditions": 30,
+  "protocol": "Common overlapping 1000 nt windows, stride 512; full-RNA greedy decode",
+  "signal": "Measured Weeks SHAPE; full-RNA binarization before slicing",
+  "summaries": [
+    {
+      "condition": "old_D1",
+      "config": {
+        "generation": "old12",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "none",
+        "placement": "none",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.5457863831563096,
+          "micro_f1": 0.545774647887324,
+          "tp": 1085,
+          "fp": 685,
+          "fn": 1121
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.37487258293160797,
+          "micro_f1": 0.33110849365266326,
+          "tp": 1265,
+          "fp": 4170,
+          "fn": 941
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/checkpoints/D1/best.pt",
+      "checkpoint_sha256": "7a6d3147d1080989023c4fe1d230f4a4011cd0b08098e926108f327c643d9616",
+      "runtime_seconds": 8.629707377869636,
+      "peak_vram_gb": 3.11179780960083
+    },
+    {
+      "condition": "old_D2",
+      "config": {
+        "generation": "old12",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "none",
+        "placement": "none",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.4086097241237918,
+          "micro_f1": 0.40901298065148173,
+          "tp": 835,
+          "fp": 1042,
+          "fn": 1371
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.24990112786242283,
+          "micro_f1": 0.22379871358304956,
+          "tp": 1183,
+          "fp": 7183,
+          "fn": 1023
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/checkpoints/D2/best.pt",
+      "checkpoint_sha256": "ce890023d550bdfa2027d7e58af1e89d734f1b3f669a44dba404fccbc6322612",
+      "runtime_seconds": 2.688526143785566,
+      "peak_vram_gb": 2.6312289237976074
+    },
+    {
+      "condition": "old_D3",
+      "config": {
+        "generation": "old12",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "late",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.5367681295985035,
+          "micro_f1": 0.532972972972973,
+          "tp": 986,
+          "fp": 508,
+          "fn": 1220
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.3340297385952808,
+          "micro_f1": 0.2445997458703939,
+          "tp": 1155,
+          "fp": 6083,
+          "fn": 1051
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/checkpoints/D3/best.pt",
+      "checkpoint_sha256": "64e4906f56b179481928c2cb14a5ce6156da36b574c470ea4b4db6ec69485b91",
+      "runtime_seconds": 2.7314865333028138,
+      "peak_vram_gb": 3.1117935180664062
+    },
+    {
+      "condition": "old_D4",
+      "config": {
+        "generation": "old12",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "late",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.4699127853330437,
+          "micro_f1": 0.4617744822296088,
+          "tp": 903,
+          "fp": 802,
+          "fn": 1303
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.2592029723015423,
+          "micro_f1": 0.24750795334040296,
+          "tp": 1167,
+          "fp": 6057,
+          "fn": 1039
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/checkpoints/D4/best.pt",
+      "checkpoint_sha256": "8d683894d4d721e703dfe2dfc91eda5f10cd25cf85c079a4d620ad453d2ad4d1",
+      "runtime_seconds": 2.7288095308467746,
+      "peak_vram_gb": 2.631230354309082
+    },
+    {
+      "condition": "old_D5",
+      "config": {
+        "generation": "old12",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.5235070024774815,
+          "micro_f1": 0.5137018114259173,
+          "tp": 1106,
+          "fp": 994,
+          "fn": 1100
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.19941532510655618,
+          "micro_f1": 0.19235133150904357,
+          "tp": 1441,
+          "fp": 11336,
+          "fn": 765
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/checkpoints/D5/best.pt",
+      "checkpoint_sha256": "117b765555f02ba2034e625b3c410f6384170c5a6b8ce6b13a9b36e3d8f29f74",
+      "runtime_seconds": 2.764866746030748,
+      "peak_vram_gb": 3.119349479675293
+    },
+    {
+      "condition": "old_D6",
+      "config": {
+        "generation": "old12",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.4126610825856893,
+          "micro_f1": 0.3928304705003734,
+          "tp": 789,
+          "fp": 1022,
+          "fn": 1417
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.20797013811138665,
+          "micro_f1": 0.18977332630469163,
+          "tp": 1080,
+          "fp": 8096,
+          "fn": 1126
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/professor unified dgrna rinalmo/dgrna/checkpoints/D6/best.pt",
+      "checkpoint_sha256": "7d05f901d779b8471ba9b0e7415bf58f56e420d77f7efddd9b2f060f137a4a8f",
+      "runtime_seconds": 2.7282937387935817,
+      "peak_vram_gb": 2.6389808654785156
+    },
+    {
+      "condition": "old_C1",
+      "config": {
+        "generation": "old12",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "none",
+        "placement": "none",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.41712316296898333,
+          "micro_f1": 0.39062800076819665,
+          "tp": 1017,
+          "fp": 1984,
+          "fn": 1189
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.09652150632600809,
+          "micro_f1": 0.04362185920073169,
+          "tp": 1717,
+          "fp": 74799,
+          "fn": 489
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/checkpoints/C1/best.pt",
+      "checkpoint_sha256": "e682ccbbbf24f6c39156b2eff0a6e95f7e8278656c66f1d9f193962da42673e3",
+      "runtime_seconds": 2.749561319127679,
+      "peak_vram_gb": 5.324364185333252
+    },
+    {
+      "condition": "old_C2",
+      "config": {
+        "generation": "old12",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "none",
+        "placement": "none",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.37270788716799574,
+          "micro_f1": 0.34969685116370036,
+          "tp": 894,
+          "fp": 2013,
+          "fn": 1312
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.07909559756801561,
+          "micro_f1": 0.04307561484394722,
+          "tp": 1621,
+          "fp": 71436,
+          "fn": 585
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/checkpoints/C2/best.pt",
+      "checkpoint_sha256": "b4c97fb54a75c56b21a6e9ae3539d630f789ec3eb57d7dfa0ada63f0c8045233",
+      "runtime_seconds": 2.6755876620300114,
+      "peak_vram_gb": 4.843718528747559
+    },
+    {
+      "condition": "old_C3",
+      "config": {
+        "generation": "old12",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "binary",
+        "placement": "late",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.43095268668197384,
+          "micro_f1": 0.39791666666666664,
+          "tp": 955,
+          "fp": 1639,
+          "fn": 1251
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.09795353489628558,
+          "micro_f1": 0.04933101356448906,
+          "tp": 1602,
+          "fp": 61141,
+          "fn": 604
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/checkpoints/C3/best.pt",
+      "checkpoint_sha256": "73379da600affe7bdd5bd00db9e38b5ba6da3d250297f5334a250448c73c79af",
+      "runtime_seconds": 2.7474946677684784,
+      "peak_vram_gb": 5.324365615844727
+    },
+    {
+      "condition": "old_C4",
+      "config": {
+        "generation": "old12",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "binary",
+        "placement": "late",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.3728315555781347,
+          "micro_f1": 0.3461781427668983,
+          "tp": 822,
+          "fp": 1721,
+          "fn": 1384
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.0891788082287725,
+          "micro_f1": 0.04688304997424008,
+          "tp": 1456,
+          "fp": 58450,
+          "fn": 750
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/checkpoints/C4/best.pt",
+      "checkpoint_sha256": "7afb1a8c09500c0c4777e193eb603248e916b7fa6d807ecb60c3d31e5fd764cf",
+      "runtime_seconds": 2.713812972884625,
+      "peak_vram_gb": 4.843719959259033
+    },
+    {
+      "condition": "old_C5",
+      "config": {
+        "generation": "old12",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.4232700839693231,
+          "micro_f1": 0.3925601750547046,
+          "tp": 897,
+          "fp": 1467,
+          "fn": 1309
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.10922879064005145,
+          "micro_f1": 0.054959067137286786,
+          "tp": 1487,
+          "fp": 50420,
+          "fn": 719
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/checkpoints/C5/best.pt",
+      "checkpoint_sha256": "3debbcfd2bd4e2ce6dc1987fb4cf5a0217e1e3604a127cffbcf393a59d1eb5a2",
+      "runtime_seconds": 2.75589202856645,
+      "peak_vram_gb": 5.339332580566406
+    },
+    {
+      "condition": "old_C6",
+      "config": {
+        "generation": "old12",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.3859058653137404,
+          "micro_f1": 0.35628227194492257,
+          "tp": 828,
+          "fp": 1614,
+          "fn": 1378
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.11483685192454515,
+          "micro_f1": 0.05372257053291536,
+          "tp": 1371,
+          "fp": 47463,
+          "fn": 835
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rinalmo professor 6way repair/checkpoints/C6/best.pt",
+      "checkpoint_sha256": "b1a06efb5451ec7920d6e57c927dd7bde32bb1ae082d0b905697b3f9e0bcb3dd",
+      "runtime_seconds": 2.7055333931930363,
+      "peak_vram_gb": 4.859106540679932
+    },
+    {
+      "condition": "new_01_DGRNA_loraON_none_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "none",
+        "placement": "none",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.5131323187102994,
+          "micro_f1": 0.5131271120353522,
+          "tp": 987,
+          "fp": 654,
+          "fn": 1219
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.3478264719266204,
+          "micro_f1": 0.3432246747551528,
+          "tp": 1174,
+          "fp": 3461,
+          "fn": 1032
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/01_DGRNA_loraON_none_physicsON/best.pt",
+      "checkpoint_sha256": "1729851e94c327c5f922e900baa842b3a598761933df826cb7ab02c807488228",
+      "runtime_seconds": 2.7046216428279877,
+      "peak_vram_gb": 5.553679466247559
+    },
+    {
+      "condition": "new_02_DGRNA_loraON_none_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "none",
+        "placement": "none",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.44526299676281345,
+          "micro_f1": 0.4418549346016647,
+          "tp": 929,
+          "fp": 1070,
+          "fn": 1277
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.23707607791694302,
+          "micro_f1": 0.2165762210162802,
+          "tp": 1317,
+          "fp": 8639,
+          "fn": 889
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/02_DGRNA_loraON_none_physicsOFF/best.pt",
+      "checkpoint_sha256": "f80a4dd90c22d871c1b1c046872325da913d6cddd6aaca784a533b27f85db26e",
+      "runtime_seconds": 2.6966561428271234,
+      "peak_vram_gb": 5.073790073394775
+    },
+    {
+      "condition": "new_03_DGRNA_loraON_binary_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.5224031550083462,
+          "micro_f1": 0.53671245855045,
+          "tp": 1133,
+          "fp": 883,
+          "fn": 1073
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.35797034351447526,
+          "micro_f1": 0.32175032175032175,
+          "tp": 1375,
+          "fp": 4966,
+          "fn": 831
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/03_DGRNA_loraON_binary_physicsON/best.pt",
+      "checkpoint_sha256": "67a533899ff3495edd9156f6e5bd158779357cca1ffb4f66ff3d6eaf64f629e6",
+      "runtime_seconds": 2.7403060207143426,
+      "peak_vram_gb": 5.561897277832031
+    },
+    {
+      "condition": "new_04_DGRNA_loraON_binary_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.457494847669783,
+          "micro_f1": 0.4598062319979052,
+          "tp": 878,
+          "fp": 735,
+          "fn": 1328
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.33379723186079296,
+          "micro_f1": 0.31235632183908046,
+          "tp": 1087,
+          "fp": 3667,
+          "fn": 1119
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/04_DGRNA_loraON_binary_physicsOFF/best.pt",
+      "checkpoint_sha256": "10d92d26bcdde52aac70df1dd14411fc88a7b9bb8fc5258d6d75594373e021a5",
+      "runtime_seconds": 2.7232890310697258,
+      "peak_vram_gb": 5.08151912689209
+    },
+    {
+      "condition": "new_05_DGRNA_loraON_continuous_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "continuous",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.4945180435770273,
+          "micro_f1": 0.49872537659327926,
+          "tp": 1076,
+          "fp": 1033,
+          "fn": 1130
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.28504471042795604,
+          "micro_f1": 0.26613057629714726,
+          "tp": 1390,
+          "fp": 6850,
+          "fn": 816
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/05_DGRNA_loraON_continuous_physicsON/best.pt",
+      "checkpoint_sha256": "aebf7440be2ab445115208539781e146967d2abe67dd73544c59302587f2a4bc",
+      "runtime_seconds": 2.7513228729367256,
+      "peak_vram_gb": 5.561897277832031
+    },
+    {
+      "condition": "new_06_DGRNA_loraON_continuous_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "continuous",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.4538971077170893,
+          "micro_f1": 0.447158081705151,
+          "tp": 1007,
+          "fp": 1291,
+          "fn": 1199
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.18220976689837468,
+          "micro_f1": 0.14977708761208236,
+          "tp": 1495,
+          "fp": 16262,
+          "fn": 711
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/06_DGRNA_loraON_continuous_physicsOFF/best.pt",
+      "checkpoint_sha256": "3bee3144f9c3b80e883df0011f3ead79c2b85ad003d6e86fdcf94f3bfd173b62",
+      "runtime_seconds": 2.7361548501066864,
+      "peak_vram_gb": 5.08151912689209
+    },
+    {
+      "condition": "new_07_RiNALMo_loraON_none_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": true,
+        "encoding": "none",
+        "placement": "none",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.58159508842726,
+          "micro_f1": 0.5744147157190636,
+          "tp": 1374,
+          "fp": 1204,
+          "fn": 832
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.20735369438833512,
+          "micro_f1": 0.15277839967760712,
+          "tp": 1706,
+          "fp": 18421,
+          "fn": 500
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/07_RiNALMo_loraON_none_physicsON/best.pt",
+      "checkpoint_sha256": "98b72173fd8bbcb92465ee3096b4264859e567c2daf917f8a296a172e470a529",
+      "runtime_seconds": 2.7525050309486687,
+      "peak_vram_gb": 7.786120891571045
+    },
+    {
+      "condition": "new_08_RiNALMo_loraON_none_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": true,
+        "encoding": "none",
+        "placement": "none",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.45156553861060783,
+          "micro_f1": 0.44163632469479547,
+          "tp": 1031,
+          "fp": 1432,
+          "fn": 1175
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.1719771533296712,
+          "micro_f1": 0.1562714187799863,
+          "tp": 1482,
+          "fp": 15279,
+          "fn": 724
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/08_RiNALMo_loraON_none_physicsOFF/best.pt",
+      "checkpoint_sha256": "b4e18f8febe2c785bec820f7aba51562cb1fdf61ebaf8ff5afc1fa5be6a676dd",
+      "runtime_seconds": 2.713442340027541,
+      "peak_vram_gb": 7.305475234985352
+    },
+    {
+      "condition": "new_09_RiNALMo_loraON_binary_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.588703145890893,
+          "micro_f1": 0.5795734208367515,
+          "tp": 1413,
+          "fp": 1257,
+          "fn": 793
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.18462197294631785,
+          "micro_f1": 0.1274831452572376,
+          "tp": 1768,
+          "fp": 23763,
+          "fn": 438
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/09_RiNALMo_loraON_binary_physicsON/best.pt",
+      "checkpoint_sha256": "9020b082e7c7001f30f34afd9d612064ea6bd1d02ec5b358ad83fc8f40f7a071",
+      "runtime_seconds": 2.8077202951535583,
+      "peak_vram_gb": 7.801228046417236
+    },
+    {
+      "condition": "new_10_RiNALMo_loraON_binary_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.5146855539466559,
+          "micro_f1": 0.5107718050617026,
+          "tp": 1221,
+          "fp": 1354,
+          "fn": 985
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.16958162386340003,
+          "micro_f1": 0.12015335648148148,
+          "tp": 1661,
+          "fp": 23781,
+          "fn": 545
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/10_RiNALMo_loraON_binary_physicsOFF/best.pt",
+      "checkpoint_sha256": "2e5a800205d677e253d6194e7b198e14c4ece85abe17471677fe7e7b76288562",
+      "runtime_seconds": 2.7617430239915848,
+      "peak_vram_gb": 7.320436000823975
+    },
+    {
+      "condition": "new_11_RiNALMo_loraON_continuous_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": true,
+        "encoding": "continuous",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.5727520444589161,
+          "micro_f1": 0.5700043346337235,
+          "tp": 1315,
+          "fp": 1093,
+          "fn": 891
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.21926594901637728,
+          "micro_f1": 0.15702832202666162,
+          "tp": 1655,
+          "fp": 17218,
+          "fn": 551
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/11_RiNALMo_loraON_continuous_physicsON/best.pt",
+      "checkpoint_sha256": "0315239326ee681def5b2615ca9e3920cce04b67e16e030e31a8c8f8bea28347",
+      "runtime_seconds": 2.791618195362389,
+      "peak_vram_gb": 7.801228046417236
+    },
+    {
+      "condition": "new_12_RiNALMo_loraON_continuous_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": true,
+        "encoding": "continuous",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.5430046748439402,
+          "micro_f1": 0.5397027600849257,
+          "tp": 1271,
+          "fp": 1233,
+          "fn": 935
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.18993512310706057,
+          "micro_f1": 0.13901883667977644,
+          "tp": 1679,
+          "fp": 20270,
+          "fn": 527
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/12_RiNALMo_loraON_continuous_physicsOFF/best.pt",
+      "checkpoint_sha256": "490684da6ea74eb2a78f9c089515645cd7b67fe4f60f7b3a91d773190bd21e5b",
+      "runtime_seconds": 2.76454050000757,
+      "peak_vram_gb": 7.320436000823975
+    },
+    {
+      "condition": "new_13_RiNALMo_loraOFF_none_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "none",
+        "placement": "none",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.41712316296898333,
+          "micro_f1": 0.39062800076819665,
+          "tp": 1017,
+          "fp": 1984,
+          "fn": 1189
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.09652150632600809,
+          "micro_f1": 0.04362185920073169,
+          "tp": 1717,
+          "fp": 74799,
+          "fn": 489
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/13_RiNALMo_loraOFF_none_physicsON/best.pt",
+      "checkpoint_sha256": "b17030cb1224c75586c8a11bc1f57182e6f01a5fbfd0813eea3bee387b2c66b0",
+      "runtime_seconds": 2.733346370048821,
+      "peak_vram_gb": 7.786120891571045
+    },
+    {
+      "condition": "new_14_RiNALMo_loraOFF_none_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "none",
+        "placement": "none",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.37270788716799574,
+          "micro_f1": 0.34969685116370036,
+          "tp": 894,
+          "fp": 2013,
+          "fn": 1312
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.07909559756801561,
+          "micro_f1": 0.04307561484394722,
+          "tp": 1621,
+          "fp": 71436,
+          "fn": 585
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/14_RiNALMo_loraOFF_none_physicsOFF/best.pt",
+      "checkpoint_sha256": "7f795e16258de824a5e80662f5cb407b72bedea523bfdce40f6b62b7c0b9a6e8",
+      "runtime_seconds": 2.6986174900084734,
+      "peak_vram_gb": 7.305475234985352
+    },
+    {
+      "condition": "new_15_RiNALMo_loraOFF_binary_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.41238139632622467,
+          "micro_f1": 0.38758804492670856,
+          "tp": 1018,
+          "fp": 2029,
+          "fn": 1188
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.09881693488444232,
+          "micro_f1": 0.04249180969145763,
+          "tp": 1738,
+          "fp": 77860,
+          "fn": 468
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/15_RiNALMo_loraOFF_binary_physicsON/best.pt",
+      "checkpoint_sha256": "ca6f36702942d0df09cb7894326eb09dabda84bfcb546d50d7606de779fd84e8",
+      "runtime_seconds": 2.7913489821366966,
+      "peak_vram_gb": 7.801228046417236
+    },
+    {
+      "condition": "new_16_RiNALMo_loraOFF_binary_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.3560144685402383,
+          "micro_f1": 0.33065749235474007,
+          "tp": 865,
+          "fp": 2161,
+          "fn": 1341
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.0676826739951542,
+          "micro_f1": 0.039374252641181474,
+          "tp": 1597,
+          "fp": 77316,
+          "fn": 609
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/16_RiNALMo_loraOFF_binary_physicsOFF/best.pt",
+      "checkpoint_sha256": "8b34165ec4f710c9b6e6ab7ac84288dc0f2908831e478fb94b5adb49b54eacfd",
+      "runtime_seconds": 2.735036989673972,
+      "peak_vram_gb": 7.320436000823975
+    },
+    {
+      "condition": "new_17_RiNALMo_loraOFF_continuous_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "continuous",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.464466316669935,
+          "micro_f1": 0.44197437829691033,
+          "tp": 1173,
+          "fp": 1929,
+          "fn": 1033
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.07893960883021778,
+          "micro_f1": 0.04252400548696845,
+          "tp": 1829,
+          "fp": 81987,
+          "fn": 377
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/17_RiNALMo_loraOFF_continuous_physicsON/best.pt",
+      "checkpoint_sha256": "87d691af0f505602bb68fe4f56a2eb02df9c90f0075ac89d68e7fd04193f7312",
+      "runtime_seconds": 2.7819327069446445,
+      "peak_vram_gb": 7.801228046417236
+    },
+    {
+      "condition": "new_18_RiNALMo_loraOFF_continuous_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "continuous",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "metrics": {
+        "structure": {
+          "n_rnas": 4,
+          "macro_f1": 0.37164117085570236,
+          "micro_f1": 0.3470671808402679,
+          "tp": 855,
+          "fp": 1866,
+          "fn": 1351
+        },
+        "contact": {
+          "n_rnas": 4,
+          "macro_f1": 0.10914725247708576,
+          "micro_f1": 0.05701796800959325,
+          "tp": 1474,
+          "fp": 48023,
+          "fn": 732
+        }
+      },
+      "checkpoint_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/conditions/18_RiNALMo_loraOFF_continuous_physicsOFF/best.pt",
+      "checkpoint_sha256": "41cf9fa04eedf49ae971a9612d9175d01ff9cab52bedeb3528836acf8810b0bf",
+      "runtime_seconds": 2.715593478642404,
+      "peak_vram_gb": 7.320436000823975
+    }
+  ],
+  "elapsed_seconds": 99.98286842694506,
+  "completed_utc": "2026-10-05T04:16:53.214352+00:00"
+}

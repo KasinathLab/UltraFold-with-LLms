@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "source_repository": "https://github.com/AviranLab/patteRNA",
+  "source_commit": "88b900844016717a71b6ec8e4f2d10d8888600ce",
+  "source_description": "Published patteRNA Weeks set; authentic SHAPE and reference structures",
+  "source_files": {
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/upstream/weeks_set.shape": "6a69ba1cab8f4ddf8f02506c364051ac88435ea1ca3d9d4de96a7afbdfa77a44",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/upstream/weeks_set.fa": "81b907d63115aaae52f4ed047ad9cd76cd46b44df48fee1495b90cd8da59e002",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/upstream/weeks_set.dot": "c47bf984c7b6412c4cdc7a429bfab7152e50fc9c93707aa2fc3ed5ebe9d52d32"
+  },
+  "all_complete_records": 22,
+  "primary_full_length_records": 18,
+  "long_records": 4,
+  "eligibility": "Primary common comparison uses full sequences <=1022; no truncation/windowing",
+  "excluded_long": [
+    {
+      "id": "ecoli_23S",
+      "length": 2904,
+      "reason": "Exceeds approved full-sequence RiNALMo nucleotide context (1022)"
+    },
+    {
+      "id": "cdiff_16S",
+      "length": 1503,
+      "reason": "Exceeds approved full-sequence RiNALMo nucleotide context (1022)"
+    },
+    {
+      "id": "hvol_16S",
+      "length": 1474,
+      "reason": "Exceeds approved full-sequence RiNALMo nucleotide context (1022)"
+    },
+    {
+      "id": "ecoli_16S",
+      "length": 1542,
+      "reason": "Exceeds approved full-sequence RiNALMo nucleotide context (1022)"
+    }
+  ],
+  "exact_training_overlap_ids": [
+    "SAM_I_riboswitch_T_tengcongensis"
+  ],
+  "exact_dev_overlap_ids": [],
+  "training_containment_overlap_ids": [
+    "M-Box_riboswitch",
+    "Fluoride_riboswitch_P_syringae",
+    "tRNA_phe_ecoli",
+    "Pre-Q1_riboswitch"
+  ],
+  "legacy_panel_status": "Public benchmark transfer diagnostic; not a verified blind or family-disjoint test",
+  "independent_subset_definition": "No exact training-sequence overlap; still not proven homology/pretraining independent",
+  "measured_continuous_policy": "Use published raw measured values; no clipping, fitting, or rescaling to reference structure; 1M7/etc differs from RNet 2A3 training",
+  "measured_binary_policy": "Within-RNA rank binarization and explicit missing mask; original model placement retained",
+  "golden_structure_usage": "Scoring only; never passed to backbone, adapters or physics engine",
+  "prepared_utc": "2026-10-05T00:56:47.130415+00:00"
+}

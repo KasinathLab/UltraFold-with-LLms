@@ -1,0 +1,284 @@
+[
+  {
+    "condition": "D1",
+    "epoch": 3,
+    "best_epoch_by_recorded_macro_f1": 3,
+    "best_selection_matches": true,
+    "epoch_losses_finite_positive": true,
+    "nonfinite_saved_tensors": [],
+    "initialization_deltas": {
+      "lora_state_dict": {
+        "changed_tensor_count": 124,
+        "unchanged_tensors": [],
+        "total_tensor_count": 124
+      },
+      "head_state_dict": {
+        "changed_tensor_count": 21,
+        "unchanged_tensors": [
+          "proj_seq.bias"
+        ],
+        "total_tensor_count": 22
+      }
+    }
+  },
+  {
+    "condition": "D2",
+    "epoch": 3,
+    "best_epoch_by_recorded_macro_f1": 3,
+    "best_selection_matches": true,
+    "epoch_losses_finite_positive": true,
+    "nonfinite_saved_tensors": [],
+    "initialization_deltas": {
+      "lora_state_dict": {
+        "changed_tensor_count": 124,
+        "unchanged_tensors": [],
+        "total_tensor_count": 124
+      },
+      "head_state_dict": {
+        "changed_tensor_count": 20,
+        "unchanged_tensors": [
+          "proj_seq.bias"
+        ],
+        "total_tensor_count": 21
+      }
+    }
+  },
+  {
+    "condition": "D3",
+    "epoch": 3,
+    "best_epoch_by_recorded_macro_f1": 3,
+    "best_selection_matches": true,
+    "epoch_losses_finite_positive": true,
+    "nonfinite_saved_tensors": [],
+    "initialization_deltas": {
+      "lora_state_dict": {
+        "changed_tensor_count": 124,
+        "unchanged_tensors": [],
+        "total_tensor_count": 124
+      },
+      "head_state_dict": {
+        "changed_tensor_count": 21,
+        "unchanged_tensors": [
+          "proj_seq.bias"
+        ],
+        "total_tensor_count": 22
+      },
+      "late_state_dict": {
+        "changed_tensor_count": 3,
+        "unchanged_tensors": [],
+        "total_tensor_count": 3
+      }
+    }
+  },
+  {
+    "condition": "D4",
+    "epoch": 3,
+    "best_epoch_by_recorded_macro_f1": 3,
+    "best_selection_matches": true,
+    "epoch_losses_finite_positive": true,
+    "nonfinite_saved_tensors": [],
+    "initialization_deltas": {
+      "lora_state_dict": {
+        "changed_tensor_count": 124,
+        "unchanged_tensors": [],
+        "total_tensor_count": 124
+      },
+      "head_state_dict": {
+        "changed_tensor_count": 20,
+        "unchanged_tensors": [
+          "proj_seq.bias"
+        ],
+        "total_tensor_count": 21
+      },
+      "late_state_dict": {
+        "changed_tensor_count": 3,
+        "unchanged_tensors": [],
+        "total_tensor_count": 3
+      }
+    }
+  },
+  {
+    "condition": "D5",
+    "epoch": 3,
+    "best_epoch_by_recorded_macro_f1": 3,
+    "best_selection_matches": true,
+    "epoch_losses_finite_positive": true,
+    "nonfinite_saved_tensors": [],
+    "initialization_deltas": {
+      "lora_state_dict": {
+        "changed_tensor_count": 124,
+        "unchanged_tensors": [],
+        "total_tensor_count": 124
+      },
+      "head_state_dict": {
+        "changed_tensor_count": 21,
+        "unchanged_tensors": [
+          "proj_seq.bias"
+        ],
+        "total_tensor_count": 22
+      },
+      "early_state_dict": {
+        "changed_tensor_count": 3,
+        "unchanged_tensors": [],
+        "total_tensor_count": 3
+      },
+      "late_state_dict": {
+        "changed_tensor_count": 3,
+        "unchanged_tensors": [],
+        "total_tensor_count": 3
+      }
+    }
+  },
+  {
+    "condition": "D6",
+    "epoch": 3,
+    "best_epoch_by_recorded_macro_f1": 3,
+    "best_selection_matches": true,
+    "epoch_losses_finite_positive": true,
+    "nonfinite_saved_tensors": [],
+    "initialization_deltas": {
+      "lora_state_dict": {
+        "changed_tensor_count": 124,
+        "unchanged_tensors": [],
+        "total_tensor_count": 124
+      },
+      "head_state_dict": {
+        "changed_tensor_count": 20,
+        "unchanged_tensors": [
+          "proj_seq.bias"
+        ],
+        "total_tensor_count": 21
+      },
+      "early_state_dict": {
+        "changed_tensor_count": 3,
+        "unchanged_tensors": [],
+        "total_tensor_count": 3
+      },
+      "late_state_dict": {
+        "changed_tensor_count": 3,
+        "unchanged_tensors": [],
+        "total_tensor_count": 3
+      }
+    }
+  },
+  {
+    "condition": "C1",
+    "epoch": 3,
+    "best_epoch_by_recorded_macro_f1": 3,
+    "best_selection_matches": true,
+    "epoch_losses_finite_positive": true,
+    "nonfinite_saved_tensors": [],
+    "initialization_deltas": {
+      "head_state_dict": {
+        "changed_tensor_count": 20,
+        "unchanged_tensors": [],
+        "total_tensor_count": 20
+      }
+    }
+  },
+  {
+    "condition": "C2",
+    "epoch": 3,
+    "best_epoch_by_recorded_macro_f1": 3,
+    "best_selection_matches": true,
+    "epoch_losses_finite_positive": true,
+    "nonfinite_saved_tensors": [],
+    "initialization_deltas": {
+      "head_state_dict": {
+        "changed_tensor_count": 20,
+        "unchanged_tensors": [],
+        "total_tensor_count": 20
+      }
+    }
+  },
+  {
+    "condition": "C3",
+    "epoch": 3,
+    "best_epoch_by_recorded_macro_f1": 3,
+    "best_selection_matches": true,
+    "epoch_losses_finite_positive": true,
+    "nonfinite_saved_tensors": [],
+    "initialization_deltas": {
+      "head_state_dict": {
+        "changed_tensor_count": 20,
+        "unchanged_tensors": [],
+        "total_tensor_count": 20
+      },
+      "late_state_dict": {
+        "changed_tensor_count": 3,
+        "unchanged_tensors": [],
+        "total_tensor_count": 3
+      }
+    }
+  },
+  {
+    "condition": "C4",
+    "epoch": 3,
+    "best_epoch_by_recorded_macro_f1": 3,
+    "best_selection_matches": true,
+    "epoch_losses_finite_positive": true,
+    "nonfinite_saved_tensors": [],
+    "initialization_deltas": {
+      "head_state_dict": {
+        "changed_tensor_count": 20,
+        "unchanged_tensors": [],
+        "total_tensor_count": 20
+      },
+      "late_state_dict": {
+        "changed_tensor_count": 3,
+        "unchanged_tensors": [],
+        "total_tensor_count": 3
+      }
+    }
+  },
+  {
+    "condition": "C5",
+    "epoch": 3,
+    "best_epoch_by_recorded_macro_f1": 3,
+    "best_selection_matches": true,
+    "epoch_losses_finite_positive": true,
+    "nonfinite_saved_tensors": [],
+    "initialization_deltas": {
+      "head_state_dict": {
+        "changed_tensor_count": 20,
+        "unchanged_tensors": [],
+        "total_tensor_count": 20
+      },
+      "early_state_dict": {
+        "changed_tensor_count": 3,
+        "unchanged_tensors": [],
+        "total_tensor_count": 3
+      },
+      "late_state_dict": {
+        "changed_tensor_count": 3,
+        "unchanged_tensors": [],
+        "total_tensor_count": 3
+      }
+    }
+  },
+  {
+    "condition": "C6",
+    "epoch": 3,
+    "best_epoch_by_recorded_macro_f1": 3,
+    "best_selection_matches": true,
+    "epoch_losses_finite_positive": true,
+    "nonfinite_saved_tensors": [],
+    "initialization_deltas": {
+      "head_state_dict": {
+        "changed_tensor_count": 20,
+        "unchanged_tensors": [],
+        "total_tensor_count": 20
+      },
+      "early_state_dict": {
+        "changed_tensor_count": 3,
+        "unchanged_tensors": [],
+        "total_tensor_count": 3
+      },
+      "late_state_dict": {
+        "changed_tensor_count": 3,
+        "unchanged_tensors": [],
+        "total_tensor_count": 3
+      }
+    }
+  }
+]

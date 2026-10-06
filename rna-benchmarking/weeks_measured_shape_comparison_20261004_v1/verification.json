@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "verified_conditions": 30,
+  "verified_model_RNA_predictions": 540,
+  "verified_decoder_records": 1080,
+  "verified_reference_records": 22,
+  "source_git_blobs_verified": 3,
+  "primary_RNAs": 18,
+  "no_exact_training_overlap_RNAs": 17,
+  "no_exact_or_containment_overlap_RNAs": 13,
+  "reference_pseudoknots_preserved": true,
+  "structure_outputs_valid": true,
+  "checkpoint_hashes_unchanged": true,
+  "frozen_control_checks": [
+    {
+      "old": "old_C1",
+      "new": "new_13_RiNALMo_loraOFF_none_physicsON",
+      "max_abs_logit_difference": 0.0
+    },
+    {
+      "old": "old_C2",
+      "new": "new_14_RiNALMo_loraOFF_none_physicsOFF",
+      "max_abs_logit_difference": 0.0
+    }
+  ],
+  "elapsed_seconds": 8.187043331097811,
+  "verified_utc": "2026-10-05T01:06:51.682865+00:00"
+}

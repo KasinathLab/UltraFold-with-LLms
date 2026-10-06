@@ -1,0 +1,351 @@
+[
+  {
+    "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+    "length": 118,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/SAM_I_riboswitch_T_tengcongensis_bpp.npy",
+    "bpp_sha256": "695b96add7ca2345710be9341710934951375edf3faf2695a0c061a3e70f9444",
+    "policy": "Original matched cache, exact sequence; identical bytes",
+    "source_rna_id": "bpRNA_RFAM_8377",
+    "source_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/prompt fourteen/run_20260827_071151/full_run/bpp/bpRNA_RFAM_8377_bpp.npy"
+  },
+  {
+    "rna_id": "Lysine_riboswitch_T_maritime",
+    "length": 174,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/Lysine_riboswitch_T_maritime_bpp.npy",
+    "bpp_sha256": "3d05aee51b1f0af5935c090e2eba3d100a98db7302e758b9980fa5d1d0b70e8e",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Lysine_riboswitch_T_maritime.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Lysine_riboswitch_T_maritime.posterior.txt"
+    ],
+    "posterior_sha256": "dfe6360d0800c4f3d5cf22c89edac9d1ab72bef7cf1cfa52807fbaadf2db3c62",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "M-Box_riboswitch",
+    "length": 154,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/M-Box_riboswitch_bpp.npy",
+    "bpp_sha256": "ff6e80a5db9e2cb54f97db70deeb0889881ed650234c16e0a09d9a3212003cff",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/M-Box_riboswitch.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/M-Box_riboswitch.posterior.txt"
+    ],
+    "posterior_sha256": "e0e0946088a9e7b05c3046f2b73e60560a822402352fb4186ddc4cbf3c24c0ec",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "Group_I_intron_Azoarcus_sp",
+    "length": 214,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/Group_I_intron_Azoarcus_sp_bpp.npy",
+    "bpp_sha256": "7444dfff62cf42e6fa778f2b41313425a8c48ae64c507233bb43b9f547ed8cc6",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Group_I_intron_Azoarcus_sp.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Group_I_intron_Azoarcus_sp.posterior.txt"
+    ],
+    "posterior_sha256": "851c53383170cead40a8428f72626f07d5a4ec40bda2979384e72e1e75eb5b7f",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "5S_rRNA_ecoli",
+    "length": 120,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/5S_rRNA_ecoli_bpp.npy",
+    "bpp_sha256": "22a39f9372071eab06d0b0e93a9622924de3b09d67f8de0386e7f8d3cae6b31a",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/5S_rRNA_ecoli.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/5S_rRNA_ecoli.posterior.txt"
+    ],
+    "posterior_sha256": "fc8cff982c3d2f48f7acb63e2f62aea9d094660ac574934687cb734030fca46c",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "Fluoride_riboswitch_P_syringae",
+    "length": 66,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/Fluoride_riboswitch_P_syringae_bpp.npy",
+    "bpp_sha256": "5ad119ee22375d11a55146b092f99529ca8e731075e6863cfa0db8a8129bf384",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Fluoride_riboswitch_P_syringae.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Fluoride_riboswitch_P_syringae.posterior.txt"
+    ],
+    "posterior_sha256": "33f36fbe57d90b3d489a963232e7ce7dc71ed98a81a7460495dd4d7f4e1f5c3c",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "p546_bl3",
+    "length": 155,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/p546_bl3_bpp.npy",
+    "bpp_sha256": "98e2da23c8fcfe2843981ccffcbb4b23bfedad63e3d43d62a266f658a25bb97e",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/p546_bl3.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/p546_bl3.posterior.txt"
+    ],
+    "posterior_sha256": "2d08933a3ccc54eeedbae063afd74604b0352684004e57d3e13611d8a03738c0",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "Group_II_intron_O_iheyensis",
+    "length": 412,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/Group_II_intron_O_iheyensis_bpp.npy",
+    "bpp_sha256": "410cce54320cfbdd4b764f4bfd6640cbd399dec410598d731a01a263f2736c14",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Group_II_intron_O_iheyensis.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Group_II_intron_O_iheyensis.posterior.txt"
+    ],
+    "posterior_sha256": "17ec081c68a26f432b0eeeb19c0b1e54e2d0d00aae8951771ff637559aa9a70f",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "tRNA_Asp_yeast",
+    "length": 75,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/tRNA_Asp_yeast_bpp.npy",
+    "bpp_sha256": "22192de4ba333d99e6bb6b3f91a8c7cb5467d18fd3b84d786b527806b4ec88e4",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/tRNA_Asp_yeast.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/tRNA_Asp_yeast.posterior.txt"
+    ],
+    "posterior_sha256": "29811aba677d6a3d326ff185d71c84188b8e972d4bad676d56abf323510a6d00",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "Group_I_Intron_T_thermophila",
+    "length": 425,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/Group_I_Intron_T_thermophila_bpp.npy",
+    "bpp_sha256": "cb1c2270b46dce20c6a1441a66099d1b4ccd318fc3766fd49e74129986087f3c",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Group_I_Intron_T_thermophila.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Group_I_Intron_T_thermophila.posterior.txt"
+    ],
+    "posterior_sha256": "307a34f18a532e0d1c52efca5b73d98d1925e515e5e2b5769932c6d08d9641e2",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "Adenine_riboswitch_V_vulnificus",
+    "length": 71,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/Adenine_riboswitch_V_vulnificus_bpp.npy",
+    "bpp_sha256": "623515576b403de1e0ee0ca20affde1f1f2736bf1824a8e789d2ca83028e6755",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Adenine_riboswitch_V_vulnificus.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Adenine_riboswitch_V_vulnificus.posterior.txt"
+    ],
+    "posterior_sha256": "cc37d0beb60f969dd3949e72dc2acb2d338b75a8063dda722cef9ed008a89b27",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "5domain_16S_rRNA_ecoli",
+    "length": 530,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/5domain_16S_rRNA_ecoli_bpp.npy",
+    "bpp_sha256": "28f797252a9151b7f2b96a336c3dc48f9e0164c579a437c400ec22c4bd0cc7af",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/5domain_16S_rRNA_ecoli.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/5domain_16S_rRNA_ecoli.posterior.txt"
+    ],
+    "posterior_sha256": "7eb1fa6f293efca3d2576160a1cddd6fdd0c1f007158f32ea1eff535f448d47a",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "5domain_23S_rRNA_ecoli",
+    "length": 511,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/5domain_23S_rRNA_ecoli_bpp.npy",
+    "bpp_sha256": "e9771c332efadcca4cf3cec80151217c15b241f04c10a07fff5eeb0e85ce15f4",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/5domain_23S_rRNA_ecoli.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/5domain_23S_rRNA_ecoli.posterior.txt"
+    ],
+    "posterior_sha256": "6591ec7162dbd97f52c3cd95d963275c5bc79c62508ba81e2c6190196d3c264a",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "TPP_riboswitch_ecoli",
+    "length": 79,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/TPP_riboswitch_ecoli_bpp.npy",
+    "bpp_sha256": "15a4e471675e9bfc909249341319b3f907c365da7af3e9fb6fff9938bfce17c5",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/TPP_riboswitch_ecoli.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/TPP_riboswitch_ecoli.posterior.txt"
+    ],
+    "posterior_sha256": "d22fe22859ba8183f2539fd5fc58f51a48c70fcf08199fb3a207a63a156e3f7c",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "tRNA_phe_ecoli",
+    "length": 76,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/tRNA_phe_ecoli_bpp.npy",
+    "bpp_sha256": "4292fea25d12b2b41042d7bb5314e3f11de1b23239ca5051e52f85ddb1f57e03",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/tRNA_phe_ecoli.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/tRNA_phe_ecoli.posterior.txt"
+    ],
+    "posterior_sha256": "579ddd697fe4624a6e6311931749c952912cf9cb3a0e9f247496b52642683d1b",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "cyclic_di-GMP_riboswitch",
+    "length": 97,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/cyclic_di-GMP_riboswitch_bpp.npy",
+    "bpp_sha256": "c6c291bcc44e8c8af31390c66fddeab9ceb4fe9b7aea2a3d772ac160ef7e0f2f",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/cyclic_di-GMP_riboswitch.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/cyclic_di-GMP_riboswitch.posterior.txt"
+    ],
+    "posterior_sha256": "c8daab8b09c31718a4c3dc546532637756fe7d977dd1a547d279904536b8e0e2",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "Pre-Q1_riboswitch",
+    "length": 34,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/Pre-Q1_riboswitch_bpp.npy",
+    "bpp_sha256": "57983cfcd643d3dd472285e725178c8f454fb770a78b21006c3f398cd1fbd36b",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Pre-Q1_riboswitch.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Pre-Q1_riboswitch.posterior.txt"
+    ],
+    "posterior_sha256": "5e36ef7f030a0660f15e46653510d66d3b2309d2bce394f1d913cc5f547ff93e",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  },
+  {
+    "rna_id": "Hepatitis_C_virus_IRES_domain",
+    "length": 336,
+    "bpp_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/bpp/Hepatitis_C_virus_IRES_domain_bpp.npy",
+    "bpp_sha256": "4d5c0d5aeb4f0ff25e15fd6016e03fb1893b6986d851eea84e20549dbf9c28e8",
+    "policy": "New sequence-only EternaFold; no measured SHAPE or reference supplied",
+    "command": [
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/src/contrafold",
+      "predict",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Hepatitis_C_virus_IRES_domain.fa",
+      "--params",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams.v1",
+      "--posteriors",
+      "0.001",
+      "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/physics_raw/Hepatitis_C_virus_IRES_domain.posterior.txt"
+    ],
+    "posterior_sha256": "c8017d5bf3dc63eed4848f8f39ed3c53c39fbf1d45b4ce26e403034bd681a8f4",
+    "binary_sha256": "b72db174fbd4f54bc83ca8139551ec8c5b0cb1aad392606dd21bd495170d0b55",
+    "parameters_sha256": "1421e89cc8df24b53a320eff6c72b8acfdb2771faba29ab9c798f7bdfc853a8a"
+  }
+]

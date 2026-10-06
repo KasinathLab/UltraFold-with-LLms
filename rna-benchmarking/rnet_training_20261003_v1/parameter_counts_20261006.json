@@ -1,0 +1,32 @@
+{
+  "verified_on": "2026-10-06",
+  "scope": "Loaded Predictor.backbone module, including frozen original model heads; excludes the separately trained prediction head and SHAPE adapters.",
+  "rank": 32,
+  "DGRNA": {
+    "frozen_parameters": 107507930,
+    "lora_parameters": 5965824,
+    "target_types": [
+      "in_proj",
+      "out_proj",
+      "attn_layers",
+      "hidden_fc"
+    ],
+    "frozen_per_lora": 18.02063386382166,
+    "lora_percent_of_frozen": 5.5491943710570935,
+    "lora_percent_of_combined": 5.2574483435173915
+  },
+  "RiNALMo": {
+    "frozen_parameters": 651171780,
+    "lora_parameters": 5406720,
+    "target_types": [
+      "query",
+      "value"
+    ],
+    "target_sites": 66,
+    "layers": 33,
+    "frozen_per_lora": 120.43748890269886,
+    "lora_percent_of_frozen": 0.8303062519079067,
+    "lora_percent_of_combined": 0.8234689378345468
+  },
+  "interpretation": "The parameter percentage alone does not establish a performance cause. Absolute LoRA budgets are close; architecture, placement, rank, optimization, and pretraining differ. Rank sweeps are proposed, not executed."
+}

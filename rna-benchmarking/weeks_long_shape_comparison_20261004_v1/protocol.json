@@ -1,0 +1,15 @@
+{
+  "window_nt": 1000,
+  "stride_nt": 512,
+  "backbones": "Same windows for DGRNA and RiNALMo",
+  "assembly": "Mean probability only across windows containing each pair; never divide by total windows",
+  "uncovered_pairs": "Not predicted: probability zero, explicit counts zero; full reference retained for scoring",
+  "reactivity": "Rank/binarize once across valid positions of the FULL RNA, then slice; continuous published values sliced without normalization",
+  "physics": "Slice one full-sequence BPP matrix shared by all physics-ON models; no SHAPE/reference used in its generation",
+  "decoder": "Existing pairs_deployed: greedy one partner/base for full RNA lengths >600; tau .5, min separation 4",
+  "reference": "Complete original pair set, including pseudoknots; no cropped scoring",
+  "selection": "Same original dev-selected best checkpoints as short panel; no tuning or retraining",
+  "scope_authorization": "User requested all excluded long RNAs; common-window default announced after optional protocol question",
+  "inference_windows": 12,
+  "prepared_utc": "2026-10-05T04:15:02.361311+00:00"
+}

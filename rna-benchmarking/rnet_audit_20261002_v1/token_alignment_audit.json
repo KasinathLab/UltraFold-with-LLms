@@ -1,0 +1,96 @@
+{
+  "checked_records": 35112,
+  "rinalmo_length_mismatches": [],
+  "ambiguous_symbol_mapping": {
+    "B": {
+      "D_token": "B",
+      "R_tokens": [
+        "<cls>",
+        "B",
+        "<eos>"
+      ]
+    },
+    "H": {
+      "D_token": "H",
+      "R_tokens": [
+        "<cls>",
+        "H",
+        "<eos>"
+      ]
+    },
+    "K": {
+      "D_token": "K",
+      "R_tokens": [
+        "<cls>",
+        "K",
+        "<eos>"
+      ]
+    },
+    "M": {
+      "D_token": "M",
+      "R_tokens": [
+        "<cls>",
+        "M",
+        "<eos>"
+      ]
+    },
+    "N": {
+      "D_token": "N",
+      "R_tokens": [
+        "<cls>",
+        "N",
+        "<eos>"
+      ]
+    },
+    "R": {
+      "D_token": "R",
+      "R_tokens": [
+        "<cls>",
+        "R",
+        "<eos>"
+      ]
+    },
+    "S": {
+      "D_token": "S",
+      "R_tokens": [
+        "<cls>",
+        "S",
+        "<eos>"
+      ]
+    },
+    "V": {
+      "D_token": "V",
+      "R_tokens": [
+        "<cls>",
+        "V",
+        "<eos>"
+      ]
+    },
+    "W": {
+      "D_token": "W",
+      "R_tokens": [
+        "<cls>",
+        "W",
+        "<eos>"
+      ]
+    },
+    "X": {
+      "D_token": "<unk>",
+      "R_tokens": [
+        "<cls>",
+        "X",
+        "<eos>"
+      ]
+    },
+    "Y": {
+      "D_token": "Y",
+      "R_tokens": [
+        "<cls>",
+        "Y",
+        "<eos>"
+      ]
+    }
+  },
+  "ASH1_E1_local_gold_sequence_matches": true,
+  "ASH1_E1_local_gold_pairs_match": true
+}

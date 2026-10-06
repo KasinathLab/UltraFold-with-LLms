@@ -1,0 +1,486 @@
+{
+  "status": "COMPLETE",
+  "conditions": [
+    {
+      "condition": "new_01_DGRNA_loraON_none_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "none",
+        "placement": "none",
+        "physics": true
+      },
+      "short18_macro_f1": 0.7645746188630693,
+      "long4_macro_f1": 0.5131323187102994,
+      "combined22_macro_f1": 0.7188578370171111,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "1729851e94c327c5f922e900baa842b3a598761933df826cb7ab02c807488228"
+    },
+    {
+      "condition": "new_02_DGRNA_loraON_none_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "none",
+        "placement": "none",
+        "physics": false
+      },
+      "short18_macro_f1": 0.6953963402750677,
+      "long4_macro_f1": 0.44526299676281345,
+      "combined22_macro_f1": 0.6499175505455669,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "f80a4dd90c22d871c1b1c046872325da913d6cddd6aaca784a533b27f85db26e"
+    },
+    {
+      "condition": "new_03_DGRNA_loraON_binary_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "short18_macro_f1": 0.772003780510295,
+      "long4_macro_f1": 0.5224031550083462,
+      "combined22_macro_f1": 0.7266218486008498,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "67a533899ff3495edd9156f6e5bd158779357cca1ffb4f66ff3d6eaf64f629e6"
+    },
+    {
+      "condition": "new_04_DGRNA_loraON_binary_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "short18_macro_f1": 0.7164120346054387,
+      "long4_macro_f1": 0.457494847669783,
+      "combined22_macro_f1": 0.6693361824353194,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "10d92d26bcdde52aac70df1dd14411fc88a7b9bb8fc5258d6d75594373e021a5"
+    },
+    {
+      "condition": "new_05_DGRNA_loraON_continuous_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "continuous",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "short18_macro_f1": 0.7673628418400122,
+      "long4_macro_f1": 0.4945180435770273,
+      "combined22_macro_f1": 0.7177546967012877,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "aebf7440be2ab445115208539781e146967d2abe67dd73544c59302587f2a4bc"
+    },
+    {
+      "condition": "new_06_DGRNA_loraON_continuous_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "continuous",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "short18_macro_f1": 0.70762993433742,
+      "long4_macro_f1": 0.4538971077170893,
+      "combined22_macro_f1": 0.6614966931337235,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "3bee3144f9c3b80e883df0011f3ead79c2b85ad003d6e86fdcf94f3bfd173b62"
+    },
+    {
+      "condition": "new_07_RiNALMo_loraON_none_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": true,
+        "encoding": "none",
+        "placement": "none",
+        "physics": true
+      },
+      "short18_macro_f1": 0.7159085501684048,
+      "long4_macro_f1": 0.58159508842726,
+      "combined22_macro_f1": 0.6914879207609239,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "98b72173fd8bbcb92465ee3096b4264859e567c2daf917f8a296a172e470a529"
+    },
+    {
+      "condition": "new_08_RiNALMo_loraON_none_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": true,
+        "encoding": "none",
+        "placement": "none",
+        "physics": false
+      },
+      "short18_macro_f1": 0.6823658143095128,
+      "long4_macro_f1": 0.45156553861060783,
+      "combined22_macro_f1": 0.6404021278188028,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "b4e18f8febe2c785bec820f7aba51562cb1fdf61ebaf8ff5afc1fa5be6a676dd"
+    },
+    {
+      "condition": "new_09_RiNALMo_loraON_binary_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "short18_macro_f1": 0.7257795600311019,
+      "long4_macro_f1": 0.588703145890893,
+      "combined22_macro_f1": 0.700856575641973,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "9020b082e7c7001f30f34afd9d612064ea6bd1d02ec5b358ad83fc8f40f7a071"
+    },
+    {
+      "condition": "new_10_RiNALMo_loraON_binary_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "short18_macro_f1": 0.6934216540764376,
+      "long4_macro_f1": 0.5146855539466559,
+      "combined22_macro_f1": 0.6609241813255682,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "2e5a800205d677e253d6194e7b198e14c4ece85abe17471677fe7e7b76288562"
+    },
+    {
+      "condition": "new_11_RiNALMo_loraON_continuous_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": true,
+        "encoding": "continuous",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "short18_macro_f1": 0.73097207089032,
+      "long4_macro_f1": 0.5727520444589161,
+      "combined22_macro_f1": 0.7022047933573374,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "0315239326ee681def5b2615ca9e3920cce04b67e16e030e31a8c8f8bea28347"
+    },
+    {
+      "condition": "new_12_RiNALMo_loraON_continuous_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": true,
+        "encoding": "continuous",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "short18_macro_f1": 0.6955092876086393,
+      "long4_macro_f1": 0.5430046748439402,
+      "combined22_macro_f1": 0.6677811761968758,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "490684da6ea74eb2a78f9c089515645cd7b67fe4f60f7b3a91d773190bd21e5b"
+    },
+    {
+      "condition": "new_13_RiNALMo_loraOFF_none_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "none",
+        "placement": "none",
+        "physics": true
+      },
+      "short18_macro_f1": 0.696155634994672,
+      "long4_macro_f1": 0.41712316296898333,
+      "combined22_macro_f1": 0.6454224582627286,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "b17030cb1224c75586c8a11bc1f57182e6f01a5fbfd0813eea3bee387b2c66b0"
+    },
+    {
+      "condition": "new_14_RiNALMo_loraOFF_none_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "none",
+        "placement": "none",
+        "physics": false
+      },
+      "short18_macro_f1": 0.6693755619056503,
+      "long4_macro_f1": 0.37270788716799574,
+      "combined22_macro_f1": 0.6154359846806222,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "7f795e16258de824a5e80662f5cb407b72bedea523bfdce40f6b62b7c0b9a6e8"
+    },
+    {
+      "condition": "new_15_RiNALMo_loraOFF_binary_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "short18_macro_f1": 0.727742996870665,
+      "long4_macro_f1": 0.41238139632622467,
+      "combined22_macro_f1": 0.6704045240444031,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "ca6f36702942d0df09cb7894326eb09dabda84bfcb546d50d7606de779fd84e8"
+    },
+    {
+      "condition": "new_16_RiNALMo_loraOFF_binary_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "short18_macro_f1": 0.6185895354821507,
+      "long4_macro_f1": 0.3560144685402383,
+      "combined22_macro_f1": 0.5708486142199848,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "8b34165ec4f710c9b6e6ab7ac84288dc0f2908831e478fb94b5adb49b54eacfd"
+    },
+    {
+      "condition": "new_17_RiNALMo_loraOFF_continuous_physicsON",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "continuous",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "short18_macro_f1": 0.7238602192397088,
+      "long4_macro_f1": 0.464466316669935,
+      "combined22_macro_f1": 0.6766976914997499,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "87d691af0f505602bb68fe4f56a2eb02df9c90f0075ac89d68e7fd04193f7312"
+    },
+    {
+      "condition": "new_18_RiNALMo_loraOFF_continuous_physicsOFF",
+      "config": {
+        "generation": "new18",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "continuous",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "short18_macro_f1": 0.6510100111619672,
+      "long4_macro_f1": 0.37164117085570236,
+      "combined22_macro_f1": 0.6002156765608281,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "41cf9fa04eedf49ae971a9612d9175d01ff9cab52bedeb3528836acf8810b0bf"
+    },
+    {
+      "condition": "old_C1",
+      "config": {
+        "generation": "old12",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "none",
+        "placement": "none",
+        "physics": true
+      },
+      "short18_macro_f1": 0.696155634994672,
+      "long4_macro_f1": 0.41712316296898333,
+      "combined22_macro_f1": 0.6454224582627286,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "e682ccbbbf24f6c39156b2eff0a6e95f7e8278656c66f1d9f193962da42673e3"
+    },
+    {
+      "condition": "old_C2",
+      "config": {
+        "generation": "old12",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "none",
+        "placement": "none",
+        "physics": false
+      },
+      "short18_macro_f1": 0.6693755619056503,
+      "long4_macro_f1": 0.37270788716799574,
+      "combined22_macro_f1": 0.6154359846806222,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "b4c97fb54a75c56b21a6e9ae3539d630f789ec3eb57d7dfa0ada63f0c8045233"
+    },
+    {
+      "condition": "old_C3",
+      "config": {
+        "generation": "old12",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "binary",
+        "placement": "late",
+        "physics": true
+      },
+      "short18_macro_f1": 0.7164475920383222,
+      "long4_macro_f1": 0.43095268668197384,
+      "combined22_macro_f1": 0.664539427428077,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "73379da600affe7bdd5bd00db9e38b5ba6da3d250297f5334a250448c73c79af"
+    },
+    {
+      "condition": "old_C4",
+      "config": {
+        "generation": "old12",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "binary",
+        "placement": "late",
+        "physics": false
+      },
+      "short18_macro_f1": 0.6328069507550349,
+      "long4_macro_f1": 0.3728315555781347,
+      "combined22_macro_f1": 0.5855386970865076,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "7afb1a8c09500c0c4777e193eb603248e916b7fa6d807ecb60c3d31e5fd764cf"
+    },
+    {
+      "condition": "old_C5",
+      "config": {
+        "generation": "old12",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "short18_macro_f1": 0.6920264308834497,
+      "long4_macro_f1": 0.4232700839693231,
+      "combined22_macro_f1": 0.6431616405354267,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "3debbcfd2bd4e2ce6dc1987fb4cf5a0217e1e3604a127cffbcf393a59d1eb5a2"
+    },
+    {
+      "condition": "old_C6",
+      "config": {
+        "generation": "old12",
+        "family": "RiNALMo",
+        "lora": false,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "short18_macro_f1": 0.6657517893292396,
+      "long4_macro_f1": 0.3859058653137404,
+      "combined22_macro_f1": 0.6148707122355125,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "b1a06efb5451ec7920d6e57c927dd7bde32bb1ae082d0b905697b3f9e0bcb3dd"
+    },
+    {
+      "condition": "old_D1",
+      "config": {
+        "generation": "old12",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "none",
+        "placement": "none",
+        "physics": true
+      },
+      "short18_macro_f1": 0.7625066354926537,
+      "long4_macro_f1": 0.5457863831563096,
+      "combined22_macro_f1": 0.7231029532496821,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "7a6d3147d1080989023c4fe1d230f4a4011cd0b08098e926108f327c643d9616"
+    },
+    {
+      "condition": "old_D2",
+      "config": {
+        "generation": "old12",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "none",
+        "placement": "none",
+        "physics": false
+      },
+      "short18_macro_f1": 0.6749365336465422,
+      "long4_macro_f1": 0.4086097241237918,
+      "combined22_macro_f1": 0.6265134773696784,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "ce890023d550bdfa2027d7e58af1e89d734f1b3f669a44dba404fccbc6322612"
+    },
+    {
+      "condition": "old_D3",
+      "config": {
+        "generation": "old12",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "late",
+        "physics": true
+      },
+      "short18_macro_f1": 0.7459895421235783,
+      "long4_macro_f1": 0.5367681295985035,
+      "combined22_macro_f1": 0.7079492853008373,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "64e4906f56b179481928c2cb14a5ce6156da36b574c470ea4b4db6ec69485b91"
+    },
+    {
+      "condition": "old_D4",
+      "config": {
+        "generation": "old12",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "late",
+        "physics": false
+      },
+      "short18_macro_f1": 0.6630889966108737,
+      "long4_macro_f1": 0.4699127853330437,
+      "combined22_macro_f1": 0.6279660491058138,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "8d683894d4d721e703dfe2dfc91eda5f10cd25cf85c079a4d620ad453d2ad4d1"
+    },
+    {
+      "condition": "old_D5",
+      "config": {
+        "generation": "old12",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": true
+      },
+      "short18_macro_f1": 0.44427411723358995,
+      "long4_macro_f1": 0.5235070024774815,
+      "combined22_macro_f1": 0.45868009636884294,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "117b765555f02ba2034e625b3c410f6384170c5a6b8ce6b13a9b36e3d8f29f74"
+    },
+    {
+      "condition": "old_D6",
+      "config": {
+        "generation": "old12",
+        "family": "DGRNA",
+        "lora": true,
+        "encoding": "binary",
+        "placement": "early_and_late",
+        "physics": false
+      },
+      "short18_macro_f1": 0.3462756946325321,
+      "long4_macro_f1": 0.4126610825856893,
+      "combined22_macro_f1": 0.3583457651694698,
+      "regime": "18 short RNAs full-sequence + 4 long RNAs common windows",
+      "checkpoint_sha256": "7d05f901d779b8471ba9b0e7415bf58f56e420d77f7efddd9b2f060f137a4a8f"
+    }
+  ],
+  "interpretation": "Measured-SHAPE public benchmark; mixed length-dependent inference; not a blind evaluation"
+}

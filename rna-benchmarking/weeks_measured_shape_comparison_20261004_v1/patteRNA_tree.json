@@ -1,0 +1,330 @@
+{
+  "sha": "88b900844016717a71b6ec8e4f2d10d8888600ce",
+  "url": "https://api.github.com/repos/AviranLab/patteRNA/git/trees/88b900844016717a71b6ec8e4f2d10d8888600ce",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3015f58384b86d12fd3bf39e93e9a9763899608",
+      "size": 318,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/e3015f58384b86d12fd3bf39e93e9a9763899608"
+    },
+    {
+      "path": "CHANGES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc94861f26c9c2052772f1c4518f5293f669db9f",
+      "size": 5760,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/cc94861f26c9c2052772f1c4518f5293f669db9f"
+    },
+    {
+      "path": "LICENSE.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39f5e81ef959fc2ed73f0ea96f1cbdfde3a8377b",
+      "size": 1352,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/39f5e81ef959fc2ed73f0ea96f1cbdfde3a8377b"
+    },
+    {
+      "path": "MANIFEST.in",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2186574230d5e01c0ad2f83ce1bafc968d7377c3",
+      "size": 78,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/2186574230d5e01c0ad2f83ce1bafc968d7377c3"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "027acb5dbd4dc7797d66535108de49f6f0dd6a71",
+      "size": 17554,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/027acb5dbd4dc7797d66535108de49f6f0dd6a71"
+    },
+    {
+      "path": "dist",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5f02c22f0fd897ce3a5962d4aae363ccc5635c79",
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/trees/5f02c22f0fd897ce3a5962d4aae363ccc5635c79"
+    },
+    {
+      "path": "dist/patteRNA-2.1.tar.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c70e35411f2bb8b9b975a618f6f9510d16f7fa7e",
+      "size": 159146,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/c70e35411f2bb8b9b975a618f6f9510d16f7fa7e"
+    },
+    {
+      "path": "patterna.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3bcb66e4ef9f4e4756112584c93274ce4355582",
+      "size": 39890,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/c3bcb66e4ef9f4e4756112584c93274ce4355582"
+    },
+    {
+      "path": "sample_data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "492b8ebcf6e67dcb8499d36910b7f22ee966c81f",
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/trees/492b8ebcf6e67dcb8499d36910b7f22ee966c81f"
+    },
+    {
+      "path": "sample_data/sample_output",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b03046d02675f689ae8884929af4327ea1384f27",
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/trees/b03046d02675f689ae8884929af4327ea1384f27"
+    },
+    {
+      "path": "sample_data/sample_output/20210831_164426.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02d81ff8072832d666e36cf76e79e37ad2354e11",
+      "size": 17341,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/02d81ff8072832d666e36cf76e79e37ad2354e11"
+    },
+    {
+      "path": "sample_data/sample_output/fit.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bde959e1e361d37d9235a6d2dacbc0c53e62448",
+      "size": 42295,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/5bde959e1e361d37d9235a6d2dacbc0c53e62448"
+    },
+    {
+      "path": "sample_data/sample_output/scores.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b91de5e1ebf8cdf88c94cb652d8dab4cb37ef29f",
+      "size": 15945,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/b91de5e1ebf8cdf88c94cb652d8dab4cb37ef29f"
+    },
+    {
+      "path": "sample_data/sample_output/trained_model.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69eca00ea069399a9e1102cf8682aa9e3c12372b",
+      "size": 1315,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/69eca00ea069399a9e1102cf8682aa9e3c12372b"
+    },
+    {
+      "path": "sample_data/weeks_set.dot",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15520ef0638cce3cefce766d70fa9956e817ca47",
+      "size": 22686,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/15520ef0638cce3cefce766d70fa9956e817ca47"
+    },
+    {
+      "path": "sample_data/weeks_set.fa",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d4c15a88d340553f4dd75d185e320a02525adbb",
+      "size": 11594,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/8d4c15a88d340553f4dd75d185e320a02525adbb"
+    },
+    {
+      "path": "sample_data/weeks_set.shape",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3c93490e7e75b5223e2259fa7d754aa54b6ea02",
+      "size": 84838,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/b3c93490e7e75b5223e2259fa7d754aa54b6ea02"
+    },
+    {
+      "path": "setup.cfg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "setup.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41b863dc7756a997568434b91c03b6d0e681be48",
+      "size": 1704,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/41b863dc7756a997568434b91c03b6d0e681be48"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6256f3a9f45f92647d5d1db47c2b914356a84146",
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/trees/6256f3a9f45f92647d5d1db47c2b914356a84146"
+    },
+    {
+      "path": "src/patteRNA",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c5070068f420460cffca7498ad8b7f1fa3551fd5",
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/trees/c5070068f420460cffca7498ad8b7f1fa3551fd5"
+    },
+    {
+      "path": "src/patteRNA/DOM.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1575c51299057a966b253264cc970f15f0f3f7da",
+      "size": 5708,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/1575c51299057a966b253264cc970f15f0f3f7da"
+    },
+    {
+      "path": "src/patteRNA/Dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc73faf5f8cb49244c505ccd988f122eb6b59c66",
+      "size": 6019,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/fc73faf5f8cb49244c505ccd988f122eb6b59c66"
+    },
+    {
+      "path": "src/patteRNA/GMM.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50bd0ef57df22254e4c04512ef331be5d93d78a8",
+      "size": 6083,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/50bd0ef57df22254e4c04512ef331be5d93d78a8"
+    },
+    {
+      "path": "src/patteRNA/HMM.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7d206509a2861d008dd9980e05478cb4ec03f91",
+      "size": 1757,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/b7d206509a2861d008dd9980e05478cb4ec03f91"
+    },
+    {
+      "path": "src/patteRNA/LBC.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a24e9665cc6365503e2ac3ec9f34660704e59a47",
+      "size": 1007,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/a24e9665cc6365503e2ac3ec9f34660704e59a47"
+    },
+    {
+      "path": "src/patteRNA/Model.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0f5254a9c440de25a0774747cd61828a0806cee",
+      "size": 7010,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/a0f5254a9c440de25a0774747cd61828a0806cee"
+    },
+    {
+      "path": "src/patteRNA/ScoringManager.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eac5839ed2edd69cb94bdd1693dbed5afcd89d5e",
+      "size": 16155,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/eac5839ed2edd69cb94bdd1693dbed5afcd89d5e"
+    },
+    {
+      "path": "src/patteRNA/TrainingManager.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "542aa43dc52702db0a55913ea55a9a1144f4a0f5",
+      "size": 9141,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/542aa43dc52702db0a55913ea55a9a1144f4a0f5"
+    },
+    {
+      "path": "src/patteRNA/Transcript.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f2bdc37cfef6570a7898f17fbc31f5e72c6243c",
+      "size": 2058,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/0f2bdc37cfef6570a7898f17fbc31f5e72c6243c"
+    },
+    {
+      "path": "src/patteRNA/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "src/patteRNA/__main__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9158e30055823962ea5b2b7de92396c976c3857",
+      "size": 392,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/c9158e30055823962ea5b2b7de92396c976c3857"
+    },
+    {
+      "path": "src/patteRNA/arglib.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f751c8d75588a12408982a63580db10ce0512b19",
+      "size": 14520,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/f751c8d75588a12408982a63580db10ce0512b19"
+    },
+    {
+      "path": "src/patteRNA/cli.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2d7a5e78de9694ece7c2378b8d0fbf5cb6c7ff1",
+      "size": 7423,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/b2d7a5e78de9694ece7c2378b8d0fbf5cb6c7ff1"
+    },
+    {
+      "path": "src/patteRNA/filelib.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bd5342a3ac3a53c9cc9df1d2d8f97736cc9e294",
+      "size": 7832,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/6bd5342a3ac3a53c9cc9df1d2d8f97736cc9e294"
+    },
+    {
+      "path": "src/patteRNA/logger_config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e71288715923cda81b7fafff4e0993f16dab03af",
+      "size": 1628,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/e71288715923cda81b7fafff4e0993f16dab03af"
+    },
+    {
+      "path": "src/patteRNA/misclib.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d9323fb584e0583ef78a85ed60a280479bbebc4",
+      "size": 644,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/1d9323fb584e0583ef78a85ed60a280479bbebc4"
+    },
+    {
+      "path": "src/patteRNA/rnalib.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfa9d6e8767badf000fb1f9cb3f97cc955fe637a",
+      "size": 4072,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/bfa9d6e8767badf000fb1f9cb3f97cc955fe637a"
+    },
+    {
+      "path": "src/patteRNA/timelib.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0648ef912ff19c67822767c2bccfcaf08d1ad079",
+      "size": 335,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/0648ef912ff19c67822767c2bccfcaf08d1ad079"
+    },
+    {
+      "path": "src/patteRNA/version.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab028660e37fa85978158c3178040f9ac05ee826",
+      "size": 20,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/ab028660e37fa85978158c3178040f9ac05ee826"
+    },
+    {
+      "path": "src/patteRNA/viennalib.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9fb86edb0082af6bd06bf0ee00937c12a15882b",
+      "size": 2226,
+      "url": "https://api.github.com/repos/AviranLab/patteRNA/git/blobs/f9fb86edb0082af6bd06bf0ee00937c12a15882b"
+    }
+  ],
+  "truncated": false
+}

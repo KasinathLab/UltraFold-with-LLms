@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "conditions": 30,
+  "long_RNAs": 4,
+  "full_reference_predictions": 120,
+  "decoder_records": 240,
+  "windows_per_configuration": 12,
+  "all_residues_covered": true,
+  "reference_pairs_not_cropped": true,
+  "uncovered_pairs_not_predicted": true,
+  "checkpoint_hashes_unchanged": true,
+  "frozen_control_checks": [
+    {
+      "old": "old_C1",
+      "new": "new_13_RiNALMo_loraOFF_none_physicsON",
+      "max_probability_difference": 0.0
+    },
+    {
+      "old": "old_C2",
+      "new": "new_14_RiNALMo_loraOFF_none_physicsOFF",
+      "max_probability_difference": 0.0
+    }
+  ],
+  "elapsed_seconds": 15.632070065010339,
+  "verified_utc": "2026-10-05T04:20:45.338733+00:00"
+}

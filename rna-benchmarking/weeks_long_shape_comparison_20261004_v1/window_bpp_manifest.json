@@ -1,0 +1,98 @@
+[
+  {
+    "rna_id": "ecoli_23S",
+    "window_id": "ecoli_23S_w1_1000",
+    "start0": 0,
+    "end0": 1000,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp/ecoli_23S_w1_1000_bpp.npy",
+    "sha256": "c54ffd808eee1038fa110ed7bb6ebfd7f842b3b787215800a380ae345ae22a36"
+  },
+  {
+    "rna_id": "ecoli_23S",
+    "window_id": "ecoli_23S_w513_1512",
+    "start0": 512,
+    "end0": 1512,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp/ecoli_23S_w513_1512_bpp.npy",
+    "sha256": "57e11836481479231fa518f41f50888813c8c1c357eed6194121da5b92b2f7d1"
+  },
+  {
+    "rna_id": "ecoli_23S",
+    "window_id": "ecoli_23S_w1025_2024",
+    "start0": 1024,
+    "end0": 2024,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp/ecoli_23S_w1025_2024_bpp.npy",
+    "sha256": "4ace728d92f5b8d8f58bc0ef5b4661f2dc53d222b6f93b81469733f894aa01ac"
+  },
+  {
+    "rna_id": "ecoli_23S",
+    "window_id": "ecoli_23S_w1537_2536",
+    "start0": 1536,
+    "end0": 2536,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp/ecoli_23S_w1537_2536_bpp.npy",
+    "sha256": "eca792e8006976b32169c955053dff3a7a29853fcb7531dc8bc30e69600f998d"
+  },
+  {
+    "rna_id": "ecoli_23S",
+    "window_id": "ecoli_23S_w1905_2904",
+    "start0": 1904,
+    "end0": 2904,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp/ecoli_23S_w1905_2904_bpp.npy",
+    "sha256": "da88bf04bb6b1de79d4e5778ce8eeac934de011bda8bcec566232c880cac1f2d"
+  },
+  {
+    "rna_id": "cdiff_16S",
+    "window_id": "cdiff_16S_w1_1000",
+    "start0": 0,
+    "end0": 1000,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp/cdiff_16S_w1_1000_bpp.npy",
+    "sha256": "59a094119253cde41e6a6f20a96c00b59634bfe0d84ade58ea9116d82f57e40c"
+  },
+  {
+    "rna_id": "cdiff_16S",
+    "window_id": "cdiff_16S_w504_1503",
+    "start0": 503,
+    "end0": 1503,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp/cdiff_16S_w504_1503_bpp.npy",
+    "sha256": "f29bc31b809ca5e595b486334126d418efab64b443c9a821e8f1835ee9110a7b"
+  },
+  {
+    "rna_id": "hvol_16S",
+    "window_id": "hvol_16S_w1_1000",
+    "start0": 0,
+    "end0": 1000,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp/hvol_16S_w1_1000_bpp.npy",
+    "sha256": "1802af69f3e4a27feaf74b5d90a4e6734faa6f37fcfe715e1b30fa4c5f11aff3"
+  },
+  {
+    "rna_id": "hvol_16S",
+    "window_id": "hvol_16S_w475_1474",
+    "start0": 474,
+    "end0": 1474,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp/hvol_16S_w475_1474_bpp.npy",
+    "sha256": "a2eca2af6979727d54e8372c81d401fa7a150a7bd222a59faa11986b2485d055"
+  },
+  {
+    "rna_id": "ecoli_16S",
+    "window_id": "ecoli_16S_w1_1000",
+    "start0": 0,
+    "end0": 1000,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp/ecoli_16S_w1_1000_bpp.npy",
+    "sha256": "caaa76ba989e859942f549de7ce50ff831cb1e2a9ac8a9791b3ee9df533fee0e"
+  },
+  {
+    "rna_id": "ecoli_16S",
+    "window_id": "ecoli_16S_w513_1512",
+    "start0": 512,
+    "end0": 1512,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp/ecoli_16S_w513_1512_bpp.npy",
+    "sha256": "c02110e1b6f6f7c6990259a5974a2a6d87b2462de100c04ff3c2e6a527724708"
+  },
+  {
+    "rna_id": "ecoli_16S",
+    "window_id": "ecoli_16S_w543_1542",
+    "start0": 542,
+    "end0": 1542,
+    "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_long_shape_comparison_20261004_v1/window_bpp/ecoli_16S_w543_1542_bpp.npy",
+    "sha256": "7c7f4b88ce7a3ce2424d220e2e7e9458fddda8da5277622e74f9112c5265db57"
+  }
+]

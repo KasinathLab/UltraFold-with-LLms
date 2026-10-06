@@ -1,0 +1,73 @@
+{
+  "D_validity_cutoff": -900,
+  "C_validity_cutoff": -500,
+  "matched_encoding_disagreements": [],
+  "valid_residues": {
+    "D": 4162539,
+    "C": 4162539
+  },
+  "six_real_comparison": [
+    {
+      "target": "ADDRSW",
+      "length": 121,
+      "different_residues": 0,
+      "D_valid": 90,
+      "C_valid": 90
+    },
+    {
+      "target": "CIDGMP",
+      "length": 135,
+      "different_residues": 0,
+      "D_valid": 95,
+      "C_valid": 95
+    },
+    {
+      "target": "HCV_domain2",
+      "length": 95,
+      "different_residues": 0,
+      "D_valid": 94,
+      "C_valid": 94
+    },
+    {
+      "target": "GLYCFN",
+      "length": 198,
+      "different_residues": 0,
+      "D_valid": 167,
+      "C_valid": 167
+    },
+    {
+      "target": "ASH1-E2A",
+      "length": 119,
+      "different_residues": 0,
+      "D_valid": 71,
+      "C_valid": 71
+    },
+    {
+      "target": "RPS28B_UTR",
+      "length": 53,
+      "different_residues": 0,
+      "D_valid": 21,
+      "C_valid": 21
+    }
+  ],
+  "counterexample_missing_value": {
+    "input": [
+      -999,
+      -700,
+      0,
+      1
+    ],
+    "D_valid": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "C_valid": [
+      0,
+      0,
+      1,
+      1
+    ]
+  }
+}

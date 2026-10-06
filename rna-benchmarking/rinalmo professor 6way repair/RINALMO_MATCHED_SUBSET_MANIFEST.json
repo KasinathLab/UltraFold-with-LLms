@@ -1,0 +1,30 @@
+{
+  "source_prompt14_train_ids_sha256": "b650cba15975862eb3bbcca5fb9be20c65a46d233213c885d2b1491e227e16c2",
+  "source_prompt14_dev_ids_sha256": "986e664e1412d0fcdce6cdd9e26053f89f9164a9591b221f3b171673028fcbba",
+  "token_context_cutoff": "token_length <= 1024 (L <= 1022 nt)",
+  "retained_train_count": 33356,
+  "retained_dev_count": 1756,
+  "excluded_train_count": 11,
+  "excluded_dev_count": 1,
+  "excluded_train_ids": [
+    "bpRNA_CRW_55332",
+    "bpRNA_tmRNA_262",
+    "bpRNA_tmRNA_469",
+    "bpRNA_tmRNA_512",
+    "bpRNA_CRW_55333",
+    "bpRNA_RFAM_43070",
+    "bpRNA_CRW_55326",
+    "bpRNA_RFAM_36975",
+    "bpRNA_RFAM_37031",
+    "bpRNA_RFAM_37043",
+    "bpRNA_RFAM_37044"
+  ],
+  "excluded_dev_ids": [
+    "bpRNA_RFAM_36981"
+  ],
+  "exclusion_reason": "Tokenized length exceeds RiNALMo configured max_position_embeddings (1024 tokens)",
+  "matched_train_ids_file": "RINALMO_MATCHED_TRAIN_IDS.txt",
+  "matched_train_ids_sha256": "f05a5500562631526525128dd2a561b532ce15f19f91e396b6ebea030ec60c6a",
+  "matched_dev_ids_file": "RINALMO_MATCHED_DEV_IDS.txt",
+  "matched_dev_ids_sha256": "ce35fde12a00849ace40c2e446754288dd96f94ec617646ac434d40bc2458024"
+}

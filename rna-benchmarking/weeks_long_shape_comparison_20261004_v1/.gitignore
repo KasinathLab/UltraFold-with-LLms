@@ -1,0 +1,9 @@
+# Local generated artifacts remain outside the publication.
+*.log
+__pycache__/
+predictions/
+bpp/
+window_bpp/
+physics_raw/
+all_per_rna.json
+progress.json
