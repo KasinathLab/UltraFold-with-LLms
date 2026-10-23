@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "rows": 28,
+  "train": 15,
+  "dev": 13,
+  "manifest_sha256": "b7db1767cd29303591b797c630e6d5434e088745bcf6fd04d4d7b9d91ea8c4be",
+  "all_matrices_independently_checked": true,
+  "no_failed_rows_dropped": true,
+  "native_rnet_shape_rows": 10,
+  "native_sequence_only_missing_rows": 18,
+  "actual_native_zero_bpp_rows": 0,
+  "evidence_checks": [
+    {
+      "rna_id": "bpRNA_RFAM_7",
+      "evidence_changes_probabilities": true,
+      "maximum_absolute_change": 0.4208984375
+    },
+    {
+      "rna_id": "bpRNA_RFAM_3379",
+      "evidence_changes_probabilities": true,
+      "maximum_absolute_change": 0.5623779296875
+    }
+  ],
+  "elapsed_seconds": 45.86070626787841,
+  "utc": "2026-10-10T20:56:27.331312+00:00"
+}

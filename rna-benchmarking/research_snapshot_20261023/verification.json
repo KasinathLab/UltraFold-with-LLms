@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checked_denver": "2026-10-23T11:53:46.722603-06:00",
+  "exported_records": 10668,
+  "exports_match_independently_verified_metrics": true,
+  "source_result_hashes_recorded": true,
+  "frozen_verification_sha256": "b8da888dfff07e571f389d5b42519a2688cf62fac8e3a2a3d707334667e2d414",
+  "gate_sha256": "7212e11b0da7d6e4769f4f5d3562a5bcdaf6fe2b17e8b23765b536dc8e956776",
+  "historical_and_running_sources_unchanged": true
+}

@@ -1,0 +1,13 @@
+# Publish only reviewed static code, reports and compact results.
+*
+!/.gitignore
+!/CHECKS.json
+!/long_preview.png
+!/portable_example.json
+!/portable_preview.manifest.json
+!/portable_preview.pdf
+!/portable_preview.scores.tsv
+!/preview.manifest.json
+!/preview.pdf
+!/preview.scores.tsv
+!/short_preview.png

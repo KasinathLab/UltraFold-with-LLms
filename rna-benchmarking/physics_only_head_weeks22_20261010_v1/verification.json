@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "head_predictions": 44,
+  "direct_physics_predictions": 44,
+  "reused_full_neural_predictions": 44,
+  "reused_SuperFold_predictions": 22,
+  "original_source_input_checkpoint_hashes_unchanged": true,
+  "head_states_unchanged": true,
+  "execution_checks": [
+    {
+      "method": "DGRNA",
+      "rna_id": "ecoli_23S",
+      "manual_physics_only_max_logit_difference": 0.0,
+      "repeated_logits_bit_identical": true,
+      "real_vs_zero_physics_max_logit_difference": 64.0476303100586
+    },
+    {
+      "method": "DGRNA",
+      "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+      "manual_physics_only_max_logit_difference": 0.0,
+      "repeated_logits_bit_identical": true,
+      "real_vs_zero_physics_max_logit_difference": 16.6967830657959
+    },
+    {
+      "method": "RiNALMo",
+      "rna_id": "ecoli_23S",
+      "manual_physics_only_max_logit_difference": 0.0,
+      "repeated_logits_bit_identical": true,
+      "real_vs_zero_physics_max_logit_difference": 157.46725463867188
+    },
+    {
+      "method": "RiNALMo",
+      "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+      "manual_physics_only_max_logit_difference": 0.0,
+      "repeated_logits_bit_identical": true,
+      "real_vs_zero_physics_max_logit_difference": 48.04210662841797
+    }
+  ],
+  "all_saved_predictions_redecoded": true,
+  "all_metrics_recomputed": true,
+  "pdf_sha256": "0ef32a974f7b5b103e6c38419ea4f0fda871548c41c4add1dea7ab4331e608f7",
+  "utc": "2026-10-10T23:12:38.817821+00:00"
+}

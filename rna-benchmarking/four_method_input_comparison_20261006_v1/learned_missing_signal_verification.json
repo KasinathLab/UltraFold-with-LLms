@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "RNAs": 9,
+  "model_RNA_checks": 18,
+  "sequence_only_equals_whole_MISSING_RNet": true
+}

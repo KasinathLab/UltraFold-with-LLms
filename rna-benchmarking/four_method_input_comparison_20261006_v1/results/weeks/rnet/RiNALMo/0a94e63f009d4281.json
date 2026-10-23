@@ -1,0 +1,93 @@
+{
+  "status": "COMPLETE",
+  "panel": "weeks",
+  "input": "rnet",
+  "method": "RiNALMo",
+  "rna_id": "cyclic_di-GMP_riboswitch",
+  "length": 97,
+  "tier": "S",
+  "sequence_sha256": "587b57a83cb766def167c71f741346f0f937629a2817946de21fcafc103e8b61",
+  "metrics": {
+    "tp": 10,
+    "fp": 7,
+    "fn": 19,
+    "precision": 0.5882352941176471,
+    "recall": 0.3448275862068966,
+    "f1": 0.43478260869565216
+  },
+  "predicted_pairs": [
+    [
+      12,
+      37
+    ],
+    [
+      13,
+      36
+    ],
+    [
+      17,
+      32
+    ],
+    [
+      18,
+      31
+    ],
+    [
+      19,
+      30
+    ],
+    [
+      20,
+      29
+    ],
+    [
+      21,
+      28
+    ],
+    [
+      22,
+      27
+    ],
+    [
+      40,
+      88
+    ],
+    [
+      41,
+      87
+    ],
+    [
+      45,
+      86
+    ],
+    [
+      46,
+      85
+    ],
+    [
+      47,
+      84
+    ],
+    [
+      48,
+      83
+    ],
+    [
+      55,
+      71
+    ],
+    [
+      56,
+      66
+    ],
+    [
+      57,
+      65
+    ]
+  ],
+  "completed_utc": "2026-10-06T20:05:13.518752+00:00",
+  "origin": "fresh_fixed_checkpoint_inference",
+  "checkpoint_sha256": "0315239326ee681def5b2615ca9e3920cce04b67e16e030e31a8c8f8bea28347",
+  "seconds": 0.018969716038554907,
+  "regime": "full_sequence"
+}

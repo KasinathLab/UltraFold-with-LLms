@@ -1,0 +1,1287 @@
+{
+  "status": "COMPLETE",
+  "conditions": [
+    {
+      "panel": "dev",
+      "input": "sequence",
+      "method": "DGRNA",
+      "status": "COMPLETE",
+      "evaluated": 1756,
+      "expected": 1756,
+      "all": {
+        "n": 1756,
+        "macro_f1": 0.7110120704884708,
+        "macro_precision": 0.6466165520962727,
+        "macro_recall": 0.8136449167227543,
+        "micro_f1": 0.640840035746202,
+        "tp": 35855,
+        "fp": 28976,
+        "fn": 11214
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 1707,
+          "expected": 1707
+        },
+        "M": {
+          "evaluated": 43,
+          "expected": 43
+        },
+        "L": {
+          "evaluated": 6,
+          "expected": 6
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 1707,
+          "macro_f1": 0.7186678874614802,
+          "macro_precision": 0.6541983883336523,
+          "macro_recall": 0.8205538103191066,
+          "micro_f1": 0.6654340092851257,
+          "tp": 33110,
+          "fp": 24261,
+          "fn": 9033
+        },
+        "M": {
+          "n": 43,
+          "macro_f1": 0.466968308817154,
+          "macro_precision": 0.40395464360158884,
+          "macro_recall": 0.5918934381022737,
+          "micro_f1": 0.48524524121260953,
+          "tp": 2409,
+          "fp": 3486,
+          "fn": 1625
+        },
+        "L": {
+          "n": 6,
+          "macro_f1": 0.281912433645031,
+          "macro_precision": 0.22866115344033702,
+          "macro_recall": 0.43728361867397103,
+          "micro_f1": 0.27350427350427353,
+          "tp": 336,
+          "fp": 1229,
+          "fn": 556
+        }
+      }
+    },
+    {
+      "panel": "dev",
+      "input": "sequence",
+      "method": "RiNALMo",
+      "status": "COMPLETE",
+      "evaluated": 1756,
+      "expected": 1756,
+      "all": {
+        "n": 1756,
+        "macro_f1": 0.8503413585867913,
+        "macro_precision": 0.8126059607135753,
+        "macro_recall": 0.9008781456672759,
+        "micro_f1": 0.8025781527180983,
+        "tp": 40718,
+        "fp": 13681,
+        "fn": 6351
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 1707,
+          "expected": 1707
+        },
+        "M": {
+          "evaluated": 43,
+          "expected": 43
+        },
+        "L": {
+          "evaluated": 6,
+          "expected": 6
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 1707,
+          "macro_f1": 0.8585624503789984,
+          "macro_precision": 0.8212754322509481,
+          "macro_recall": 0.9079519106045316,
+          "micro_f1": 0.8336899522167651,
+          "tp": 37599,
+          "fp": 10457,
+          "fn": 4544
+        },
+        "M": {
+          "n": 43,
+          "macro_f1": 0.5954817347358792,
+          "macro_precision": 0.5418216072549392,
+          "macro_recall": 0.6802446608848303,
+          "micro_f1": 0.6120805369127517,
+          "tp": 2736,
+          "fp": 2170,
+          "fn": 1298
+        },
+        "L": {
+          "n": 6,
+          "macro_f1": 0.3379347146354241,
+          "macro_precision": 0.28676250811789344,
+          "macro_recall": 0.46959866195886285,
+          "micro_f1": 0.32889652211249465,
+          "tp": 383,
+          "fp": 1054,
+          "fn": 509
+        }
+      }
+    },
+    {
+      "panel": "dev",
+      "input": "sequence",
+      "method": "SuperFold",
+      "status": "COMPLETE",
+      "evaluated": 1756,
+      "expected": 1756,
+      "all": {
+        "n": 1756,
+        "macro_f1": 0.5191181434664646,
+        "macro_precision": 0.47147143794631924,
+        "macro_recall": 0.6160901941528757,
+        "micro_f1": 0.518297980163614,
+        "tp": 28637,
+        "fp": 34798,
+        "fn": 18432
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 1707,
+          "expected": 1707
+        },
+        "M": {
+          "evaluated": 43,
+          "expected": 43
+        },
+        "L": {
+          "evaluated": 6,
+          "expected": 6
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 1707,
+          "macro_f1": 0.5227228996026942,
+          "macro_precision": 0.47471928532400204,
+          "macro_recall": 0.6201606628828691,
+          "micro_f1": 0.5320428718486971,
+          "tp": 26359,
+          "fp": 30584,
+          "fn": 15784
+        },
+        "M": {
+          "n": 43,
+          "macro_f1": 0.4052997881770214,
+          "macro_precision": 0.371711300793213,
+          "macro_recall": 0.48043279407148887,
+          "micro_f1": 0.42223678462210573,
+          "tp": 1933,
+          "fp": 3189,
+          "fn": 2101
+        },
+        "L": {
+          "n": 6,
+          "macro_f1": 0.3092632356167904,
+          "macro_precision": 0.26240650859283426,
+          "macro_recall": 0.4302532077197097,
+          "micro_f1": 0.3050397877984085,
+          "tp": 345,
+          "fp": 1025,
+          "fn": 547
+        }
+      }
+    },
+    {
+      "panel": "dev",
+      "input": "sequence",
+      "method": "UltraFold",
+      "status": "COMPLETE",
+      "evaluated": 1756,
+      "expected": 1756,
+      "all": {
+        "n": 1756,
+        "macro_f1": 0.5359409092898608,
+        "macro_precision": 0.48544234023845084,
+        "macro_recall": 0.6399698953540651,
+        "micro_f1": 0.5445986170261483,
+        "tp": 29731,
+        "fp": 32385,
+        "fn": 17338
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 1707,
+          "expected": 1707
+        },
+        "M": {
+          "evaluated": 43,
+          "expected": 43
+        },
+        "L": {
+          "evaluated": 6,
+          "expected": 6
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 1707,
+          "macro_f1": 0.5386813216250901,
+          "macro_precision": 0.4877910194166914,
+          "macro_recall": 0.6433174221307959,
+          "micro_f1": 0.5559648567842529,
+          "tp": 27242,
+          "fp": 28614,
+          "fn": 14901
+        },
+        "M": {
+          "n": 43,
+          "macro_f1": 0.4550189574694052,
+          "macro_precision": 0.4198578987074573,
+          "macro_recall": 0.5305963914364096,
+          "micro_f1": 0.47146181979386015,
+          "tp": 2127,
+          "fp": 2862,
+          "fn": 1907
+        },
+        "L": {
+          "n": 6,
+          "macro_f1": 0.3362342546304273,
+          "macro_precision": 0.2872649450011248,
+          "macro_recall": 0.47144197211734057,
+          "micro_f1": 0.3347202958853444,
+          "tp": 362,
+          "fp": 909,
+          "fn": 530
+        }
+      }
+    },
+    {
+      "panel": "dev",
+      "input": "rnet",
+      "method": "DGRNA",
+      "status": "COMPLETE",
+      "evaluated": 1756,
+      "expected": 1756,
+      "all": {
+        "n": 1756,
+        "macro_f1": 0.7213901255190756,
+        "macro_precision": 0.6616244367371157,
+        "macro_recall": 0.8157421622293813,
+        "micro_f1": 0.6544706979777031,
+        "tp": 36133,
+        "fp": 27217,
+        "fn": 10936
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 1707,
+          "expected": 1707
+        },
+        "M": {
+          "evaluated": 43,
+          "expected": 43
+        },
+        "L": {
+          "evaluated": 6,
+          "expected": 6
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 1707,
+          "macro_f1": 0.7288399533989195,
+          "macro_precision": 0.6691536608291517,
+          "macro_recall": 0.8221778352279655,
+          "micro_f1": 0.678894779771615,
+          "tp": 33293,
+          "fp": 22644,
+          "fn": 8850
+        },
+        "M": {
+          "n": 43,
+          "macro_f1": 0.4874927162659928,
+          "macro_precision": 0.4244226962857119,
+          "macro_recall": 0.6119276027403739,
+          "micro_f1": 0.5089094796863863,
+          "tp": 2499,
+          "fp": 3288,
+          "fn": 1535
+        },
+        "L": {
+          "n": 6,
+          "macro_f1": 0.2781788600171909,
+          "macro_precision": 0.21950598912124167,
+          "macro_recall": 0.4454642038034237,
+          "micro_f1": 0.2708498808578237,
+          "tp": 341,
+          "fp": 1285,
+          "fn": 551
+        }
+      }
+    },
+    {
+      "panel": "dev",
+      "input": "rnet",
+      "method": "RiNALMo",
+      "status": "COMPLETE",
+      "evaluated": 1756,
+      "expected": 1756,
+      "all": {
+        "n": 1756,
+        "macro_f1": 0.8545526322165149,
+        "macro_precision": 0.8203622150663832,
+        "macro_recall": 0.900587237776183,
+        "micro_f1": 0.8089441388486208,
+        "tp": 40736,
+        "fp": 12909,
+        "fn": 6333
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 1707,
+          "expected": 1707
+        },
+        "M": {
+          "evaluated": 43,
+          "expected": 43
+        },
+        "L": {
+          "evaluated": 6,
+          "expected": 6
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 1707,
+          "macro_f1": 0.8627085466765978,
+          "macro_precision": 0.8289514995237351,
+          "macro_recall": 0.9076565793083057,
+          "micro_f1": 0.8397696325728827,
+          "tp": 37620,
+          "fp": 9833,
+          "fn": 4523
+        },
+        "M": {
+          "n": 43,
+          "macro_f1": 0.6026019090108043,
+          "macro_precision": 0.5530757497819376,
+          "macro_recall": 0.68100921992591,
+          "micro_f1": 0.6197916666666666,
+          "tp": 2737,
+          "fp": 2061,
+          "fn": 1297
+        },
+        "L": {
+          "n": 6,
+          "macro_f1": 0.33984181796384555,
+          "macro_precision": 0.29226378815491555,
+          "macro_recall": 0.46300203314756705,
+          "micro_f1": 0.331583552055993,
+          "tp": 379,
+          "fp": 1015,
+          "fn": 513
+        }
+      }
+    },
+    {
+      "panel": "dev",
+      "input": "rnet",
+      "method": "SuperFold",
+      "status": "COMPLETE",
+      "evaluated": 1756,
+      "expected": 1756,
+      "all": {
+        "n": 1756,
+        "macro_f1": 0.5230297709220931,
+        "macro_precision": 0.4746726769428964,
+        "macro_recall": 0.625063844789252,
+        "micro_f1": 0.5198346285021576,
+        "tp": 28731,
+        "fp": 34739,
+        "fn": 18338
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 1707,
+          "expected": 1707
+        },
+        "M": {
+          "evaluated": 43,
+          "expected": 43
+        },
+        "L": {
+          "evaluated": 6,
+          "expected": 6
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 1707,
+          "macro_f1": 0.5268494236876284,
+          "macro_precision": 0.4781505553903081,
+          "macro_recall": 0.6294969626055611,
+          "micro_f1": 0.5347552539360337,
+          "tp": 26476,
+          "fp": 30402,
+          "fn": 15667
+        },
+        "M": {
+          "n": 43,
+          "macro_f1": 0.40958368861095074,
+          "macro_precision": 0.3731450667734799,
+          "macro_recall": 0.4879705097255687,
+          "micro_f1": 0.427563754747694,
+          "tp": 1970,
+          "fp": 3211,
+          "fn": 2064
+        },
+        "L": {
+          "n": 6,
+          "macro_f1": 0.2493688156904983,
+          "macro_precision": 0.21283079820176995,
+          "macro_recall": 0.34634406067239465,
+          "micro_f1": 0.24750325662179765,
+          "tp": 285,
+          "fp": 1126,
+          "fn": 607
+        }
+      }
+    },
+    {
+      "panel": "dev",
+      "input": "rnet",
+      "method": "UltraFold",
+      "status": "COMPLETE",
+      "evaluated": 1756,
+      "expected": 1756,
+      "all": {
+        "n": 1756,
+        "macro_f1": 0.5259454311482674,
+        "macro_precision": 0.4739226119042933,
+        "macro_recall": 0.6370373551559814,
+        "micro_f1": 0.5305627015471575,
+        "tp": 29286,
+        "fp": 34041,
+        "fn": 17783
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 1707,
+          "expected": 1707
+        },
+        "M": {
+          "evaluated": 43,
+          "expected": 43
+        },
+        "L": {
+          "evaluated": 6,
+          "expected": 6
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 1707,
+          "macro_f1": 0.5287783459182304,
+          "macro_precision": 0.4763830392489598,
+          "macro_recall": 0.6405833860689985,
+          "micro_f1": 0.5415905627819207,
+          "tp": 26835,
+          "fp": 30119,
+          "fn": 15308
+        },
+        "M": {
+          "n": 43,
+          "macro_f1": 0.43925073554879424,
+          "macro_precision": 0.4020283244508028,
+          "macro_recall": 0.5181555231441948,
+          "micro_f1": 0.4568104489079135,
+          "tp": 2081,
+          "fp": 2996,
+          "fn": 1953
+        },
+        "L": {
+          "n": 6,
+          "macro_f1": 0.3412931642233441,
+          "macro_precision": 0.2891734257633452,
+          "macro_recall": 0.4801780231537176,
+          "micro_f1": 0.3382084095063985,
+          "tp": 370,
+          "fp": 926,
+          "fn": 522
+        }
+      }
+    },
+    {
+      "panel": "weeks",
+      "input": "sequence",
+      "method": "DGRNA",
+      "status": "COMPLETE",
+      "evaluated": 22,
+      "expected": 22,
+      "all": {
+        "n": 22,
+        "macro_f1": 0.7263237797475569,
+        "macro_precision": 0.7884271076530255,
+        "macro_recall": 0.7079418347011833,
+        "micro_f1": 0.5891873278236914,
+        "tp": 1711,
+        "fp": 818,
+        "fn": 1568
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 13,
+          "expected": 13
+        },
+        "M": {
+          "evaluated": 5,
+          "expected": 5
+        },
+        "XL": {
+          "evaluated": 4,
+          "expected": 4
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 13,
+          "macro_f1": 0.8233512865338255,
+          "macro_precision": 0.8326512554240817,
+          "macro_recall": 0.8201228810976822,
+          "micro_f1": 0.8098987626546682,
+          "tp": 360,
+          "fp": 90,
+          "fn": 79
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.6710061831852915,
+          "macro_precision": 0.7724368098432087,
+          "macro_recall": 0.6519230527762184,
+          "micro_f1": 0.6842105263157895,
+          "tp": 403,
+          "fp": 141,
+          "fn": 231
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.48013137839501563,
+          "macro_precision": 0.6646864996593633,
+          "macro_recall": 0.41337691131876825,
+          "micro_f1": 0.5068163592622293,
+          "tp": 948,
+          "fp": 587,
+          "fn": 1258
+        }
+      }
+    },
+    {
+      "panel": "weeks",
+      "input": "sequence",
+      "method": "RiNALMo",
+      "status": "COMPLETE",
+      "evaluated": 22,
+      "expected": 22,
+      "all": {
+        "n": 22,
+        "macro_f1": 0.7014750581656751,
+        "macro_precision": 0.737496423696154,
+        "macro_recall": 0.6819572674997624,
+        "micro_f1": 0.6111933668936926,
+        "tp": 2064,
+        "fp": 1411,
+        "fn": 1215
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 13,
+          "expected": 13
+        },
+        "M": {
+          "evaluated": 5,
+          "expected": 5
+        },
+        "XL": {
+          "evaluated": 4,
+          "expected": 4
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 13,
+          "macro_f1": 0.7435813002102184,
+          "macro_precision": 0.8077710898498867,
+          "macro_recall": 0.7036820164804249,
+          "micro_f1": 0.7396593673965937,
+          "tp": 304,
+          "fp": 79,
+          "fn": 135
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.6995086648076837,
+          "macro_precision": 0.7082410077000068,
+          "macro_recall": 0.6971746961194649,
+          "micro_f1": 0.7027888446215139,
+          "tp": 441,
+          "fp": 180,
+          "fn": 193
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.5670877632183983,
+          "macro_precision": 0.5456730286917068,
+          "macro_recall": 0.5923300475379807,
+          "micro_f1": 0.5640367757109258,
+          "tp": 1319,
+          "fp": 1152,
+          "fn": 887
+        }
+      }
+    },
+    {
+      "panel": "weeks",
+      "input": "sequence",
+      "method": "SuperFold",
+      "status": "COMPLETE",
+      "evaluated": 22,
+      "expected": 22,
+      "all": {
+        "n": 22,
+        "macro_f1": 0.6881144364429465,
+        "macro_precision": 0.6902428118436338,
+        "macro_recall": 0.6885368033661096,
+        "micro_f1": 0.5840498072932108,
+        "tp": 1970,
+        "fp": 1497,
+        "fn": 1309
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 13,
+          "expected": 13
+        },
+        "M": {
+          "evaluated": 5,
+          "expected": 5
+        },
+        "XL": {
+          "evaluated": 4,
+          "expected": 4
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 13,
+          "macro_f1": 0.7450054352697111,
+          "macro_precision": 0.7615352574864276,
+          "macro_recall": 0.7300165756730743,
+          "micro_f1": 0.6952491309385863,
+          "tp": 300,
+          "fp": 124,
+          "fn": 139
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.6736241251080324,
+          "macro_precision": 0.6533610792000053,
+          "macro_recall": 0.7001475014384758,
+          "micro_f1": 0.6793025018953753,
+          "tp": 448,
+          "fp": 237,
+          "fn": 186
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.5213315794246038,
+          "macro_precision": 0.5046445293090898,
+          "macro_recall": 0.5392141707780159,
+          "micro_f1": 0.5354951796669588,
+          "tp": 1222,
+          "fp": 1136,
+          "fn": 984
+        }
+      }
+    },
+    {
+      "panel": "weeks",
+      "input": "sequence",
+      "method": "UltraFold",
+      "status": "COMPLETE",
+      "evaluated": 22,
+      "expected": 22,
+      "all": {
+        "n": 22,
+        "macro_f1": 0.7377995441851645,
+        "macro_precision": 0.7309338367635171,
+        "macro_recall": 0.7480292241423304,
+        "micro_f1": 0.6271766631939276,
+        "tp": 2107,
+        "fp": 1333,
+        "fn": 1172
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 13,
+          "expected": 13
+        },
+        "M": {
+          "evaluated": 5,
+          "expected": 5
+        },
+        "XL": {
+          "evaluated": 4,
+          "expected": 4
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 13,
+          "macro_f1": 0.7845920536172831,
+          "macro_precision": 0.7817282141753807,
+          "macro_recall": 0.7902818703548147,
+          "micro_f1": 0.7881548974943052,
+          "tp": 346,
+          "fp": 93,
+          "fn": 93
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.7649941105037025,
+          "macro_precision": 0.7536826035762205,
+          "macro_recall": 0.783012961807304,
+          "micro_f1": 0.7601532567049808,
+          "tp": 496,
+          "fp": 175,
+          "fn": 138
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.551730680632606,
+          "macro_precision": 0.5374161516590806,
+          "macro_recall": 0.5669784518705404,
+          "micro_f1": 0.5577601410934744,
+          "tp": 1265,
+          "fp": 1065,
+          "fn": 941
+        }
+      }
+    },
+    {
+      "panel": "weeks",
+      "input": "rnet",
+      "method": "DGRNA",
+      "status": "COMPLETE",
+      "evaluated": 22,
+      "expected": 22,
+      "all": {
+        "n": 22,
+        "macro_f1": 0.7324875153109008,
+        "macro_precision": 0.772364501559828,
+        "macro_recall": 0.7215783983745898,
+        "micro_f1": 0.5990841623243328,
+        "tp": 1897,
+        "fp": 1157,
+        "fn": 1382
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 13,
+          "expected": 13
+        },
+        "M": {
+          "evaluated": 5,
+          "expected": 5
+        },
+        "XL": {
+          "evaluated": 4,
+          "expected": 4
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 13,
+          "macro_f1": 0.8300925522136069,
+          "macro_precision": 0.8489432790426984,
+          "macro_recall": 0.8165514525262535,
+          "micro_f1": 0.8247422680412371,
+          "tp": 360,
+          "fp": 74,
+          "fn": 79
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.6475559851619207,
+          "macro_precision": 0.6896454255683465,
+          "macro_recall": 0.6571409403470472,
+          "micro_f1": 0.655448717948718,
+          "tp": 409,
+          "fp": 205,
+          "fn": 225
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.521435558063331,
+          "macro_precision": 0.6268823197298515,
+          "macro_recall": 0.49346279491611084,
+          "micro_f1": 0.5356125356125356,
+          "tp": 1128,
+          "fp": 878,
+          "fn": 1078
+        }
+      }
+    },
+    {
+      "panel": "weeks",
+      "input": "rnet",
+      "method": "RiNALMo",
+      "status": "COMPLETE",
+      "evaluated": 22,
+      "expected": 22,
+      "all": {
+        "n": 22,
+        "macro_f1": 0.7039330622075575,
+        "macro_precision": 0.7436742807473077,
+        "macro_recall": 0.6808568165309618,
+        "micro_f1": 0.6143497757847534,
+        "tp": 2055,
+        "fp": 1356,
+        "fn": 1224
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 13,
+          "expected": 13
+        },
+        "M": {
+          "evaluated": 5,
+          "expected": 5
+        },
+        "XL": {
+          "evaluated": 4,
+          "expected": 4
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 13,
+          "macro_f1": 0.7450311600695017,
+          "macro_precision": 0.8105241423126633,
+          "macro_recall": 0.7036820164804249,
+          "micro_f1": 0.7423687423687424,
+          "tp": 304,
+          "fp": 76,
+          "fn": 135
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.7053027930492645,
+          "macro_precision": 0.7228737920662583,
+          "macro_recall": 0.6958233447681135,
+          "micro_f1": 0.7085346215780999,
+          "tp": 440,
+          "fp": 168,
+          "fn": 194
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.5686520806041048,
+          "macro_precision": 0.552412841511213,
+          "macro_recall": 0.5879667563987664,
+          "micro_f1": 0.5664290343486714,
+          "tp": 1311,
+          "fp": 1112,
+          "fn": 895
+        }
+      }
+    },
+    {
+      "panel": "weeks",
+      "input": "rnet",
+      "method": "SuperFold",
+      "status": "COMPLETE",
+      "evaluated": 22,
+      "expected": 22,
+      "all": {
+        "n": 22,
+        "macro_f1": 0.7066196001263918,
+        "macro_precision": 0.7037391654191792,
+        "macro_recall": 0.7130288033986859,
+        "micro_f1": 0.6142627971416071,
+        "tp": 2106,
+        "fp": 1472,
+        "fn": 1173
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 13,
+          "expected": 13
+        },
+        "M": {
+          "evaluated": 5,
+          "expected": 5
+        },
+        "XL": {
+          "evaluated": 4,
+          "expected": 4
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 13,
+          "macro_f1": 0.7730763979995448,
+          "macro_precision": 0.7879098705517702,
+          "macro_recall": 0.7603094481410131,
+          "micro_f1": 0.746268656716418,
+          "tp": 325,
+          "fp": 107,
+          "fn": 114
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.6307858866563123,
+          "macro_precision": 0.6013171008416778,
+          "macro_recall": 0.6681077989677002,
+          "micro_f1": 0.6347305389221557,
+          "tp": 424,
+          "fp": 278,
+          "fn": 210
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.585427148876244,
+          "macro_precision": 0.5582119544601359,
+          "macro_recall": 0.6155179635248544,
+          "micro_f1": 0.5836559139784946,
+          "tp": 1357,
+          "fp": 1087,
+          "fn": 849
+        }
+      }
+    },
+    {
+      "panel": "weeks",
+      "input": "rnet",
+      "method": "UltraFold",
+      "status": "COMPLETE",
+      "evaluated": 22,
+      "expected": 22,
+      "all": {
+        "n": 22,
+        "macro_f1": 0.7304391444994994,
+        "macro_precision": 0.7213524826800423,
+        "macro_recall": 0.7423079402804682,
+        "micro_f1": 0.625665286812537,
+        "tp": 2116,
+        "fp": 1369,
+        "fn": 1163
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 13,
+          "expected": 13
+        },
+        "M": {
+          "evaluated": 5,
+          "expected": 5
+        },
+        "XL": {
+          "evaluated": 4,
+          "expected": 4
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 13,
+          "macro_f1": 0.794336276118904,
+          "macro_precision": 0.7904236690898708,
+          "macro_recall": 0.7998972549701993,
+          "micro_f1": 0.800453514739229,
+          "tp": 353,
+          "fp": 90,
+          "fn": 86
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.7009604741134507,
+          "macro_precision": 0.6867674508485825,
+          "macro_recall": 0.7218945327499436,
+          "micro_f1": 0.6989247311827957,
+          "tp": 455,
+          "fp": 213,
+          "fn": 179
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.559621804718995,
+          "macro_precision": 0.5401024166374242,
+          "macro_recall": 0.5806594269519981,
+          "micro_f1": 0.5711790393013101,
+          "tp": 1308,
+          "fp": 1066,
+          "fn": 898
+        }
+      }
+    },
+    {
+      "panel": "weeks",
+      "input": "measured",
+      "method": "DGRNA",
+      "status": "COMPLETE",
+      "evaluated": 22,
+      "expected": 22,
+      "all": {
+        "n": 22,
+        "macro_f1": 0.7266218486008498,
+        "macro_precision": 0.7664728113294147,
+        "macro_recall": 0.7128353546441719,
+        "micro_f1": 0.606108561481247,
+        "tp": 1915,
+        "fp": 1125,
+        "fn": 1364
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 13,
+          "expected": 13
+        },
+        "M": {
+          "evaluated": 5,
+          "expected": 5
+        },
+        "XL": {
+          "evaluated": 4,
+          "expected": 4
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 13,
+          "macro_f1": 0.7959759952568773,
+          "macro_precision": 0.8161917914823563,
+          "macro_recall": 0.7808680746014963,
+          "micro_f1": 0.789838337182448,
+          "tp": 342,
+          "fp": 85,
+          "fn": 97
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.7096760221691809,
+          "macro_precision": 0.7570763030836728,
+          "macro_recall": 0.7092648746779865,
+          "micro_f1": 0.7148659626320065,
+          "tp": 440,
+          "fp": 157,
+          "fn": 194
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.5224031550083462,
+          "macro_precision": 0.6166317611395322,
+          "macro_recall": 0.4961921147405993,
+          "micro_f1": 0.53671245855045,
+          "tp": 1133,
+          "fp": 883,
+          "fn": 1073
+        }
+      }
+    },
+    {
+      "panel": "weeks",
+      "input": "measured",
+      "method": "RiNALMo",
+      "status": "COMPLETE",
+      "evaluated": 22,
+      "expected": 22,
+      "all": {
+        "n": 22,
+        "macro_f1": 0.7022047933573375,
+        "macro_precision": 0.7456899022031341,
+        "macro_recall": 0.6764500804757358,
+        "micro_f1": 0.6168616861686168,
+        "tp": 2056,
+        "fp": 1331,
+        "fn": 1223
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 13,
+          "expected": 13
+        },
+        "M": {
+          "evaluated": 5,
+          "expected": 5
+        },
+        "XL": {
+          "evaluated": 4,
+          "expected": 4
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 13,
+          "macro_f1": 0.7392545715882437,
+          "macro_precision": 0.8090594046480791,
+          "macro_recall": 0.695211320509729,
+          "micro_f1": 0.7371007371007371,
+          "tp": 300,
+          "fp": 75,
+          "fn": 139
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.7094375690757186,
+          "macro_precision": 0.7305809183927965,
+          "macro_recall": 0.6969074387911388,
+          "micro_f1": 0.7124394184168013,
+          "tp": 441,
+          "fp": 163,
+          "fn": 193
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.5727520444589161,
+          "macro_precision": 0.5586252490199859,
+          "macro_recall": 0.5899043524710041,
+          "micro_f1": 0.5700043346337235,
+          "tp": 1315,
+          "fp": 1093,
+          "fn": 891
+        }
+      }
+    },
+    {
+      "panel": "weeks",
+      "input": "measured",
+      "method": "SuperFold",
+      "status": "COMPLETE",
+      "evaluated": 22,
+      "expected": 22,
+      "all": {
+        "n": 22,
+        "macro_f1": 0.8374292658596033,
+        "macro_precision": 0.8384096244516734,
+        "macro_recall": 0.8390829811442491,
+        "micro_f1": 0.7878787878787878,
+        "tp": 2613,
+        "fp": 741,
+        "fn": 666
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 13,
+          "expected": 13
+        },
+        "M": {
+          "evaluated": 5,
+          "expected": 5
+        },
+        "XL": {
+          "evaluated": 4,
+          "expected": 4
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 13,
+          "macro_f1": 0.8649695380478772,
+          "macro_precision": 0.87332127853694,
+          "macro_recall": 0.8586149703523709,
+          "micro_f1": 0.8508670520231214,
+          "tp": 368,
+          "fp": 58,
+          "fn": 71
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.8235219943381805,
+          "macro_precision": 0.8142614109611861,
+          "macro_recall": 0.8388296282211863,
+          "micro_f1": 0.8244392884764115,
+          "tp": 533,
+          "fp": 126,
+          "fn": 101
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.7653074706494912,
+          "macro_precision": 0.7551320155376666,
+          "macro_recall": 0.7759207073716816,
+          "micro_f1": 0.7651396648044693,
+          "tp": 1712,
+          "fp": 557,
+          "fn": 494
+        }
+      }
+    },
+    {
+      "panel": "weeks",
+      "input": "measured",
+      "method": "UltraFold",
+      "status": "COMPLETE",
+      "evaluated": 22,
+      "expected": 22,
+      "all": {
+        "n": 22,
+        "macro_f1": 0.6903575013803779,
+        "macro_precision": 0.6811512897147968,
+        "macro_recall": 0.7048808568047554,
+        "micro_f1": 0.7250808585710086,
+        "tp": 2466,
+        "fp": 1057,
+        "fn": 813
+      },
+      "tier_coverage": {
+        "S": {
+          "evaluated": 13,
+          "expected": 13
+        },
+        "M": {
+          "evaluated": 5,
+          "expected": 5
+        },
+        "XL": {
+          "evaluated": 4,
+          "expected": 4
+        }
+      },
+      "tiers": {
+        "S": {
+          "n": 13,
+          "macro_f1": 0.6479690357224667,
+          "macro_precision": 0.6494027301656506,
+          "macro_recall": 0.6517238471814069,
+          "micro_f1": 0.6852497096399536,
+          "tp": 295,
+          "fp": 127,
+          "fn": 144
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.7887051191870672,
+          "macro_precision": 0.7697827977961502,
+          "macro_recall": 0.8149655597904364,
+          "micro_f1": 0.7908745247148289,
+          "tp": 520,
+          "fp": 161,
+          "fn": 114
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.7051854925102273,
+          "macro_precision": 0.6735447231478299,
+          "macro_recall": 0.7400352593485372,
+          "micro_f1": 0.7137916126242975,
+          "tp": 1651,
+          "fp": 769,
+          "fn": 555
+        }
+      }
+    }
+  ],
+  "missing": 0,
+  "utc": "2026-10-06T22:20:12.396231+00:00"
+}

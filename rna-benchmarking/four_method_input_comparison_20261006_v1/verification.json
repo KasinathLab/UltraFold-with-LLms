@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "conditions": 20,
+  "model_rna_predictions": 14312,
+  "missing": 0,
+  "failed_scored_as_empty": 0,
+  "checkpoint_and_input_hashes_unchanged": true,
+  "native_ct_structures_reparsed": true,
+  "all_metrics_recomputed": true,
+  "ambiguous_missing_profile_bypass_verified": 9,
+  "superfold_unknown_encoding_predictions_verified": 16,
+  "superfold_original_ambiguous_rnas_preserved": 8,
+  "dev_tiers": {
+    "S": 1707,
+    "M": 43,
+    "L": 6
+  },
+  "weeks_tiers": {
+    "XL": 4,
+    "S": 13,
+    "M": 5
+  },
+  "utc": "2026-10-06T22:20:28.071672+00:00"
+}

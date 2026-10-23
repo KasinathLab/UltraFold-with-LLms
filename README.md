@@ -229,3 +229,11 @@ with the reference implementation.
 GNU General Public License v3.0 — see [LICENSE](LICENSE). Derived from
 GPLv3-licensed SuperFold / ShapeMapper; original author attributions are
 retained in the source headers.
+
+## RNA language-model research — October 2026
+
+The latest [research update](rna-benchmarking/PROJECT_UPDATE_20261023.md) covers
+DGRNA/RiNALMo with SHAPE-guided physics, the direct bypass experiment, completed
+frozen comparisons, and six matched retraining runs still in progress.
+See the [frozen comparison PDF](rna-benchmarking/research_snapshot_20261023/frozen_bypass_comparison.pdf)
+and [reusable structure renderer](rna-benchmarking/STRUCTURE_RENDERER.md).

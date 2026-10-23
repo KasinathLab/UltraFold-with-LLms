@@ -1,0 +1,10 @@
+# Publish only reviewed static code, reports and compact results.
+*
+!/.gitignore
+!/README.md
+!/medium_page_check.png
+!/short_page_check.png
+!/verification.json
+!/weeks22_all_inputs.manifest.json
+!/weeks22_all_inputs.pdf
+!/weeks22_all_inputs.scores.tsv

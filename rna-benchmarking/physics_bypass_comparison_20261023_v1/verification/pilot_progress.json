@@ -1,0 +1,50 @@
+{
+  "status": "RUNNING",
+  "completed": [
+    "01_DGRNA_control",
+    "02_DGRNA_A",
+    "03_DGRNA_B",
+    "04_RiNALMo_control",
+    "05_RiNALMo_A",
+    "06_RiNALMo_B"
+  ],
+  "timings": [
+    {
+      "condition": "01_DGRNA_control",
+      "train_steps": 45,
+      "train_seconds": 18.0353268859908,
+      "dev_seconds": 2.0523930409690365
+    },
+    {
+      "condition": "02_DGRNA_A",
+      "train_steps": 45,
+      "train_seconds": 18.118138199090026,
+      "dev_seconds": 2.075369584024884
+    },
+    {
+      "condition": "03_DGRNA_B",
+      "train_steps": 45,
+      "train_seconds": 18.188472229870968,
+      "dev_seconds": 2.0694766549859196
+    },
+    {
+      "condition": "04_RiNALMo_control",
+      "train_steps": 45,
+      "train_seconds": 8.402048018877394,
+      "dev_seconds": 2.0818997969618067
+    },
+    {
+      "condition": "05_RiNALMo_A",
+      "train_steps": 45,
+      "train_seconds": 8.49790892296005,
+      "dev_seconds": 2.1005102827912197
+    },
+    {
+      "condition": "06_RiNALMo_B",
+      "train_steps": 45,
+      "train_seconds": 8.320597790065221,
+      "dev_seconds": 2.088433573837392
+    }
+  ],
+  "utc": "2026-10-23T17:12:45.280210+00:00"
+}

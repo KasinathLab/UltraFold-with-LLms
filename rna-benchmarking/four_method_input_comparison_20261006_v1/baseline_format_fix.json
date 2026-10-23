@@ -1,0 +1,9 @@
+{
+  "scope": "Benchmark snapshot only; production source preserved.",
+  "failure": "EternaFold rejects all-null chemical potentials in t1 evidence format when sequence-only inferred constraints are present.",
+  "fix": "Use native three-column BPSEQ for inferred constraints with no chemical evidence. Never fabricate a positive reactivity.",
+  "changed_function": "generateAndRunFold._queue_fold_job",
+  "rna_input_and_pairing_constraints_preserved": true,
+  "sequence_plus_evidence_behavior_unchanged": true,
+  "superfold_source_unchanged": true
+}

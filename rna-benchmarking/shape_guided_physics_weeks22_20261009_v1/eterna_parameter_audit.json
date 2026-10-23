@@ -1,0 +1,17 @@
+{
+  "shared_folding_parameters": 708,
+  "shared_parameters_changed": 0,
+  "additional_SHAPE_parameters": 16,
+  "matrices": [
+    {
+      "rna_id": "ecoli_23S",
+      "original_matrix_identical": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+      "original_matrix_identical": true,
+      "maximum_absolute_difference": 0.0
+    }
+  ]
+}

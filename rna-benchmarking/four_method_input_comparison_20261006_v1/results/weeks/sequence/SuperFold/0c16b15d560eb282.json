@@ -1,0 +1,198 @@
+{
+  "status": "COMPLETE",
+  "panel": "weeks",
+  "input": "sequence",
+  "method": "SuperFold",
+  "rna_id": "5S_rRNA_ecoli",
+  "length": 120,
+  "tier": "S",
+  "sequence_sha256": "377cc53522f8e6ba36bf361ed06ab1c9189430fb447e2b7f6d1e5967a725ff9d",
+  "metrics": {
+    "tp": 10,
+    "fp": 30,
+    "fn": 25,
+    "precision": 0.25,
+    "recall": 0.2857142857142857,
+    "f1": 0.26666666666666666
+  },
+  "predicted_pairs": [
+    [
+      0,
+      118
+    ],
+    [
+      1,
+      117
+    ],
+    [
+      2,
+      116
+    ],
+    [
+      3,
+      115
+    ],
+    [
+      4,
+      114
+    ],
+    [
+      5,
+      113
+    ],
+    [
+      6,
+      112
+    ],
+    [
+      7,
+      111
+    ],
+    [
+      8,
+      110
+    ],
+    [
+      9,
+      109
+    ],
+    [
+      19,
+      30
+    ],
+    [
+      20,
+      29
+    ],
+    [
+      21,
+      28
+    ],
+    [
+      22,
+      27
+    ],
+    [
+      32,
+      87
+    ],
+    [
+      33,
+      86
+    ],
+    [
+      34,
+      85
+    ],
+    [
+      35,
+      84
+    ],
+    [
+      36,
+      83
+    ],
+    [
+      37,
+      82
+    ],
+    [
+      38,
+      81
+    ],
+    [
+      39,
+      80
+    ],
+    [
+      40,
+      79
+    ],
+    [
+      41,
+      78
+    ],
+    [
+      45,
+      76
+    ],
+    [
+      46,
+      75
+    ],
+    [
+      48,
+      74
+    ],
+    [
+      49,
+      73
+    ],
+    [
+      53,
+      69
+    ],
+    [
+      54,
+      68
+    ],
+    [
+      55,
+      67
+    ],
+    [
+      58,
+      64
+    ],
+    [
+      59,
+      63
+    ],
+    [
+      88,
+      107
+    ],
+    [
+      89,
+      106
+    ],
+    [
+      90,
+      105
+    ],
+    [
+      91,
+      104
+    ],
+    [
+      94,
+      103
+    ],
+    [
+      95,
+      102
+    ],
+    [
+      96,
+      101
+    ]
+  ],
+  "completed_utc": "2026-10-06T20:34:42.954694+00:00",
+  "origin": "fresh_native_execution",
+  "input_profile_sha256": "580d1c4e02ec50a9400454a8d13e7cf70204dec3a575b4f9ebe5ca21575954cf",
+  "ct_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/SuperFold/0c16b15d560eb282/attempt_1/results/merged_input_5dbacf484041.ct",
+  "ct_sha256": "c8c35e8a829f3508121c64b64f5df668286d331df9b46f992cf146925b11084b",
+  "source_sha256": "d2fa05aabb906fc177e2834fb3dfc6629b571a7e4c5b27164c643402394bb0a7",
+  "command": [
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/.venv/bin/python",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/source_snapshot/Ultrafold.py",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/SuperFold/0c16b15d560eb282/attempt_1/input.map",
+    "--engine",
+    "rnastructure",
+    "--np",
+    "1"
+  ],
+  "seconds": 1.0668190689757466,
+  "native_log": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/SuperFold/0c16b15d560eb282/attempt_1/results/log_results_input_5dbacf484041.txt",
+  "full_cli": false
+}

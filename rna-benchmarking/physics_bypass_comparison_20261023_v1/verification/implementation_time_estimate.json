@@ -1,0 +1,50 @@
+{
+  "utc": "2026-10-23T17:08:52.317512+00:00",
+  "estimated_training_hours_range": [
+    9,
+    11
+  ],
+  "historical_three_variants_each_total_hours": 9.390190679685135,
+  "historical_sources": {
+    "03_DGRNA_loraON_binary_physicsON": {
+      "train_seconds": 6586.637814484071,
+      "validation_seconds": 129.20121241314337
+    },
+    "11_RiNALMo_loraON_continuous_physicsON": {
+      "train_seconds": 4440.98798729619,
+      "validation_seconds": 111.40180142875761
+    }
+  },
+  "native_cache_pilot_cubic_wall_minutes_at_24_workers": 8.444073536062499,
+  "caveats": [
+    "Cache fit excludes IO and concurrent CPU contention.",
+    "Gate subset deliberately overrepresents long/missing RNAs; its mean step time is not representative of production.",
+    "Refine ETA using production steps after warmup; frozen/final evaluations are additional."
+  ],
+  "native_shape_pilot_seconds_by_length": [
+    [
+      30,
+      0.183
+    ],
+    [
+      100,
+      0.151
+    ],
+    [
+      120,
+      0.231
+    ],
+    [
+      300,
+      1.446
+    ],
+    [
+      601,
+      10.727
+    ],
+    [
+      1014,
+      43.966
+    ]
+  ]
+}

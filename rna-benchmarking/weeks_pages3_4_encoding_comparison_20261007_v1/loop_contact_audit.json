@@ -1,0 +1,602 @@
+[
+  {
+    "original_page": 3,
+    "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+    "condition": "new_03_DGRNA_loraON_binary_physicsON",
+    "model": "DGRNA · binary (LoRA + physics ON)",
+    "loop_contact_pairs_1based": [
+      [
+        25,
+        90
+      ],
+      [
+        26,
+        89
+      ],
+      [
+        27,
+        88
+      ],
+      [
+        28,
+        87
+      ]
+    ],
+    "loop_contacts_predicted": 0,
+    "loop_contacts_missing": 4,
+    "loop_contact_scores": [
+      {
+        "pair1": [
+          25,
+          90
+        ],
+        "score": 1.2774821698258165e-05
+      },
+      {
+        "pair1": [
+          26,
+          89
+        ],
+        "score": 4.839795656153001e-05
+      },
+      {
+        "pair1": [
+          27,
+          88
+        ],
+        "score": 0.00011360101780155674
+      },
+      {
+        "pair1": [
+          28,
+          87
+        ],
+        "score": 1.850352782639675e-05
+      }
+    ],
+    "metrics": {
+      "tp": 34,
+      "fp": 4,
+      "fn": 5,
+      "precision": 0.8947368421052632,
+      "recall": 0.8717948717948718,
+      "f1": 0.8831168831168831
+    }
+  },
+  {
+    "original_page": 3,
+    "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+    "condition": "new_05_DGRNA_loraON_continuous_physicsON",
+    "model": "DGRNA · continuous (LoRA + physics ON)",
+    "loop_contact_pairs_1based": [
+      [
+        25,
+        90
+      ],
+      [
+        26,
+        89
+      ],
+      [
+        27,
+        88
+      ],
+      [
+        28,
+        87
+      ]
+    ],
+    "loop_contacts_predicted": 0,
+    "loop_contacts_missing": 4,
+    "loop_contact_scores": [
+      {
+        "pair1": [
+          25,
+          90
+        ],
+        "score": 0.000130983826238662
+      },
+      {
+        "pair1": [
+          26,
+          89
+        ],
+        "score": 0.00018883614393416792
+      },
+      {
+        "pair1": [
+          27,
+          88
+        ],
+        "score": 5.3915933676762506e-05
+      },
+      {
+        "pair1": [
+          28,
+          87
+        ],
+        "score": 4.196269219391979e-05
+      }
+    ],
+    "metrics": {
+      "tp": 34,
+      "fp": 4,
+      "fn": 5,
+      "precision": 0.8947368421052632,
+      "recall": 0.8717948717948718,
+      "f1": 0.8831168831168831
+    }
+  },
+  {
+    "original_page": 3,
+    "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+    "condition": "new_09_RiNALMo_loraON_binary_physicsON",
+    "model": "RiNALMo · binary (LoRA + physics ON)",
+    "loop_contact_pairs_1based": [
+      [
+        25,
+        90
+      ],
+      [
+        26,
+        89
+      ],
+      [
+        27,
+        88
+      ],
+      [
+        28,
+        87
+      ]
+    ],
+    "loop_contacts_predicted": 0,
+    "loop_contacts_missing": 4,
+    "loop_contact_scores": [
+      {
+        "pair1": [
+          25,
+          90
+        ],
+        "score": 4.509611812864023e-07
+      },
+      {
+        "pair1": [
+          26,
+          89
+        ],
+        "score": 6.800108167226426e-06
+      },
+      {
+        "pair1": [
+          27,
+          88
+        ],
+        "score": 2.468248021614272e-05
+      },
+      {
+        "pair1": [
+          28,
+          87
+        ],
+        "score": 6.469034019573883e-07
+      }
+    ],
+    "metrics": {
+      "tp": 25,
+      "fp": 1,
+      "fn": 14,
+      "precision": 0.9615384615384616,
+      "recall": 0.6410256410256411,
+      "f1": 0.7692307692307693
+    }
+  },
+  {
+    "original_page": 3,
+    "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+    "condition": "new_11_RiNALMo_loraON_continuous_physicsON",
+    "model": "RiNALMo · continuous (LoRA + physics ON)",
+    "loop_contact_pairs_1based": [
+      [
+        25,
+        90
+      ],
+      [
+        26,
+        89
+      ],
+      [
+        27,
+        88
+      ],
+      [
+        28,
+        87
+      ]
+    ],
+    "loop_contacts_predicted": 0,
+    "loop_contacts_missing": 4,
+    "loop_contact_scores": [
+      {
+        "pair1": [
+          25,
+          90
+        ],
+        "score": 3.679985638882499e-06
+      },
+      {
+        "pair1": [
+          26,
+          89
+        ],
+        "score": 8.841851013130508e-06
+      },
+      {
+        "pair1": [
+          27,
+          88
+        ],
+        "score": 4.800213901035022e-06
+      },
+      {
+        "pair1": [
+          28,
+          87
+        ],
+        "score": 8.842154102239874e-07
+      }
+    ],
+    "metrics": {
+      "tp": 25,
+      "fp": 1,
+      "fn": 14,
+      "precision": 0.9615384615384616,
+      "recall": 0.6410256410256411,
+      "f1": 0.7692307692307693
+    }
+  },
+  {
+    "original_page": 4,
+    "rna_id": "Lysine_riboswitch_T_maritime",
+    "condition": "new_03_DGRNA_loraON_binary_physicsON",
+    "model": "DGRNA · binary (LoRA + physics ON)",
+    "loop_contact_pairs_1based": [
+      [
+        44,
+        100
+      ],
+      [
+        45,
+        99
+      ],
+      [
+        46,
+        98
+      ],
+      [
+        47,
+        97
+      ],
+      [
+        48,
+        96
+      ],
+      [
+        49,
+        95
+      ]
+    ],
+    "loop_contacts_predicted": 0,
+    "loop_contacts_missing": 6,
+    "loop_contact_scores": [
+      {
+        "pair1": [
+          44,
+          100
+        ],
+        "score": 0.0818723514676094
+      },
+      {
+        "pair1": [
+          45,
+          99
+        ],
+        "score": 0.06107362359762192
+      },
+      {
+        "pair1": [
+          46,
+          98
+        ],
+        "score": 0.08192496746778488
+      },
+      {
+        "pair1": [
+          47,
+          97
+        ],
+        "score": 0.19000343978405
+      },
+      {
+        "pair1": [
+          48,
+          96
+        ],
+        "score": 0.4263111352920532
+      },
+      {
+        "pair1": [
+          49,
+          95
+        ],
+        "score": 0.4713626801967621
+      }
+    ],
+    "metrics": {
+      "tp": 54,
+      "fp": 7,
+      "fn": 9,
+      "precision": 0.8852459016393442,
+      "recall": 0.8571428571428571,
+      "f1": 0.8709677419354839
+    }
+  },
+  {
+    "original_page": 4,
+    "rna_id": "Lysine_riboswitch_T_maritime",
+    "condition": "new_05_DGRNA_loraON_continuous_physicsON",
+    "model": "DGRNA · continuous (LoRA + physics ON)",
+    "loop_contact_pairs_1based": [
+      [
+        44,
+        100
+      ],
+      [
+        45,
+        99
+      ],
+      [
+        46,
+        98
+      ],
+      [
+        47,
+        97
+      ],
+      [
+        48,
+        96
+      ],
+      [
+        49,
+        95
+      ]
+    ],
+    "loop_contacts_predicted": 0,
+    "loop_contacts_missing": 6,
+    "loop_contact_scores": [
+      {
+        "pair1": [
+          44,
+          100
+        ],
+        "score": 0.1428803652524948
+      },
+      {
+        "pair1": [
+          45,
+          99
+        ],
+        "score": 0.049661483615636826
+      },
+      {
+        "pair1": [
+          46,
+          98
+        ],
+        "score": 0.1338612139225006
+      },
+      {
+        "pair1": [
+          47,
+          97
+        ],
+        "score": 0.1275233030319214
+      },
+      {
+        "pair1": [
+          48,
+          96
+        ],
+        "score": 0.13297562301158905
+      },
+      {
+        "pair1": [
+          49,
+          95
+        ],
+        "score": 0.10618378967046738
+      }
+    ],
+    "metrics": {
+      "tp": 53,
+      "fp": 7,
+      "fn": 10,
+      "precision": 0.8833333333333333,
+      "recall": 0.8412698412698413,
+      "f1": 0.8617886178861789
+    }
+  },
+  {
+    "original_page": 4,
+    "rna_id": "Lysine_riboswitch_T_maritime",
+    "condition": "new_09_RiNALMo_loraON_binary_physicsON",
+    "model": "RiNALMo · binary (LoRA + physics ON)",
+    "loop_contact_pairs_1based": [
+      [
+        44,
+        100
+      ],
+      [
+        45,
+        99
+      ],
+      [
+        46,
+        98
+      ],
+      [
+        47,
+        97
+      ],
+      [
+        48,
+        96
+      ],
+      [
+        49,
+        95
+      ]
+    ],
+    "loop_contacts_predicted": 0,
+    "loop_contacts_missing": 6,
+    "loop_contact_scores": [
+      {
+        "pair1": [
+          44,
+          100
+        ],
+        "score": 0.0001346550416201353
+      },
+      {
+        "pair1": [
+          45,
+          99
+        ],
+        "score": 8.106915629468858e-05
+      },
+      {
+        "pair1": [
+          46,
+          98
+        ],
+        "score": 0.00034033815609291196
+      },
+      {
+        "pair1": [
+          47,
+          97
+        ],
+        "score": 0.0009304530685767531
+      },
+      {
+        "pair1": [
+          48,
+          96
+        ],
+        "score": 0.0011468218872323632
+      },
+      {
+        "pair1": [
+          49,
+          95
+        ],
+        "score": 0.0008497657254338264
+      }
+    ],
+    "metrics": {
+      "tp": 50,
+      "fp": 4,
+      "fn": 13,
+      "precision": 0.9259259259259259,
+      "recall": 0.7936507936507936,
+      "f1": 0.8547008547008547
+    }
+  },
+  {
+    "original_page": 4,
+    "rna_id": "Lysine_riboswitch_T_maritime",
+    "condition": "new_11_RiNALMo_loraON_continuous_physicsON",
+    "model": "RiNALMo · continuous (LoRA + physics ON)",
+    "loop_contact_pairs_1based": [
+      [
+        44,
+        100
+      ],
+      [
+        45,
+        99
+      ],
+      [
+        46,
+        98
+      ],
+      [
+        47,
+        97
+      ],
+      [
+        48,
+        96
+      ],
+      [
+        49,
+        95
+      ]
+    ],
+    "loop_contacts_predicted": 0,
+    "loop_contacts_missing": 6,
+    "loop_contact_scores": [
+      {
+        "pair1": [
+          44,
+          100
+        ],
+        "score": 6.296210631262511e-05
+      },
+      {
+        "pair1": [
+          45,
+          99
+        ],
+        "score": 0.00011592653027037159
+      },
+      {
+        "pair1": [
+          46,
+          98
+        ],
+        "score": 0.0004201276460662484
+      },
+      {
+        "pair1": [
+          47,
+          97
+        ],
+        "score": 0.0004028946568723768
+      },
+      {
+        "pair1": [
+          48,
+          96
+        ],
+        "score": 0.0004575778148137033
+      },
+      {
+        "pair1": [
+          49,
+          95
+        ],
+        "score": 0.0004116258933208883
+      }
+    ],
+    "metrics": {
+      "tp": 42,
+      "fp": 8,
+      "fn": 21,
+      "precision": 0.84,
+      "recall": 0.6666666666666666,
+      "f1": 0.7433628318584071
+    }
+  }
+]

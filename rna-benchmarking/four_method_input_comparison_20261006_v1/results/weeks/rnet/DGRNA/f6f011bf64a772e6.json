@@ -1,0 +1,73 @@
+{
+  "status": "COMPLETE",
+  "panel": "weeks",
+  "input": "rnet",
+  "method": "DGRNA",
+  "rna_id": "Fluoride_riboswitch_P_syringae",
+  "length": 66,
+  "tier": "S",
+  "sequence_sha256": "d7b838a449162c90e5bcd8684cab13dd2dcaab31b4c10c4970c62ce0bdb7ca23",
+  "metrics": {
+    "tp": 11,
+    "fp": 1,
+    "fn": 5,
+    "precision": 0.9166666666666666,
+    "recall": 0.6875,
+    "f1": 0.7857142857142857
+  },
+  "predicted_pairs": [
+    [
+      11,
+      59
+    ],
+    [
+      12,
+      58
+    ],
+    [
+      13,
+      57
+    ],
+    [
+      14,
+      56
+    ],
+    [
+      15,
+      55
+    ],
+    [
+      16,
+      54
+    ],
+    [
+      33,
+      49
+    ],
+    [
+      34,
+      48
+    ],
+    [
+      35,
+      47
+    ],
+    [
+      36,
+      46
+    ],
+    [
+      37,
+      45
+    ],
+    [
+      38,
+      44
+    ]
+  ],
+  "completed_utc": "2026-10-06T20:02:40.702982+00:00",
+  "origin": "fresh_fixed_checkpoint_inference",
+  "checkpoint_sha256": "67a533899ff3495edd9156f6e5bd158779357cca1ffb4f66ff3d6eaf64f629e6",
+  "seconds": 0.020000774413347244,
+  "regime": "full_sequence"
+}

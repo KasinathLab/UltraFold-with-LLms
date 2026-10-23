@@ -1,0 +1,9 @@
+rna_id	length	input	model	f1	precision	recall	tp	fp	fn
+SAM_I_riboswitch_T_tengcongensis	118	measured	DGRNA · binary (LoRA + physics ON)	0.8831168831168831	0.8947368421052632	0.8717948717948718	34	4	5
+SAM_I_riboswitch_T_tengcongensis	118	measured	DGRNA · continuous (LoRA + physics ON)	0.8831168831168831	0.8947368421052632	0.8717948717948718	34	4	5
+SAM_I_riboswitch_T_tengcongensis	118	measured	RiNALMo · binary (LoRA + physics ON)	0.7692307692307693	0.9615384615384616	0.6410256410256411	25	1	14
+SAM_I_riboswitch_T_tengcongensis	118	measured	RiNALMo · continuous (LoRA + physics ON)	0.7692307692307693	0.9615384615384616	0.6410256410256411	25	1	14
+Lysine_riboswitch_T_maritime	174	measured	DGRNA · binary (LoRA + physics ON)	0.8709677419354839	0.8852459016393442	0.8571428571428571	54	7	9
+Lysine_riboswitch_T_maritime	174	measured	DGRNA · continuous (LoRA + physics ON)	0.8617886178861789	0.8833333333333333	0.8412698412698413	53	7	10
+Lysine_riboswitch_T_maritime	174	measured	RiNALMo · binary (LoRA + physics ON)	0.8547008547008547	0.9259259259259259	0.7936507936507936	50	4	13
+Lysine_riboswitch_T_maritime	174	measured	RiNALMo · continuous (LoRA + physics ON)	0.7433628318584071	0.84	0.6666666666666666	42	8	21

@@ -1,0 +1,25 @@
+# Publish only reviewed static code, reports and compact results.
+*
+!/.gitignore
+!/inputs/
+!/src/
+!/TRAINER_SOURCE_DIFF.patch
+!/approved_plan.json
+!/common.py
+!/evaluate_weeks.py
+!/input_identity_verification.json
+!/inputs/pilot_bpp_manifest.tsv
+!/inputs/smoke_ids.json
+!/launch.py
+!/physics.py
+!/pilot_physics_verification.json
+!/pipeline.py
+!/prepare.py
+!/setup.py
+!/src/locked_decoder.py
+!/src/rnet_common.py
+!/src/rnet_pipeline.py
+!/src/train.py
+!/src/validate_launch.py
+!/src/worker.py
+!/PUBLICATION_NOTES.md

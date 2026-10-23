@@ -1,0 +1,60 @@
+{
+  "status": "COMPLETE",
+  "panel": "weeks",
+  "input": "rnet",
+  "method": "UltraFold",
+  "rna_id": "Pre-Q1_riboswitch",
+  "length": 34,
+  "tier": "S",
+  "sequence_sha256": "5920b3043f0000515e8647198d73a46f09209cdba92c9cbfdde39af1395a986f",
+  "metrics": {
+    "tp": 5,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "predicted_pairs": [
+    [
+      0,
+      21
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      2,
+      19
+    ],
+    [
+      3,
+      18
+    ],
+    [
+      4,
+      17
+    ]
+  ],
+  "completed_utc": "2026-10-06T20:34:50.981853+00:00",
+  "origin": "fresh_native_execution",
+  "input_profile_sha256": "34692cc8b58dff06cf2f98b4153d5d96cbbbc8edb4321827383e342182266d4c",
+  "ct_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/rnet/UltraFold/e04887707d2d2877/attempt_1/results/merged_input_cd4223b196c0.ct",
+  "ct_sha256": "397796ce54aa7f2803a02e80dd0f3e8585950494cdb140a90667bc6529ff82fa",
+  "source_sha256": "545706fb17ffc7a6fac51289ff04410b948b7a3d2a5ff2f522e6e0ee2a20bec9",
+  "command": [
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/.venv/bin/python",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/source_snapshot_v3/Ultrafold.py",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/rnet/UltraFold/e04887707d2d2877/attempt_1/input.map",
+    "--engine",
+    "eternafold",
+    "--np",
+    "1",
+    "--eternafoldParams",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams_PLUS_POTENTIALS.v1"
+  ],
+  "seconds": 1.2679189890623093,
+  "native_log": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/rnet/UltraFold/e04887707d2d2877/attempt_1/results/log_results_input_cd4223b196c0.txt",
+  "full_cli": false
+}

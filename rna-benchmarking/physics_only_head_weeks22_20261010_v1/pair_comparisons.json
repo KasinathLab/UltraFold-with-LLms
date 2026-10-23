@@ -1,0 +1,1234 @@
+[
+  {
+    "rna_id": "ecoli_23S",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.781021897810219,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "ecoli_23S",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.781021897810219,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "ecoli_23S",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6492842535787321,
+    "delta_vs_direct_physics": -0.13173764423148693
+  },
+  {
+    "rna_id": "ecoli_23S",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.005836575875486381,
+    "delta_vs_direct_physics": -0.7751853219347327
+  },
+  {
+    "rna_id": "ecoli_23S",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6875664187035069,
+    "delta_vs_direct_physics": -0.09345547910671215
+  },
+  {
+    "rna_id": "ecoli_23S",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6303418803418803,
+    "delta_vs_direct_physics": -0.1506800174683387
+  },
+  {
+    "rna_id": "ecoli_23S",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7637655417406749,
+    "delta_vs_direct_physics": -0.01725635606954412
+  },
+  {
+    "rna_id": "cdiff_16S",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7702702702702703,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "cdiff_16S",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7702702702702703,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "cdiff_16S",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6503298774740811,
+    "delta_vs_direct_physics": -0.11994039279618918
+  },
+  {
+    "rna_id": "cdiff_16S",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.009107468123861567,
+    "delta_vs_direct_physics": -0.7611628021464087
+  },
+  {
+    "rna_id": "cdiff_16S",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6326797385620915,
+    "delta_vs_direct_physics": -0.1375905317081788
+  },
+  {
+    "rna_id": "cdiff_16S",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6603575184016824,
+    "delta_vs_direct_physics": -0.10991275186858784
+  },
+  {
+    "rna_id": "cdiff_16S",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.75,
+    "delta_vs_direct_physics": -0.020270270270270285
+  },
+  {
+    "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7945205479452054,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7945205479452054,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7733333333333333,
+    "delta_vs_direct_physics": -0.02118721461187212
+  },
+  {
+    "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.7945205479452054
+  },
+  {
+    "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8717948717948718,
+    "delta_vs_direct_physics": 0.07727432384966637
+  },
+  {
+    "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7692307692307693,
+    "delta_vs_direct_physics": -0.025289778714436162
+  },
+  {
+    "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8108108108108109,
+    "delta_vs_direct_physics": 0.01629026286560542
+  },
+  {
+    "rna_id": "Lysine_riboswitch_T_maritime",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7457627118644068,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Lysine_riboswitch_T_maritime",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7457627118644068,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Lysine_riboswitch_T_maritime",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7317073170731707,
+    "delta_vs_direct_physics": -0.014055394791236075
+  },
+  {
+    "rna_id": "Lysine_riboswitch_T_maritime",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.7457627118644068
+  },
+  {
+    "rna_id": "Lysine_riboswitch_T_maritime",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.736,
+    "delta_vs_direct_physics": -0.009762711864406803
+  },
+  {
+    "rna_id": "Lysine_riboswitch_T_maritime",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7368421052631579,
+    "delta_vs_direct_physics": -0.008920606601248937
+  },
+  {
+    "rna_id": "Lysine_riboswitch_T_maritime",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7394957983193278,
+    "delta_vs_direct_physics": -0.0062669135450790225
+  },
+  {
+    "rna_id": "M-Box_riboswitch",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8936170212765957,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "M-Box_riboswitch",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8936170212765957,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "M-Box_riboswitch",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8936170212765957,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "M-Box_riboswitch",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.8936170212765957
+  },
+  {
+    "rna_id": "M-Box_riboswitch",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8076923076923077,
+    "delta_vs_direct_physics": -0.08592471358428799
+  },
+  {
+    "rna_id": "M-Box_riboswitch",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7676767676767676,
+    "delta_vs_direct_physics": -0.12594025359982808
+  },
+  {
+    "rna_id": "M-Box_riboswitch",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8936170212765957,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Group_I_intron_Azoarcus_sp",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7586206896551724,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Group_I_intron_Azoarcus_sp",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7586206896551724,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Group_I_intron_Azoarcus_sp",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7480916030534351,
+    "delta_vs_direct_physics": -0.010529086601737236
+  },
+  {
+    "rna_id": "Group_I_intron_Azoarcus_sp",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.7586206896551724
+  },
+  {
+    "rna_id": "Group_I_intron_Azoarcus_sp",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7368421052631579,
+    "delta_vs_direct_physics": -0.02177858439201452
+  },
+  {
+    "rna_id": "Group_I_intron_Azoarcus_sp",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7741935483870968,
+    "delta_vs_direct_physics": 0.015572858731924377
+  },
+  {
+    "rna_id": "Group_I_intron_Azoarcus_sp",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7967479674796748,
+    "delta_vs_direct_physics": 0.038127277824502426
+  },
+  {
+    "rna_id": "hvol_16S",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7648351648351648,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "hvol_16S",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7648351648351648,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "hvol_16S",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6615532118887824,
+    "delta_vs_direct_physics": -0.10328195294638243
+  },
+  {
+    "rna_id": "hvol_16S",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.005612722170252572,
+    "delta_vs_direct_physics": -0.7592224426649122
+  },
+  {
+    "rna_id": "hvol_16S",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7066929133858267,
+    "delta_vs_direct_physics": -0.058142251449338045
+  },
+  {
+    "rna_id": "hvol_16S",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7792207792207793,
+    "delta_vs_direct_physics": 0.014385614385614476
+  },
+  {
+    "rna_id": "hvol_16S",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7521551724137931,
+    "delta_vs_direct_physics": -0.012679992421371633
+  },
+  {
+    "rna_id": "5S_rRNA_ecoli",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8823529411764706,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "5S_rRNA_ecoli",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8823529411764706,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "5S_rRNA_ecoli",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7733333333333333,
+    "delta_vs_direct_physics": -0.10901960784313725
+  },
+  {
+    "rna_id": "5S_rRNA_ecoli",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.8823529411764706
+  },
+  {
+    "rna_id": "5S_rRNA_ecoli",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8157894736842105,
+    "delta_vs_direct_physics": -0.06656346749226005
+  },
+  {
+    "rna_id": "5S_rRNA_ecoli",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7397260273972602,
+    "delta_vs_direct_physics": -0.14262691377921033
+  },
+  {
+    "rna_id": "5S_rRNA_ecoli",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8108108108108109,
+    "delta_vs_direct_physics": -0.0715421303656597
+  },
+  {
+    "rna_id": "Fluoride_riboswitch_P_syringae",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7407407407407407,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Fluoride_riboswitch_P_syringae",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7407407407407407,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Fluoride_riboswitch_P_syringae",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6666666666666666,
+    "delta_vs_direct_physics": -0.07407407407407407
+  },
+  {
+    "rna_id": "Fluoride_riboswitch_P_syringae",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.7407407407407407
+  },
+  {
+    "rna_id": "Fluoride_riboswitch_P_syringae",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7857142857142857,
+    "delta_vs_direct_physics": 0.044973544973545
+  },
+  {
+    "rna_id": "Fluoride_riboswitch_P_syringae",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7407407407407407,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Fluoride_riboswitch_P_syringae",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6666666666666666,
+    "delta_vs_direct_physics": -0.07407407407407407
+  },
+  {
+    "rna_id": "p546_bl3",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.972972972972973,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "p546_bl3",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.972972972972973,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "p546_bl3",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.9642857142857143,
+    "delta_vs_direct_physics": -0.008687258687258725
+  },
+  {
+    "rna_id": "p546_bl3",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.972972972972973
+  },
+  {
+    "rna_id": "p546_bl3",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.9152542372881356,
+    "delta_vs_direct_physics": -0.05771873568483743
+  },
+  {
+    "rna_id": "p546_bl3",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8679245283018868,
+    "delta_vs_direct_physics": -0.1050484446710862
+  },
+  {
+    "rna_id": "p546_bl3",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.954954954954955,
+    "delta_vs_direct_physics": -0.018018018018018056
+  },
+  {
+    "rna_id": "Group_II_intron_O_iheyensis",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.775,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Group_II_intron_O_iheyensis",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.775,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Group_II_intron_O_iheyensis",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7251908396946565,
+    "delta_vs_direct_physics": -0.04980916030534355
+  },
+  {
+    "rna_id": "Group_II_intron_O_iheyensis",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.775
+  },
+  {
+    "rna_id": "Group_II_intron_O_iheyensis",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8044280442804428,
+    "delta_vs_direct_physics": 0.029428044280442767
+  },
+  {
+    "rna_id": "Group_II_intron_O_iheyensis",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6612903225806451,
+    "delta_vs_direct_physics": -0.1137096774193549
+  },
+  {
+    "rna_id": "Group_II_intron_O_iheyensis",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7903225806451613,
+    "delta_vs_direct_physics": 0.015322580645161232
+  },
+  {
+    "rna_id": "tRNA_Asp_yeast",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7619047619047619,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "tRNA_Asp_yeast",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7619047619047619,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "tRNA_Asp_yeast",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.5238095238095238,
+    "delta_vs_direct_physics": -0.23809523809523803
+  },
+  {
+    "rna_id": "tRNA_Asp_yeast",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.7619047619047619
+  },
+  {
+    "rna_id": "tRNA_Asp_yeast",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.975609756097561,
+    "delta_vs_direct_physics": 0.2137049941927991
+  },
+  {
+    "rna_id": "tRNA_Asp_yeast",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.9523809523809523,
+    "delta_vs_direct_physics": 0.19047619047619047
+  },
+  {
+    "rna_id": "tRNA_Asp_yeast",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.7619047619047619,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Group_I_Intron_T_thermophila",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8396946564885496,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Group_I_Intron_T_thermophila",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8396946564885496,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Group_I_Intron_T_thermophila",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7822878228782287,
+    "delta_vs_direct_physics": -0.05740683361032084
+  },
+  {
+    "rna_id": "Group_I_Intron_T_thermophila",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.8396946564885496
+  },
+  {
+    "rna_id": "Group_I_Intron_T_thermophila",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7303754266211604,
+    "delta_vs_direct_physics": -0.10931922986738918
+  },
+  {
+    "rna_id": "Group_I_Intron_T_thermophila",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7870036101083032,
+    "delta_vs_direct_physics": -0.052691046380246354
+  },
+  {
+    "rna_id": "Group_I_Intron_T_thermophila",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8401486988847584,
+    "delta_vs_direct_physics": 0.00045404239620883136
+  },
+  {
+    "rna_id": "Adenine_riboswitch_V_vulnificus",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 1.0,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Adenine_riboswitch_V_vulnificus",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 1.0,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Adenine_riboswitch_V_vulnificus",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.9090909090909091,
+    "delta_vs_direct_physics": -0.09090909090909094
+  },
+  {
+    "rna_id": "Adenine_riboswitch_V_vulnificus",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -1.0
+  },
+  {
+    "rna_id": "Adenine_riboswitch_V_vulnificus",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.9523809523809523,
+    "delta_vs_direct_physics": -0.04761904761904767
+  },
+  {
+    "rna_id": "Adenine_riboswitch_V_vulnificus",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8947368421052632,
+    "delta_vs_direct_physics": -0.10526315789473684
+  },
+  {
+    "rna_id": "Adenine_riboswitch_V_vulnificus",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 1.0,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "5domain_16S_rRNA_ecoli",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8407643312101911,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "5domain_16S_rRNA_ecoli",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8407643312101911,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "5domain_16S_rRNA_ecoli",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8150470219435737,
+    "delta_vs_direct_physics": -0.025717309266617416
+  },
+  {
+    "rna_id": "5domain_16S_rRNA_ecoli",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.021333333333333333,
+    "delta_vs_direct_physics": -0.8194309978768578
+  },
+  {
+    "rna_id": "5domain_16S_rRNA_ecoli",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.5714285714285714,
+    "delta_vs_direct_physics": -0.2693357597816197
+  },
+  {
+    "rna_id": "5domain_16S_rRNA_ecoli",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8376623376623377,
+    "delta_vs_direct_physics": -0.0031019935478534544
+  },
+  {
+    "rna_id": "5domain_16S_rRNA_ecoli",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8434504792332268,
+    "delta_vs_direct_physics": 0.002686148023035684
+  },
+  {
+    "rna_id": "5domain_23S_rRNA_ecoli",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8663967611336032,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "5domain_23S_rRNA_ecoli",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8663967611336032,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "5domain_23S_rRNA_ecoli",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7183098591549296,
+    "delta_vs_direct_physics": -0.14808690197867358
+  },
+  {
+    "rna_id": "5domain_23S_rRNA_ecoli",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.8663967611336032
+  },
+  {
+    "rna_id": "5domain_23S_rRNA_ecoli",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8127490039840638,
+    "delta_vs_direct_physics": -0.0536477571495394
+  },
+  {
+    "rna_id": "5domain_23S_rRNA_ecoli",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.803030303030303,
+    "delta_vs_direct_physics": -0.06336645810330022
+  },
+  {
+    "rna_id": "5domain_23S_rRNA_ecoli",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8136882129277566,
+    "delta_vs_direct_physics": -0.052708548205846584
+  },
+  {
+    "rna_id": "TPP_riboswitch_ecoli",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.9333333333333333,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "TPP_riboswitch_ecoli",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.9333333333333333,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "TPP_riboswitch_ecoli",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8260869565217391,
+    "delta_vs_direct_physics": -0.10724637681159421
+  },
+  {
+    "rna_id": "TPP_riboswitch_ecoli",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.9333333333333333
+  },
+  {
+    "rna_id": "TPP_riboswitch_ecoli",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7391304347826086,
+    "delta_vs_direct_physics": -0.1942028985507247
+  },
+  {
+    "rna_id": "TPP_riboswitch_ecoli",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8837209302325582,
+    "delta_vs_direct_physics": -0.04961240310077519
+  },
+  {
+    "rna_id": "TPP_riboswitch_ecoli",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.9130434782608695,
+    "delta_vs_direct_physics": -0.020289855072463836
+  },
+  {
+    "rna_id": "ecoli_16S",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8012889366272825,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "ecoli_16S",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.8012889366272825,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "ecoli_16S",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6828811973807296,
+    "delta_vs_direct_physics": -0.1184077392465529
+  },
+  {
+    "rna_id": "ecoli_16S",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.005449591280653951,
+    "delta_vs_direct_physics": -0.7958393453466286
+  },
+  {
+    "rna_id": "ecoli_16S",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6284224250325945,
+    "delta_vs_direct_physics": -0.17286651159468802
+  },
+  {
+    "rna_id": "ecoli_16S",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.5691220988900101,
+    "delta_vs_direct_physics": -0.23216683773727242
+  },
+  {
+    "rna_id": "ecoli_16S",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7953091684434968,
+    "delta_vs_direct_physics": -0.005979768183785761
+  },
+  {
+    "rna_id": "tRNA_phe_ecoli",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 1.0,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "tRNA_phe_ecoli",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 1.0,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "tRNA_phe_ecoli",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.975609756097561,
+    "delta_vs_direct_physics": -0.024390243902439046
+  },
+  {
+    "rna_id": "tRNA_phe_ecoli",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -1.0
+  },
+  {
+    "rna_id": "tRNA_phe_ecoli",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.975609756097561,
+    "delta_vs_direct_physics": -0.024390243902439046
+  },
+  {
+    "rna_id": "tRNA_phe_ecoli",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 1.0,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "tRNA_phe_ecoli",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 1.0,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "cyclic_di-GMP_riboswitch",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.9655172413793104,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "cyclic_di-GMP_riboswitch",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.9655172413793104,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "cyclic_di-GMP_riboswitch",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.9310344827586207,
+    "delta_vs_direct_physics": -0.034482758620689724
+  },
+  {
+    "rna_id": "cyclic_di-GMP_riboswitch",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.9655172413793104
+  },
+  {
+    "rna_id": "cyclic_di-GMP_riboswitch",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8524590163934426,
+    "delta_vs_direct_physics": -0.11305822498586782
+  },
+  {
+    "rna_id": "cyclic_di-GMP_riboswitch",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.43478260869565216,
+    "delta_vs_direct_physics": -0.5307346326836582
+  },
+  {
+    "rna_id": "cyclic_di-GMP_riboswitch",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.896551724137931,
+    "delta_vs_direct_physics": -0.06896551724137934
+  },
+  {
+    "rna_id": "Pre-Q1_riboswitch",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 1.0,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Pre-Q1_riboswitch",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 1.0,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Pre-Q1_riboswitch",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.6153846153846154,
+    "delta_vs_direct_physics": -0.3846153846153846
+  },
+  {
+    "rna_id": "Pre-Q1_riboswitch",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -1.0
+  },
+  {
+    "rna_id": "Pre-Q1_riboswitch",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.8,
+    "delta_vs_direct_physics": -0.19999999999999996
+  },
+  {
+    "rna_id": "Pre-Q1_riboswitch",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7272727272727273,
+    "delta_vs_direct_physics": -0.2727272727272727
+  },
+  {
+    "rna_id": "Pre-Q1_riboswitch",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": true,
+    "f1": 1.0,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Hepatitis_C_virus_IRES_domain",
+    "method": "Physics_direct_matched_windows",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.83,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Hepatitis_C_virus_IRES_domain",
+    "method": "Physics_direct_full_matrix",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": true,
+    "f1": 0.83,
+    "delta_vs_direct_physics": 0.0
+  },
+  {
+    "rna_id": "Hepatitis_C_virus_IRES_domain",
+    "method": "DGRNA_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7142857142857143,
+    "delta_vs_direct_physics": -0.11571428571428566
+  },
+  {
+    "rna_id": "Hepatitis_C_virus_IRES_domain",
+    "method": "RiNALMo_head_physics_only",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.0,
+    "delta_vs_direct_physics": -0.83
+  },
+  {
+    "rna_id": "Hepatitis_C_virus_IRES_domain",
+    "method": "DGRNA_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.7557603686635944,
+    "delta_vs_direct_physics": -0.07423963133640554
+  },
+  {
+    "rna_id": "Hepatitis_C_virus_IRES_domain",
+    "method": "RiNALMo_full_neural",
+    "exact_SuperFold_pair_match": false,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.729064039408867,
+    "delta_vs_direct_physics": -0.10093596059113297
+  },
+  {
+    "rna_id": "Hepatitis_C_virus_IRES_domain",
+    "method": "SuperFold",
+    "exact_SuperFold_pair_match": true,
+    "exact_direct_physics_pair_match": false,
+    "f1": 0.83,
+    "delta_vs_direct_physics": 0.0
+  }
+]

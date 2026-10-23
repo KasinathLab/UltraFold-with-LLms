@@ -1,0 +1,14 @@
+# Publish only reviewed static code, reports and compact results.
+*
+!/.gitignore
+!/COMPARISON_REPORT.md
+!/README.md
+!/all_per_rna.json
+!/evaluate.py
+!/input_lock.json
+!/pair_comparisons.json
+!/physics_only_comparison.pdf
+!/physics_only_comparison.png
+!/protocol.json
+!/summary.json
+!/verification.json

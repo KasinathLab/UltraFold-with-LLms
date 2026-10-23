@@ -1,0 +1,17 @@
+{
+  "scope": "Weeks22 measured SHAPE; fixed existing RNet-trained DGRNA binary and RiNALMo continuous heads",
+  "upstream_inputs": "Sequence embeddings exactly zero; backbone and LoRA never executed",
+  "direct_shape": "Early and late SHAPE adapters never constructed or called; SHAPE appears only inside cached native physics",
+  "retained": "Exact trained head, learned physics projection, CNN blocks, normalization and biases",
+  "physical_input": "Same full-RNA RNAstructure + measured SHAPE BPP as the completed engine comparison",
+  "physics_settings": "Slope1.8, intercept-0.6, maxdistance600; common cutoff0.001 and float16 storage",
+  "long_protocol": "Same 1000nt/stride512 windows, final end anchor; average only windows covering a pair",
+  "decoder": "Same pairs_deployed, tau0.5, minsep4, nested DP<=600 else greedy",
+  "direct_control": "Decode the same probabilities without sigmoid or neural head; same pair coverage and decoder",
+  "full_physics_control": "Additional whole-matrix direct decode records window-coverage differences",
+  "comparator": "Previously verified full-neural RNAstructure+SHAPE results and original measured-SHAPE SuperFold results",
+  "interpretation": "Physics-only input is outside the head training distribution. A difference from SuperFold alone does not diagnose a head bug.",
+  "no_retraining": true,
+  "selection": "No fitting or selection on Weeks",
+  "utc": "2026-10-10T23:12:29.637589+00:00"
+}

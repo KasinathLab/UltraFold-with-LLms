@@ -1,0 +1,64 @@
+--- /mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnet_training_20261003_v1/src/train.py
++++ /mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/rnastructure_shape_training_20261010_v1/src/train.py
+@@ -95,7 +95,13 @@
+             assert len(order)==33356 and len(set(order))==33356 and set(order)==train_set
+             self.orders[epoch] = order
+         self.cache_rows = {r['rna_id']:r for r in read_rows(PRE/'matched_rnet_cache/per_rna_manifest.tsv')}
+-        self.bpp_rows = {r['rna_id']:r for r in read_rows(BENCH/'professor unified dgrna rinalmo/dgrna/DGRNA_FULL_BPP_MANIFEST.tsv')}
++        physics_manifest = RUN / ('inputs/pilot_bpp_manifest.tsv' if smoke else 'physics_manifest.tsv')
++        self.physics_manifest_sha = R.sha(physics_manifest)
++        if not smoke:
++            physics_verification = json.loads((RUN/'physics_verification.json').read_text())
++            assert physics_verification['status']=='PASS' and physics_verification['rows']==35112
++            assert physics_verification['manifest_sha256']==self.physics_manifest_sha
++        self.bpp_rows = {r['rna_id']:r for r in read_rows(physics_manifest)}
+         self.signals = {}; self.checked_bpp = set()
+         if smoke:
+             smoke_ids = json.loads((RUN/'inputs/smoke_ids.json').read_text())
+@@ -140,7 +146,8 @@
+                     trainable_names=[n for n,p in self.pred.backbone.named_parameters() if p.requires_grad],
+                     frozen_backbone_eval=not self.pred.backbone.training,
+                     token_dropout=False,checkpointing='RiNALMo eval layers at token length >600',
+-                    target_signal='Cached RNet column-0 2A3 only; original proxy is excluded'))
++                    target_signal='Cached RNet column-0 2A3 only; original proxy is excluded',
++                    physics='RNAstructure + numeric RNet 2A3',physics_manifest_sha256=self.physics_manifest_sha))
+ 
+     def load_lora(self, state):
+         current = {n:p for n,p in self.pred.backbone.named_parameters() if 'lora_' in n}
+@@ -150,13 +157,15 @@
+                 current[n].copy_(t)
+ 
+     def payload(self):
+-        return dict(schema=1,condition=self.cond,smoke=self.smoke,lock_sha256=self.lock_sha,cursor=dict(self.cursor),
++        return dict(schema=2,condition=self.cond,smoke=self.smoke,lock_sha256=self.lock_sha,
++            physics_manifest_sha256=self.physics_manifest_sha,cursor=dict(self.cursor),
+             lora_state_dict={n:p.detach().cpu().clone() for n,p in self.pred.backbone.named_parameters() if 'lora_' in n},
+             head_state_dict=state_cpu(self.head),early_state_dict=state_cpu(self.early),late_state_dict=state_cpu(self.late),
+             optimizer_state_dict=self.optimizer.state_dict(),rng_python=random.getstate(),rng_numpy=np.random.get_state(),
+             rng_torch=torch.get_rng_state(),rng_cuda=torch.cuda.get_rng_state_all())
+ 
+     def restore(self, checkpoint, optimizer=True):
++        assert checkpoint['physics_manifest_sha256']==self.physics_manifest_sha, 'Physics identity changed'
+         self.load_lora(checkpoint['lora_state_dict'])
+         for mod,key in [(self.head,'head_state_dict'),(self.early,'early_state_dict'),(self.late,'late_state_dict')]:
+             if mod is not None:
+@@ -302,16 +311,11 @@
+         shutil.copyfile(source,temporary); os.replace(temporary,self.output/'best.pt')
+         checkpoint=torch.load(self.output/'best.pt',map_location='cpu',weights_only=False)
+         self.restore(checkpoint,optimizer=False)
+-        diagnostics=json.loads((RUN/'inputs/diagnostics.json').read_text())
+-        for row in diagnostics:
+-            rid=row['rna_id']; self.data[rid]=dict(sequence=row['sequence'],pairs=row['pairs'])
+-            self.cache_rows[rid]=row
+-            self.bpp_rows[rid]=row
+-        diagnostic_metrics,_=self.evaluate([row['rna_id'] for row in diagnostics],'legacy_diagnostic_RNet_predicted_2A3')
+         result=dict(status='COMPLETE',condition=self.cond,smoke=self.smoke,lock_sha256=self.lock_sha,
+             best_epoch=best['epoch'],best_dev_macro_f1=best['metrics']['structure']['macro_f1'],history=self.cursor['history'],
+-            best_checkpoint_sha256=R.sha(self.output/'best.pt'),legacy_diagnostic=diagnostic_metrics,
+-            diagnostic_policy='Predicted RNet 2A3; six previously inspected RNAs; descriptive only, never selected on these',
++            best_checkpoint_sha256=R.sha(self.output/'best.pt'),
++            physics_manifest_sha256=self.physics_manifest_sha,
++            physics='RNAstructure with cached RNet column-0 numeric SHAPE; no structure-derived signal',
+             train_rnas_per_epoch=len(self.orders[1]),dev_rnas=len(self.dev_ids),finished_utc=utc())
+         atomic_json(self.output/'summary.json',result); self.progress('COMPLETE')
+ 

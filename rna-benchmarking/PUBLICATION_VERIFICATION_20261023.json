@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-10-23T17:54:54.412058+00:00",
+  "python_sources_parsed": 58,
+  "renderer_tests_passed": 7,
+  "credential_pattern_scan_passed": true,
+  "frozen_method_rna_records": 10668,
+  "four_method_per_rna_records": 14312,
+  "frozen_source_probability_hashes_and_decoding_verified": true,
+  "active_training_input_lock_sha256": "0ecded272ebd9bb3f08cd278bed2cf774f60250e93e6ad3a240c604c3b350dbf",
+  "training_source_input_lock_rechecked_unchanged": true,
+  "raw_weights_optimizer_native_cache_and_probability_arrays_excluded": true,
+  "full_training_results": "PENDING; dated run_snapshot.json is not live status",
+  "root_dataset_and_unrelated_core_edits_preserved_unstaged": true
+}

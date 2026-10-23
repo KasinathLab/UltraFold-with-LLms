@@ -1,0 +1,48 @@
+{
+  "train": [
+    "bpRNA_RFAM_8897",
+    "bpRNA_RFAM_7",
+    "bpRNA_RFAM_3379",
+    "357",
+    "bpRNA_RFAM_24848",
+    "bpRNA_RFAM_38",
+    "bpRNA_RFAM_39",
+    "bpRNA_RFAM_61",
+    "bpRNA_RFAM_10861",
+    "bpRNA_RFAM_11042",
+    "bpRNA_RFAM_15242",
+    "bpRNA_RFAM_25994",
+    "bpRNA_RFAM_6690",
+    "183",
+    "bpRNA_RFAM_3364"
+  ],
+  "dev": [
+    "bpRNA_RFAM_6979",
+    "bpRNA_RFAM_3400",
+    "bpRNA_RFAM_21996",
+    "bpRNA_CRW_54683",
+    "bpRNA_RFAM_12595",
+    "bpRNA_RFAM_15128",
+    "bpRNA_RFAM_15213",
+    "bpRNA_RFAM_15232",
+    "bpRNA_RFAM_18930",
+    "bpRNA_RFAM_18934",
+    "bpRNA_RFAM_36154",
+    "bpRNA_RFAM_15509",
+    "bpRNA_RFAM_31609"
+  ],
+  "ambiguous_symbols": [
+    "B",
+    "H",
+    "K",
+    "M",
+    "N",
+    "R",
+    "S",
+    "V",
+    "W",
+    "X",
+    "Y"
+  ],
+  "purpose": "Actual three-epoch training/resume gate only; production uses all original train/dev RNAs"
+}

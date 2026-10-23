@@ -1,0 +1,9 @@
+{
+  "scope": "Benchmark helper only; original RNA sequence/profile stays unchanged.",
+  "failure": "Native EternaFold encodes IUPAC symbols as N, but literal CT-to-reference alignment rejects that existing unknown encoding.",
+  "fix": "Allow a reference ambiguity symbol to align to a native unknown N/X at the same position; canonical mismatches still fail. Require unique alignment as before.",
+  "changed_function": "RNAtools.padCT",
+  "source_snapshot": "source_snapshot_v3",
+  "sequence_input_unchanged": true,
+  "pairing_predictions_unchanged": true
+}

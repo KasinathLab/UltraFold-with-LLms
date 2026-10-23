@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "rows": 35112,
+  "train": 33356,
+  "dev": 1756,
+  "manifest_sha256": "3f5528c85287536d613487ea5e478c8b3d39d88108c75d7c00865f13b1dbc833",
+  "all_matrices_independently_checked": true,
+  "no_failed_rows_dropped": true,
+  "native_rnet_shape_rows": 34878,
+  "native_sequence_only_missing_rows": 234,
+  "actual_native_zero_bpp_rows": 0,
+  "evidence_checks": [],
+  "elapsed_seconds": 872.1996237890562,
+  "utc": "2026-10-23T17:27:41.115256+00:00"
+}

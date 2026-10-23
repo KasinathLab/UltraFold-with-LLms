@@ -1,0 +1,274 @@
+{
+  "status": "COMPLETE",
+  "panel": "weeks",
+  "input": "sequence",
+  "method": "SuperFold",
+  "rna_id": "Lysine_riboswitch_T_maritime",
+  "length": 174,
+  "tier": "S",
+  "sequence_sha256": "482fc3414774e7e921c9b38d3d218205c6150765d336d29637e35d1a73eac6f4",
+  "metrics": {
+    "tp": 43,
+    "fp": 16,
+    "fn": 20,
+    "precision": 0.7288135593220338,
+    "recall": 0.6825396825396826,
+    "f1": 0.7049180327868853
+  },
+  "predicted_pairs": [
+    [
+      0,
+      173
+    ],
+    [
+      1,
+      172
+    ],
+    [
+      2,
+      171
+    ],
+    [
+      3,
+      170
+    ],
+    [
+      4,
+      169
+    ],
+    [
+      5,
+      168
+    ],
+    [
+      6,
+      167
+    ],
+    [
+      7,
+      166
+    ],
+    [
+      8,
+      165
+    ],
+    [
+      10,
+      78
+    ],
+    [
+      11,
+      77
+    ],
+    [
+      12,
+      76
+    ],
+    [
+      13,
+      75
+    ],
+    [
+      14,
+      74
+    ],
+    [
+      16,
+      73
+    ],
+    [
+      17,
+      72
+    ],
+    [
+      18,
+      70
+    ],
+    [
+      19,
+      69
+    ],
+    [
+      29,
+      62
+    ],
+    [
+      30,
+      61
+    ],
+    [
+      31,
+      60
+    ],
+    [
+      32,
+      59
+    ],
+    [
+      33,
+      58
+    ],
+    [
+      34,
+      57
+    ],
+    [
+      35,
+      56
+    ],
+    [
+      36,
+      55
+    ],
+    [
+      37,
+      54
+    ],
+    [
+      43,
+      52
+    ],
+    [
+      44,
+      51
+    ],
+    [
+      81,
+      112
+    ],
+    [
+      82,
+      111
+    ],
+    [
+      83,
+      110
+    ],
+    [
+      84,
+      108
+    ],
+    [
+      85,
+      107
+    ],
+    [
+      86,
+      106
+    ],
+    [
+      87,
+      105
+    ],
+    [
+      88,
+      104
+    ],
+    [
+      89,
+      103
+    ],
+    [
+      90,
+      102
+    ],
+    [
+      91,
+      101
+    ],
+    [
+      92,
+      100
+    ],
+    [
+      116,
+      136
+    ],
+    [
+      117,
+      135
+    ],
+    [
+      118,
+      134
+    ],
+    [
+      119,
+      133
+    ],
+    [
+      120,
+      132
+    ],
+    [
+      121,
+      131
+    ],
+    [
+      122,
+      130
+    ],
+    [
+      123,
+      129
+    ],
+    [
+      138,
+      164
+    ],
+    [
+      139,
+      163
+    ],
+    [
+      141,
+      161
+    ],
+    [
+      142,
+      160
+    ],
+    [
+      143,
+      158
+    ],
+    [
+      144,
+      157
+    ],
+    [
+      145,
+      156
+    ],
+    [
+      146,
+      155
+    ],
+    [
+      147,
+      154
+    ],
+    [
+      148,
+      153
+    ]
+  ],
+  "completed_utc": "2026-10-06T20:34:43.428286+00:00",
+  "origin": "fresh_native_execution",
+  "input_profile_sha256": "b43dd36929f01a5c2d4486d309e6e778ba8c2649c172f883b672cae8bfab9d31",
+  "ct_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/SuperFold/4f9c884a6ebb5d92/attempt_1/results/merged_input_20fac6b74603.ct",
+  "ct_sha256": "4d96bc955b01b57d13bc0398997634f9babbed3b99ddf46714f16a3f9a7aa95e",
+  "source_sha256": "d2fa05aabb906fc177e2834fb3dfc6629b571a7e4c5b27164c643402394bb0a7",
+  "command": [
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/.venv/bin/python",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/source_snapshot/Ultrafold.py",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/SuperFold/4f9c884a6ebb5d92/attempt_1/input.map",
+    "--engine",
+    "rnastructure",
+    "--np",
+    "1"
+  ],
+  "seconds": 1.7177523314021528,
+  "native_log": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/SuperFold/4f9c884a6ebb5d92/attempt_1/results/log_results_input_20fac6b74603.txt",
+  "full_cli": false
+}

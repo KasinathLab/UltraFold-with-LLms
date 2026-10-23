@@ -1,0 +1,36 @@
+{
+  "condition": "01_DGRNA_control",
+  "comparison": {
+    "lora_state_dict": {
+      "maximum_absolute_difference": 1.9663231796585023e-05,
+      "rms_difference": 8.321490181666646e-07,
+      "tensors_differing": 124,
+      "tensors": 124
+    },
+    "head_state_dict": {
+      "maximum_absolute_difference": 8.548982441425323e-05,
+      "rms_difference": 8.388792195791408e-06,
+      "tensors_differing": 21,
+      "tensors": 22
+    },
+    "early_state_dict": {
+      "maximum_absolute_difference": 3.2865737011888996e-05,
+      "rms_difference": 3.3426745177414422e-06,
+      "tensors_differing": 3,
+      "tensors": 3
+    },
+    "late_state_dict": {
+      "maximum_absolute_difference": 1.4901161193847656e-08,
+      "rms_difference": 1.7622629242204023e-09,
+      "tensors_differing": 3,
+      "tensors": 3
+    },
+    "weights_bit_identical": false,
+    "epoch_macro_f1_differences": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "interpretation": "Independent uninterrupted executions measure GPU numerical reproducibility, separately from exact checkpoint restoration"
+}

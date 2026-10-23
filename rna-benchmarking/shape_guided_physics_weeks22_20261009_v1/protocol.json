@@ -1,0 +1,50 @@
+{
+  "evaluation_only": true,
+  "models": {
+    "DGRNA": "03_DGRNA_loraON_binary_physicsON",
+    "RiNALMo": "11_RiNALMo_loraON_continuous_physicsON"
+  },
+  "panel": "All 22 original Weeks RNAs",
+  "requested_conditions": 6,
+  "matched_control_conditions": 6,
+  "predictions": 264,
+  "neural_shape": "Original measured SHAPE and validity; binary DGRNA, continuous RiNALMo; early/late adapters remain active in BOTH physics modes",
+  "physics_shape": "Numeric measured SHAPE only; invalid, nonfinite or negative native evidence is missing; original neural inputs remain unchanged",
+  "EternaFold": {
+    "params": "EternaFoldParams_PLUS_POTENTIALS.v1 in BOTH modes",
+    "evidence": "--evidence --numdatasources 1 --kappa 1",
+    "sparse_cutoff": 0.001,
+    "pair_distance": "unrestricted"
+  },
+  "ViennaRNA": {
+    "version": "2.7.2",
+    "shape_method": "Deigan",
+    "slope": 1.8,
+    "intercept": -0.6,
+    "temperature_C": 37,
+    "pair_distance": "unrestricted"
+  },
+  "RNAstructure": {
+    "slope": 1.8,
+    "intercept": -0.6,
+    "temperature_K": 310.15,
+    "max_pairing_distance": 600,
+    "same_binary_as_original_SuperFold": true
+  },
+  "physics_storage": "Full-RNA symmetric probabilities, common cutoff >=0.001, float16; no engine averaging",
+  "neural_windows": "Full sequence <=1022 nt; otherwise 1000 nt, stride512, final end anchor; average only covered pairs",
+  "decoder": "Same pairs_deployed, tau0.5, minsep4, nested DP<=600 else greedy",
+  "selection": "Fixed original dev-selected checkpoints; no tuning on Weeks",
+  "comparison": "Existing sequence-only EternaFold physics plus measured neural SHAPE retained as original baseline; within-engine sequence controls isolate evidence changes",
+  "limitations": [
+    "Inference change outside training distribution; does not establish retrained performance",
+    "Public previously inspected panel with exact/containment exposure; no blind-generalization claim",
+    "Full-RNA partition matrices are not the SuperFold window/consensus pipeline",
+    "RNAstructure maxdistance600 differs from unrestricted EternaFold/ViennaRNA",
+    "Engine SHAPE response and handling of negative measurements differ from neural adapters",
+    "Pseudoknots retained in reference; short neural decoder cannot output crossing pairs",
+    "Historical DGRNA probabilities do not reproduce byte-for-byte; pilot scores/counts reproduce and fresh runner/repeatability are independently verified. Cause of historical drift not established."
+  ],
+  "utc": "2026-10-09T19:24:25.303215+00:00",
+  "baseline_gate": "Historical TP/FP/FN and scores must match exactly; new runner must match fresh original runner; repeated fresh probability maps must be bit-identical. Historical pair choices and known probability drift are recorded rather than claimed identical."
+}

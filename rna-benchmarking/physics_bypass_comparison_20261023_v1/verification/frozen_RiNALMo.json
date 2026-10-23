@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "rna_id": "ecoli_23S",
+      "length": 2904,
+      "legacy_probability_bit_identical": true,
+      "physics_only_pairs_identical": true
+    },
+    {
+      "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+      "length": 118,
+      "legacy_probability_bit_identical": true,
+      "physics_only_pairs_identical": true
+    }
+  ],
+  "checkpoint_sha256": "0315239326ee681def5b2615ca9e3920cce04b67e16e030e31a8c8f8bea28347"
+}

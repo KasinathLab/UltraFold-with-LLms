@@ -1,0 +1,10 @@
+# Publish only reviewed static code, reports and compact results.
+*
+!/.gitignore
+!/README.md
+!/input_manifest.json
+!/loop_contact_audit.json
+!/pages3_4_binary_vs_continuous.manifest.json
+!/pages3_4_binary_vs_continuous.pdf
+!/pages3_4_binary_vs_continuous.scores.tsv
+!/verification.json

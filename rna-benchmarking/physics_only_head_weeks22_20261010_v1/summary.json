@@ -1,0 +1,366 @@
+{
+  "status": "COMPLETE",
+  "summaries": [
+    {
+      "method": "Physics_direct_matched_windows",
+      "metrics": {
+        "All": {
+          "n": 22,
+          "macro_f1": 0.8508461354829204,
+          "macro_precision": 0.8718005469019237,
+          "macro_recall": 0.8349344151314809,
+          "micro_f1": 0.80067880283863,
+          "tp": 2595,
+          "fp": 608,
+          "fn": 684
+        },
+        "S": {
+          "n": 13,
+          "macro_f1": 0.880718689403767,
+          "macro_precision": 0.9105106781170526,
+          "macro_recall": 0.8572162438210184,
+          "micro_f1": 0.8628841607565012,
+          "tp": 365,
+          "fp": 42,
+          "fn": 74
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.8303711497664688,
+          "macro_precision": 0.8393014647649121,
+          "macro_recall": 0.8266737179736732,
+          "micro_f1": 0.831353919239905,
+          "tp": 525,
+          "fp": 104,
+          "fn": 109
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.7793540673857342,
+          "macro_precision": 0.7866164731240197,
+          "macro_recall": 0.7728443433377437,
+          "micro_f1": 0.7797850445918134,
+          "tp": 1705,
+          "fp": 462,
+          "fn": 501
+        }
+      },
+      "exact_SuperFold_matches": 5,
+      "exact_direct_physics_matches": 22
+    },
+    {
+      "method": "DGRNA_head_physics_only",
+      "metrics": {
+        "All": {
+          "n": 22,
+          "macro_f1": 0.7605100468620294,
+          "macro_precision": 0.7291170305327968,
+          "macro_recall": 0.8029627523633786,
+          "micro_f1": 0.6949198587340396,
+          "tp": 2558,
+          "fp": 1525,
+          "fn": 721
+        },
+        "S": {
+          "n": 13,
+          "macro_f1": 0.7947731717450168,
+          "macro_precision": 0.7801236690424449,
+          "macro_recall": 0.8164809733443685,
+          "micro_f1": 0.8117249154453213,
+          "tp": 360,
+          "fp": 88,
+          "fn": 79
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.7510242515914205,
+          "macro_precision": 0.7147749988067764,
+          "macro_recall": 0.7971064713431126,
+          "micro_f1": 0.7548291233283804,
+          "tp": 508,
+          "fp": 204,
+          "fn": 126
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.6610121350805813,
+          "macro_precision": 0.5812729950339657,
+          "macro_recall": 0.7663488854504937,
+          "micro_f1": 0.6589978553324235,
+          "tp": 1690,
+          "fp": 1233,
+          "fn": 516
+        }
+      },
+      "exact_SuperFold_matches": 1,
+      "exact_direct_physics_matches": 1
+    },
+    {
+      "method": "RiNALMo_head_physics_only",
+      "metrics": {
+        "All": {
+          "n": 22,
+          "macro_f1": 0.002151804126526718,
+          "macro_precision": 0.0018151259897960937,
+          "macro_recall": 0.0026462136107920035,
+          "micro_f1": 0.0052863436123348016,
+          "tp": 21,
+          "fp": 4645,
+          "fn": 3258
+        },
+        "S": {
+          "n": 13,
+          "macro_f1": 0.0,
+          "macro_precision": 0.0,
+          "macro_recall": 0.0,
+          "micro_f1": 0.0,
+          "tp": 0,
+          "fp": 605,
+          "fn": 439
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.004266666666666667,
+          "macro_precision": 0.003524229074889868,
+          "macro_recall": 0.005405405405405406,
+          "micro_f1": 0.0050729232720355105,
+          "tp": 4,
+          "fp": 939,
+          "fn": 630
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.006501589362563618,
+          "macro_precision": 0.00557790660026618,
+          "macro_recall": 0.007797418102599262,
+          "micro_f1": 0.006386175807663411,
+          "tp": 17,
+          "fp": 3101,
+          "fn": 2189
+        }
+      },
+      "exact_SuperFold_matches": 0,
+      "exact_direct_physics_matches": 0
+    },
+    {
+      "method": "DGRNA_full_neural",
+      "metrics": {
+        "All": {
+          "n": 22,
+          "macro_f1": 0.7861081867204976,
+          "macro_precision": 0.7953499784609068,
+          "macro_recall": 0.7934045666077577,
+          "micro_f1": 0.7063287297010169,
+          "tp": 2327,
+          "fp": 983,
+          "fn": 952
+        },
+        "S": {
+          "n": 13,
+          "macro_f1": 0.843405938245315,
+          "macro_precision": 0.8369751239198374,
+          "macro_recall": 0.8552810179799569,
+          "micro_f1": 0.8283499446290143,
+          "tp": 374,
+          "fp": 90,
+          "fn": 65
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.7349482829955665,
+          "macro_precision": 0.7570325483460648,
+          "macro_recall": 0.744117659384835,
+          "micro_f1": 0.7388535031847133,
+          "tp": 464,
+          "fp": 158,
+          "fn": 170
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.6638403739210049,
+          "macro_precision": 0.7079650433629353,
+          "macro_recall": 0.6539147336767639,
+          "micro_f1": 0.672234762979684,
+          "tp": 1489,
+          "fp": 735,
+          "fn": 717
+        }
+      },
+      "exact_SuperFold_matches": 0,
+      "exact_direct_physics_matches": 0
+    },
+    {
+      "method": "RiNALMo_full_neural",
+      "metrics": {
+        "All": {
+          "n": 22,
+          "macro_f1": 0.7611964289695291,
+          "macro_precision": 0.7824818881201989,
+          "macro_recall": 0.7532611162352816,
+          "micro_f1": 0.6910308677926617,
+          "tp": 2373,
+          "fp": 1216,
+          "fn": 906
+        },
+        "S": {
+          "n": 13,
+          "macro_f1": 0.7914791190526794,
+          "macro_precision": 0.8437471693252344,
+          "macro_recall": 0.7576530454514538,
+          "micro_f1": 0.7879518072289157,
+          "tp": 327,
+          "fp": 64,
+          "fn": 112
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.7636101225580912,
+          "macro_precision": 0.7476462248846519,
+          "macro_recall": 0.7854379151191007,
+          "micro_f1": 0.7692307692307693,
+          "tp": 500,
+          "fp": 166,
+          "fn": 134
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.659760569213588,
+          "macro_precision": 0.6269143032482674,
+          "macro_recall": 0.6987663476779474,
+          "micro_f1": 0.6525960320810469,
+          "tp": 1546,
+          "fp": 986,
+          "fn": 660
+        }
+      },
+      "exact_SuperFold_matches": 1,
+      "exact_direct_physics_matches": 1
+    },
+    {
+      "method": "SuperFold",
+      "metrics": {
+        "All": {
+          "n": 22,
+          "macro_f1": 0.8374292658596033,
+          "macro_precision": 0.8384096244516734,
+          "macro_recall": 0.8390829811442491,
+          "micro_f1": 0.7878787878787878,
+          "tp": 2613,
+          "fp": 741,
+          "fn": 666
+        },
+        "S": {
+          "n": 13,
+          "macro_f1": 0.8649695380478772,
+          "macro_precision": 0.87332127853694,
+          "macro_recall": 0.8586149703523709,
+          "micro_f1": 0.8508670520231214,
+          "tp": 368,
+          "fp": 58,
+          "fn": 71
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.8235219943381805,
+          "macro_precision": 0.8142614109611861,
+          "macro_recall": 0.8388296282211863,
+          "micro_f1": 0.8244392884764115,
+          "tp": 533,
+          "fp": 126,
+          "fn": 101
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.7653074706494912,
+          "macro_precision": 0.7551320155376666,
+          "macro_recall": 0.7759207073716816,
+          "micro_f1": 0.7651396648044693,
+          "tp": 1712,
+          "fp": 557,
+          "fn": 494
+        }
+      },
+      "exact_SuperFold_matches": 22,
+      "exact_direct_physics_matches": 5
+    },
+    {
+      "method": "Physics_direct_full_matrix",
+      "metrics": {
+        "All": {
+          "n": 22,
+          "macro_f1": 0.8508461354829204,
+          "macro_precision": 0.8718005469019237,
+          "macro_recall": 0.8349344151314809,
+          "micro_f1": 0.80067880283863,
+          "tp": 2595,
+          "fp": 608,
+          "fn": 684
+        },
+        "S": {
+          "n": 13,
+          "macro_f1": 0.880718689403767,
+          "macro_precision": 0.9105106781170526,
+          "macro_recall": 0.8572162438210184,
+          "micro_f1": 0.8628841607565012,
+          "tp": 365,
+          "fp": 42,
+          "fn": 74
+        },
+        "M": {
+          "n": 5,
+          "macro_f1": 0.8303711497664688,
+          "macro_precision": 0.8393014647649121,
+          "macro_recall": 0.8266737179736732,
+          "micro_f1": 0.831353919239905,
+          "tp": 525,
+          "fp": 104,
+          "fn": 109
+        },
+        "XL": {
+          "n": 4,
+          "macro_f1": 0.7793540673857342,
+          "macro_precision": 0.7866164731240197,
+          "macro_recall": 0.7728443433377437,
+          "micro_f1": 0.7797850445918134,
+          "tp": 1705,
+          "fp": 462,
+          "fn": 501
+        }
+      },
+      "exact_SuperFold_matches": 5,
+      "exact_direct_physics_matches": 22
+    }
+  ],
+  "execution_checks": [
+    {
+      "method": "DGRNA",
+      "rna_id": "ecoli_23S",
+      "manual_physics_only_max_logit_difference": 0.0,
+      "repeated_logits_bit_identical": true,
+      "real_vs_zero_physics_max_logit_difference": 64.0476303100586
+    },
+    {
+      "method": "DGRNA",
+      "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+      "manual_physics_only_max_logit_difference": 0.0,
+      "repeated_logits_bit_identical": true,
+      "real_vs_zero_physics_max_logit_difference": 16.6967830657959
+    },
+    {
+      "method": "RiNALMo",
+      "rna_id": "ecoli_23S",
+      "manual_physics_only_max_logit_difference": 0.0,
+      "repeated_logits_bit_identical": true,
+      "real_vs_zero_physics_max_logit_difference": 157.46725463867188
+    },
+    {
+      "method": "RiNALMo",
+      "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+      "manual_physics_only_max_logit_difference": 0.0,
+      "repeated_logits_bit_identical": true,
+      "real_vs_zero_physics_max_logit_difference": 48.04210662841797
+    }
+  ],
+  "elapsed_seconds": 8.942416112869978,
+  "utc": "2026-10-10T23:12:38.427228+00:00"
+}

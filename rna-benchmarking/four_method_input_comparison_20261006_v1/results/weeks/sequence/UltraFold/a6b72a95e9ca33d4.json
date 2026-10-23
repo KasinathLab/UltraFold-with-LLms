@@ -1,0 +1,124 @@
+{
+  "status": "COMPLETE",
+  "panel": "weeks",
+  "input": "sequence",
+  "method": "UltraFold",
+  "rna_id": "tRNA_phe_ecoli",
+  "length": 76,
+  "tier": "S",
+  "sequence_sha256": "28890de0dd2033379fabebc7165a219d6092ad9bbadc77f4c7528be78963ca0b",
+  "metrics": {
+    "tp": 21,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "predicted_pairs": [
+    [
+      0,
+      71
+    ],
+    [
+      1,
+      70
+    ],
+    [
+      2,
+      69
+    ],
+    [
+      3,
+      68
+    ],
+    [
+      4,
+      67
+    ],
+    [
+      5,
+      66
+    ],
+    [
+      6,
+      65
+    ],
+    [
+      9,
+      24
+    ],
+    [
+      10,
+      23
+    ],
+    [
+      11,
+      22
+    ],
+    [
+      12,
+      21
+    ],
+    [
+      26,
+      42
+    ],
+    [
+      27,
+      41
+    ],
+    [
+      28,
+      40
+    ],
+    [
+      29,
+      39
+    ],
+    [
+      30,
+      38
+    ],
+    [
+      48,
+      64
+    ],
+    [
+      49,
+      63
+    ],
+    [
+      50,
+      62
+    ],
+    [
+      51,
+      61
+    ],
+    [
+      52,
+      60
+    ]
+  ],
+  "completed_utc": "2026-10-06T20:34:45.383372+00:00",
+  "origin": "fresh_native_execution",
+  "input_profile_sha256": "6b2a517081299034e5367b7be2facdcaf6f17c685a5c27b96c21bc9778d4e975",
+  "ct_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/UltraFold/a6b72a95e9ca33d4/attempt_1/results/merged_input_ce7e9810f10f.ct",
+  "ct_sha256": "b4445c2b15fad14a3db4a41ca9a57dc7a79918f9f8afbbd0903975fff73933cd",
+  "source_sha256": "545706fb17ffc7a6fac51289ff04410b948b7a3d2a5ff2f522e6e0ee2a20bec9",
+  "command": [
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/.venv/bin/python",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/source_snapshot_v3/Ultrafold.py",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/UltraFold/a6b72a95e9ca33d4/attempt_1/input.map",
+    "--engine",
+    "eternafold",
+    "--np",
+    "1",
+    "--eternafoldParams",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams_PLUS_POTENTIALS.v1"
+  ],
+  "seconds": 1.2204112960025668,
+  "native_log": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/UltraFold/a6b72a95e9ca33d4/attempt_1/results/log_results_input_ce7e9810f10f.txt",
+  "full_cli": false
+}

@@ -1,0 +1,46 @@
+{
+  "condition": "06_RiNALMo_B",
+  "exact_restoration": {
+    "status": "PASS",
+    "all_saved_fields_bit_identical": true,
+    "weights": true,
+    "optimizer": true,
+    "python_numpy_torch_cuda_rng": true,
+    "cursor_and_history": true,
+    "restored_epoch": 1,
+    "restored_step": 2,
+    "utc": "2026-10-23T17:12:33.107872+00:00"
+  },
+  "subsequent_gpu_trajectory": {
+    "lora_state_dict": {
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0,
+      "tensors_differing": 0,
+      "tensors": 132
+    },
+    "head_state_dict": {
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0,
+      "tensors_differing": 0,
+      "tensors": 20
+    },
+    "early_state_dict": {
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0,
+      "tensors_differing": 0,
+      "tensors": 3
+    },
+    "late_state_dict": {
+      "maximum_absolute_difference": 0.0,
+      "rms_difference": 0.0,
+      "tensors_differing": 0,
+      "tensors": 3
+    },
+    "weights_bit_identical": true,
+    "epoch_macro_f1_differences": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

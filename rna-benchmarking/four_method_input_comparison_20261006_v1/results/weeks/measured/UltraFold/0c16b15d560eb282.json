@@ -1,0 +1,196 @@
+{
+  "status": "COMPLETE",
+  "panel": "weeks",
+  "input": "measured",
+  "method": "UltraFold",
+  "rna_id": "5S_rRNA_ecoli",
+  "length": 120,
+  "tier": "S",
+  "sequence_sha256": "377cc53522f8e6ba36bf361ed06ab1c9189430fb447e2b7f6d1e5967a725ff9d",
+  "metrics": {
+    "tp": 10,
+    "fp": 29,
+    "fn": 25,
+    "precision": 0.2564102564102564,
+    "recall": 0.2857142857142857,
+    "f1": 0.2702702702702703
+  },
+  "predicted_pairs": [
+    [
+      0,
+      118
+    ],
+    [
+      1,
+      117
+    ],
+    [
+      2,
+      116
+    ],
+    [
+      3,
+      115
+    ],
+    [
+      4,
+      114
+    ],
+    [
+      5,
+      113
+    ],
+    [
+      6,
+      112
+    ],
+    [
+      7,
+      111
+    ],
+    [
+      8,
+      110
+    ],
+    [
+      9,
+      109
+    ],
+    [
+      10,
+      20
+    ],
+    [
+      11,
+      19
+    ],
+    [
+      12,
+      18
+    ],
+    [
+      21,
+      28
+    ],
+    [
+      22,
+      27
+    ],
+    [
+      32,
+      87
+    ],
+    [
+      33,
+      86
+    ],
+    [
+      34,
+      85
+    ],
+    [
+      35,
+      84
+    ],
+    [
+      36,
+      83
+    ],
+    [
+      37,
+      82
+    ],
+    [
+      38,
+      81
+    ],
+    [
+      39,
+      80
+    ],
+    [
+      40,
+      79
+    ],
+    [
+      41,
+      78
+    ],
+    [
+      45,
+      76
+    ],
+    [
+      46,
+      75
+    ],
+    [
+      47,
+      72
+    ],
+    [
+      48,
+      71
+    ],
+    [
+      59,
+      68
+    ],
+    [
+      60,
+      67
+    ],
+    [
+      61,
+      66
+    ],
+    [
+      88,
+      107
+    ],
+    [
+      89,
+      106
+    ],
+    [
+      90,
+      105
+    ],
+    [
+      91,
+      104
+    ],
+    [
+      94,
+      103
+    ],
+    [
+      95,
+      102
+    ],
+    [
+      96,
+      101
+    ]
+  ],
+  "completed_utc": "2026-10-06T20:34:57.578615+00:00",
+  "origin": "fresh_native_execution",
+  "input_profile_sha256": "9fbbf045c67c4b379e1d1532dcfc51b4286650440e813a773cfc75252294fd18",
+  "ct_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/measured/UltraFold/0c16b15d560eb282/attempt_1/results/merged_input_50cfa32e3316.ct",
+  "ct_sha256": "0b3faa610eb2332fb54c9c3c7d095d08e56889d9da82277b344f27724efa9a85",
+  "source_sha256": "545706fb17ffc7a6fac51289ff04410b948b7a3d2a5ff2f522e6e0ee2a20bec9",
+  "command": [
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/.venv/bin/python",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/source_snapshot_v3/Ultrafold.py",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/measured/UltraFold/0c16b15d560eb282/attempt_1/input.map",
+    "--engine",
+    "eternafold",
+    "--np",
+    "1",
+    "--eternafoldParams",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams_PLUS_POTENTIALS.v1"
+  ],
+  "seconds": 1.4740268290042877,
+  "native_log": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/measured/UltraFold/0c16b15d560eb282/attempt_1/results/log_results_input_50cfa32e3316.txt",
+  "full_cli": false
+}

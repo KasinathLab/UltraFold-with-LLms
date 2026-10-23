@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "predictions": 264,
+  "physics_matrices": 132,
+  "all_metrics_recomputed": true,
+  "all_saved_probabilities_redecoded": true,
+  "original_input_checkpoint_source_hashes_unchanged": true,
+  "pilot_baseline_reproduction": {
+    "status": "PASS",
+    "rnas": [
+      "SAM_I_riboswitch_T_tengcongensis",
+      "ecoli_23S"
+    ],
+    "baseline_checks": [
+      {
+        "method": "DGRNA",
+        "rna_id": "ecoli_23S",
+        "baseline_metrics_reproduced": true,
+        "original_runner_matches_new_runner": true,
+        "fresh_probability_repeat_identical": true,
+        "historical_pair_list_identical": true,
+        "fresh_only_pairs": [],
+        "historical_only_pairs": [],
+        "historical_metrics": {
+          "tp": 498,
+          "fp": 521,
+          "fn": 332,
+          "precision": 0.4887144259077527,
+          "recall": 0.6,
+          "f1": 0.5386695511087074
+        },
+        "fresh_metrics": {
+          "tp": 498,
+          "fp": 521,
+          "fn": 332,
+          "precision": 0.4887144259077527,
+          "recall": 0.6,
+          "f1": 0.5386695511087074
+        }
+      },
+      {
+        "method": "DGRNA",
+        "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+        "baseline_metrics_reproduced": true,
+        "original_runner_matches_new_runner": true,
+        "fresh_probability_repeat_identical": true,
+        "historical_pair_list_identical": true,
+        "fresh_only_pairs": [],
+        "historical_only_pairs": [],
+        "historical_metrics": {
+          "tp": 34,
+          "fp": 4,
+          "fn": 5,
+          "precision": 0.8947368421052632,
+          "recall": 0.8717948717948718,
+          "f1": 0.8831168831168831
+        },
+        "fresh_metrics": {
+          "tp": 34,
+          "fp": 4,
+          "fn": 5,
+          "precision": 0.8947368421052632,
+          "recall": 0.8717948717948718,
+          "f1": 0.8831168831168831
+        }
+      },
+      {
+        "method": "RiNALMo",
+        "rna_id": "ecoli_23S",
+        "baseline_metrics_reproduced": true,
+        "original_runner_matches_new_runner": true,
+        "fresh_probability_repeat_identical": true,
+        "historical_pair_list_identical": true,
+        "fresh_only_pairs": [],
+        "historical_only_pairs": [],
+        "historical_metrics": {
+          "tp": 520,
+          "fp": 488,
+          "fn": 310,
+          "precision": 0.5158730158730159,
+          "recall": 0.6265060240963856,
+          "f1": 0.5658324265505985
+        },
+        "fresh_metrics": {
+          "tp": 520,
+          "fp": 488,
+          "fn": 310,
+          "precision": 0.5158730158730159,
+          "recall": 0.6265060240963856,
+          "f1": 0.5658324265505985
+        }
+      },
+      {
+        "method": "RiNALMo",
+        "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+        "baseline_metrics_reproduced": true,
+        "original_runner_matches_new_runner": true,
+        "fresh_probability_repeat_identical": true,
+        "historical_pair_list_identical": true,
+        "fresh_only_pairs": [],
+        "historical_only_pairs": [],
+        "historical_metrics": {
+          "tp": 25,
+          "fp": 1,
+          "fn": 14,
+          "precision": 0.9615384615384616,
+          "recall": 0.6410256410256411,
+          "f1": 0.7692307692307693
+        },
+        "fresh_metrics": {
+          "tp": 25,
+          "fp": 1,
+          "fn": 14,
+          "precision": 0.9615384615384616,
+          "recall": 0.6410256410256411,
+          "f1": 0.7692307692307693
+        }
+      }
+    ],
+    "native_matrices": 12,
+    "new_predictions": 24,
+    "seconds": 19.794403166510165,
+    "utc": "2026-10-10T20:02:44.220453+00:00"
+  },
+  "pdf_sha256": "544614378037d6c8b9aa2e627706c33aac0c29f3a8cfdbf1658321f6da93e6bf",
+  "utc": "2026-10-10T20:32:19.290272+00:00"
+}

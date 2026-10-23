@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "all_folding_and_assembly_function_ASTs_unchanged": true,
+  "only_change": "Conditional return after consensus CT to omit plotting",
+  "original_module": "rna-benchmarking/four_method_input_comparison_20261006_v1/source_snapshot/Ultrafold_full.py",
+  "core_module": "rna-benchmarking/four_method_input_comparison_20261006_v1/source_snapshot/Ultrafold.py"
+}

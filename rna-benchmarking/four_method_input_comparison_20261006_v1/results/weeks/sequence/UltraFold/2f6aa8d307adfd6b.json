@@ -1,0 +1,284 @@
+{
+  "status": "COMPLETE",
+  "panel": "weeks",
+  "input": "sequence",
+  "method": "UltraFold",
+  "rna_id": "Group_I_intron_Azoarcus_sp",
+  "length": 214,
+  "tier": "S",
+  "sequence_sha256": "8efcef04ffef4545c8909a40e7dcd33af3eb4f9fa11f8a892fefd7103eb7164b",
+  "metrics": {
+    "tp": 50,
+    "fp": 11,
+    "fn": 13,
+    "precision": 0.819672131147541,
+    "recall": 0.7936507936507936,
+    "f1": 0.8064516129032258
+  },
+  "predicted_pairs": [
+    [
+      13,
+      176
+    ],
+    [
+      14,
+      175
+    ],
+    [
+      15,
+      174
+    ],
+    [
+      16,
+      40
+    ],
+    [
+      17,
+      39
+    ],
+    [
+      18,
+      38
+    ],
+    [
+      19,
+      37
+    ],
+    [
+      20,
+      36
+    ],
+    [
+      21,
+      35
+    ],
+    [
+      22,
+      34
+    ],
+    [
+      25,
+      32
+    ],
+    [
+      26,
+      31
+    ],
+    [
+      44,
+      146
+    ],
+    [
+      45,
+      145
+    ],
+    [
+      46,
+      144
+    ],
+    [
+      47,
+      143
+    ],
+    [
+      48,
+      142
+    ],
+    [
+      49,
+      141
+    ],
+    [
+      54,
+      96
+    ],
+    [
+      55,
+      95
+    ],
+    [
+      56,
+      94
+    ],
+    [
+      57,
+      93
+    ],
+    [
+      58,
+      92
+    ],
+    [
+      59,
+      91
+    ],
+    [
+      63,
+      87
+    ],
+    [
+      64,
+      86
+    ],
+    [
+      66,
+      85
+    ],
+    [
+      68,
+      83
+    ],
+    [
+      69,
+      82
+    ],
+    [
+      70,
+      81
+    ],
+    [
+      71,
+      80
+    ],
+    [
+      72,
+      79
+    ],
+    [
+      73,
+      78
+    ],
+    [
+      97,
+      127
+    ],
+    [
+      98,
+      126
+    ],
+    [
+      99,
+      125
+    ],
+    [
+      103,
+      122
+    ],
+    [
+      105,
+      120
+    ],
+    [
+      106,
+      119
+    ],
+    [
+      107,
+      118
+    ],
+    [
+      108,
+      117
+    ],
+    [
+      109,
+      116
+    ],
+    [
+      110,
+      115
+    ],
+    [
+      147,
+      169
+    ],
+    [
+      148,
+      168
+    ],
+    [
+      149,
+      167
+    ],
+    [
+      150,
+      166
+    ],
+    [
+      154,
+      163
+    ],
+    [
+      155,
+      162
+    ],
+    [
+      156,
+      161
+    ],
+    [
+      179,
+      210
+    ],
+    [
+      180,
+      209
+    ],
+    [
+      181,
+      208
+    ],
+    [
+      183,
+      207
+    ],
+    [
+      184,
+      206
+    ],
+    [
+      185,
+      202
+    ],
+    [
+      187,
+      200
+    ],
+    [
+      188,
+      199
+    ],
+    [
+      189,
+      198
+    ],
+    [
+      190,
+      197
+    ],
+    [
+      191,
+      196
+    ]
+  ],
+  "completed_utc": "2026-10-06T20:34:44.572861+00:00",
+  "origin": "fresh_native_execution",
+  "input_profile_sha256": "28b402fdece40adfbf27edee57edc880ea6d614e461fd74c29fc7965c08bf915",
+  "ct_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/UltraFold/2f6aa8d307adfd6b/attempt_1/results/merged_input_9793a00abcf7.ct",
+  "ct_sha256": "042c243a6c509f985a2d3f9fde77b5e8de9610d70ec8782e3ca35eb7d4cdc130",
+  "source_sha256": "545706fb17ffc7a6fac51289ff04410b948b7a3d2a5ff2f522e6e0ee2a20bec9",
+  "command": [
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/.venv/bin/python",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/source_snapshot_v3/Ultrafold.py",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/UltraFold/2f6aa8d307adfd6b/attempt_1/input.map",
+    "--engine",
+    "eternafold",
+    "--np",
+    "1",
+    "--eternafoldParams",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams_PLUS_POTENTIALS.v1"
+  ],
+  "seconds": 1.269622191786766,
+  "native_log": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/UltraFold/2f6aa8d307adfd6b/attempt_1/results/log_results_input_9793a00abcf7.txt",
+  "full_cli": false
+}

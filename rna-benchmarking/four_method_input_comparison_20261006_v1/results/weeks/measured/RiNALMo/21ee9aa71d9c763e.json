@@ -1,0 +1,72 @@
+{
+  "status": "COMPLETE",
+  "panel": "weeks",
+  "input": "measured",
+  "method": "RiNALMo",
+  "rna_id": "Adenine_riboswitch_V_vulnificus",
+  "length": 71,
+  "tier": "S",
+  "sequence_sha256": "7c23ca9b626f155fbd83d011d719e4d18a1979a3aa059f9196bf13032595155b",
+  "metrics": {
+    "tp": 9,
+    "fp": 3,
+    "fn": 12,
+    "precision": 0.75,
+    "recall": 0.42857142857142855,
+    "f1": 0.5454545454545454
+  },
+  "predicted_pairs": [
+    [
+      1,
+      69
+    ],
+    [
+      2,
+      68
+    ],
+    [
+      3,
+      67
+    ],
+    [
+      4,
+      66
+    ],
+    [
+      5,
+      65
+    ],
+    [
+      6,
+      64
+    ],
+    [
+      7,
+      63
+    ],
+    [
+      8,
+      62
+    ],
+    [
+      11,
+      61
+    ],
+    [
+      12,
+      60
+    ],
+    [
+      13,
+      59
+    ],
+    [
+      45,
+      55
+    ]
+  ],
+  "completed_utc": "2026-10-06T19:58:51.707042+00:00",
+  "origin": "verified_saved_measured_shape",
+  "source_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/weeks_measured_shape_comparison_20261004_v1/all_per_rna.json",
+  "checkpoint_sha256": "0315239326ee681def5b2615ca9e3920cce04b67e16e030e31a8c8f8bea28347"
+}

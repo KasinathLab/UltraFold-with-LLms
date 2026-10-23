@@ -1,0 +1,119 @@
+{
+  "status": "PASS_FOR_AVAILABLE_RESULTS",
+  "task_status": "AWAITING_SUPERFOLD_AMBIGUITY_CHOICE",
+  "expected_predictions": 14312,
+  "completed_predictions": 14296,
+  "pending_predictions": 16,
+  "failed_predictions_scored_as_empty": 0,
+  "native_CTs_reparsed_and_scored": 7140,
+  "all_saved_metrics_recomputed": true,
+  "checkpoint_source_and_input_hashes_verified": true,
+  "genuine_engine_identity_verified": true,
+  "whole_missing_RNet_equals_sequence_only_for_9_RNAs_in_3_available_methods": true,
+  "origin_counts": {
+    "fresh_fixed_checkpoint_inference": 3600,
+    "fresh_native_execution_from_initial_wrapper_attempt": 11,
+    "fresh_native_execution": 7129,
+    "verified_saved_best_epoch_dev": 3512,
+    "verified_saved_measured_shape": 44
+  },
+  "pending": [
+    {
+      "panel": "dev",
+      "input": "sequence",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_12595"
+    },
+    {
+      "panel": "dev",
+      "input": "sequence",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_15128"
+    },
+    {
+      "panel": "dev",
+      "input": "sequence",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_15213"
+    },
+    {
+      "panel": "dev",
+      "input": "sequence",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_15232"
+    },
+    {
+      "panel": "dev",
+      "input": "sequence",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_18930"
+    },
+    {
+      "panel": "dev",
+      "input": "sequence",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_18934"
+    },
+    {
+      "panel": "dev",
+      "input": "sequence",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_36154"
+    },
+    {
+      "panel": "dev",
+      "input": "sequence",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_15509"
+    },
+    {
+      "panel": "dev",
+      "input": "rnet",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_12595"
+    },
+    {
+      "panel": "dev",
+      "input": "rnet",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_15128"
+    },
+    {
+      "panel": "dev",
+      "input": "rnet",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_15213"
+    },
+    {
+      "panel": "dev",
+      "input": "rnet",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_15232"
+    },
+    {
+      "panel": "dev",
+      "input": "rnet",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_18930"
+    },
+    {
+      "panel": "dev",
+      "input": "rnet",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_18934"
+    },
+    {
+      "panel": "dev",
+      "input": "rnet",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_36154"
+    },
+    {
+      "panel": "dev",
+      "input": "rnet",
+      "method": "SuperFold",
+      "rna_id": "bpRNA_RFAM_15509"
+    }
+  ],
+  "utc": "2026-10-06T20:45:15.999314+00:00"
+}

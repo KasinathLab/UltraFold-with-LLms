@@ -1,0 +1,46 @@
+{
+  "condition": "02_DGRNA_A",
+  "exact_restoration": {
+    "status": "PASS",
+    "all_saved_fields_bit_identical": true,
+    "weights": true,
+    "optimizer": true,
+    "python_numpy_torch_cuda_rng": true,
+    "cursor_and_history": true,
+    "restored_epoch": 1,
+    "restored_step": 2,
+    "utc": "2026-10-23T17:08:29.041245+00:00"
+  },
+  "subsequent_gpu_trajectory": {
+    "lora_state_dict": {
+      "maximum_absolute_difference": 2.1086754713905975e-05,
+      "rms_difference": 1.182610649387258e-06,
+      "tensors_differing": 124,
+      "tensors": 124
+    },
+    "head_state_dict": {
+      "maximum_absolute_difference": 8.040294051170349e-05,
+      "rms_difference": 6.393913800739257e-06,
+      "tensors_differing": 20,
+      "tensors": 21
+    },
+    "early_state_dict": {
+      "maximum_absolute_difference": 5.323339064489119e-05,
+      "rms_difference": 7.520737321621823e-06,
+      "tensors_differing": 3,
+      "tensors": 3
+    },
+    "late_state_dict": {
+      "maximum_absolute_difference": 2.9802322387695312e-08,
+      "rms_difference": 2.660544501909493e-09,
+      "tensors_differing": 2,
+      "tensors": 3
+    },
+    "weights_bit_identical": false,
+    "epoch_macro_f1_differences": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

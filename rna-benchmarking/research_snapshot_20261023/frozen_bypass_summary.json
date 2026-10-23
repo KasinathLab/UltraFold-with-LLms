@@ -1,0 +1,434 @@
+[
+  {
+    "panel": "dev",
+    "method": "DGRNA_frozen",
+    "tier": "ALL",
+    "n": 1756,
+    "macro_f1": 0.6727177919434275,
+    "macro_precision": 0.6120390837211983,
+    "macro_recall": 0.7713060883437429
+  },
+  {
+    "panel": "dev",
+    "method": "DGRNA_frozen",
+    "tier": "S",
+    "n": 1707,
+    "macro_f1": 0.679928602106809,
+    "macro_precision": 0.6191859811963424,
+    "macro_recall": 0.7778948822822834
+  },
+  {
+    "panel": "dev",
+    "method": "DGRNA_frozen",
+    "tier": "M",
+    "n": 43,
+    "macro_f1": 0.4420241867050368,
+    "macro_precision": 0.38295513880998633,
+    "macro_recall": 0.5593743729263725
+  },
+  {
+    "panel": "dev",
+    "method": "DGRNA_frozen",
+    "tier": "L",
+    "n": 6,
+    "macro_f1": 0.27454647133650634,
+    "macro_precision": 0.22051502390642364,
+    "macro_recall": 0.4156381733201183
+  },
+  {
+    "panel": "dev",
+    "method": "DGRNA_frozen_bypass",
+    "tier": "ALL",
+    "n": 1756,
+    "macro_f1": 0.5966441202523626,
+    "macro_precision": 0.5594532674709717,
+    "macro_recall": 0.671098326935195
+  },
+  {
+    "panel": "dev",
+    "method": "DGRNA_frozen_bypass",
+    "tier": "S",
+    "n": 1707,
+    "macro_f1": 0.6016379480769309,
+    "macro_precision": 0.5644670980108815,
+    "macro_recall": 0.6758379326682614
+  },
+  {
+    "panel": "dev",
+    "method": "DGRNA_frozen_bypass",
+    "tier": "M",
+    "n": 43,
+    "macro_f1": 0.4411926474868216,
+    "macro_precision": 0.40423435693995996,
+    "macro_recall": 0.520158702140522
+  },
+  {
+    "panel": "dev",
+    "method": "DGRNA_frozen_bypass",
+    "tier": "L",
+    "n": 6,
+    "macro_f1": 0.2899689923156986,
+    "macro_precision": 0.2454206710055529,
+    "macro_recall": 0.4044144735729355
+  },
+  {
+    "panel": "dev",
+    "method": "Direct_physics",
+    "tier": "ALL",
+    "n": 1756,
+    "macro_f1": 0.5299799807108099,
+    "macro_precision": 0.4886210857563396,
+    "macro_recall": 0.6215996942473553
+  },
+  {
+    "panel": "dev",
+    "method": "Direct_physics",
+    "tier": "S",
+    "n": 1707,
+    "macro_f1": 0.5333377235865826,
+    "macro_precision": 0.4916694222646798,
+    "macro_recall": 0.6255066114105495
+  },
+  {
+    "panel": "dev",
+    "method": "Direct_physics",
+    "tier": "M",
+    "n": 43,
+    "macro_f1": 0.42909976400068334,
+    "macro_precision": 0.3996351423617087,
+    "macro_recall": 0.49745825899042395
+  },
+  {
+    "panel": "dev",
+    "method": "Direct_physics",
+    "tier": "L",
+    "n": 6,
+    "macro_f1": 0.2976770189760664,
+    "macro_precision": 0.2591019434617401,
+    "macro_recall": 0.3997620473265899
+  },
+  {
+    "panel": "dev",
+    "method": "RiNALMo_frozen",
+    "tier": "ALL",
+    "n": 1756,
+    "macro_f1": 0.8483451109100051,
+    "macro_precision": 0.8112939475072077,
+    "macro_recall": 0.8984242869067669
+  },
+  {
+    "panel": "dev",
+    "method": "RiNALMo_frozen",
+    "tier": "S",
+    "n": 1707,
+    "macro_f1": 0.8565474750007027,
+    "macro_precision": 0.819892061176937,
+    "macro_recall": 0.9055953447921015
+  },
+  {
+    "panel": "dev",
+    "method": "RiNALMo_frozen",
+    "tier": "M",
+    "n": 43,
+    "macro_f1": 0.5988165175687861,
+    "macro_precision": 0.5464618154625618,
+    "macro_recall": 0.683125651376063
+  },
+  {
+    "panel": "dev",
+    "method": "RiNALMo_frozen",
+    "tier": "L",
+    "n": 6,
+    "macro_f1": 0.3030607793852704,
+    "macro_precision": 0.26309422145586153,
+    "macro_recall": 0.40123187316578757
+  },
+  {
+    "panel": "dev",
+    "method": "RiNALMo_frozen_bypass",
+    "tier": "ALL",
+    "n": 1756,
+    "macro_f1": 0.6723467054745359,
+    "macro_precision": 0.6663340692281106,
+    "macro_recall": 0.7089494113240047
+  },
+  {
+    "panel": "dev",
+    "method": "RiNALMo_frozen_bypass",
+    "tier": "S",
+    "n": 1707,
+    "macro_f1": 0.6774893117667756,
+    "macro_precision": 0.6716765480093352,
+    "macro_recall": 0.7137984470104713
+  },
+  {
+    "panel": "dev",
+    "method": "RiNALMo_frozen_bypass",
+    "tier": "M",
+    "n": 43,
+    "macro_f1": 0.5141041200777521,
+    "macro_precision": 0.5017335711732002,
+    "macro_recall": 0.5571015931922411
+  },
+  {
+    "panel": "dev",
+    "method": "RiNALMo_frozen_bypass",
+    "tier": "L",
+    "n": 6,
+    "macro_f1": 0.34334707734260705,
+    "macro_precision": 0.32603575869655266,
+    "macro_recall": 0.4176414551351961
+  },
+  {
+    "panel": "dev",
+    "method": "SuperFold",
+    "tier": "ALL",
+    "n": 1756,
+    "macro_f1": 0.5230297709220932,
+    "macro_precision": 0.47467267694289644,
+    "macro_recall": 0.625063844789252
+  },
+  {
+    "panel": "dev",
+    "method": "SuperFold",
+    "tier": "S",
+    "n": 1707,
+    "macro_f1": 0.5268494236876284,
+    "macro_precision": 0.4781505553903081,
+    "macro_recall": 0.6294969626055611
+  },
+  {
+    "panel": "dev",
+    "method": "SuperFold",
+    "tier": "M",
+    "n": 43,
+    "macro_f1": 0.4095836886109507,
+    "macro_precision": 0.3731450667734799,
+    "macro_recall": 0.4879705097255687
+  },
+  {
+    "panel": "dev",
+    "method": "SuperFold",
+    "tier": "L",
+    "n": 6,
+    "macro_f1": 0.24936881569049826,
+    "macro_precision": 0.21283079820176995,
+    "macro_recall": 0.34634406067239465
+  },
+  {
+    "panel": "weeks",
+    "method": "DGRNA_frozen",
+    "tier": "ALL",
+    "n": 22,
+    "macro_f1": 0.7862236008499611,
+    "macro_precision": 0.7955575298015951,
+    "macro_recall": 0.7934584681016956
+  },
+  {
+    "panel": "weeks",
+    "method": "DGRNA_frozen",
+    "tier": "S",
+    "n": 13,
+    "macro_f1": 0.843405938245315,
+    "macro_precision": 0.8369751239198373,
+    "macro_recall": 0.8552810179799569
+  },
+  {
+    "panel": "weeks",
+    "method": "DGRNA_frozen",
+    "tier": "M",
+    "n": 5,
+    "macro_f1": 0.7349482829955666,
+    "macro_precision": 0.7570325483460648,
+    "macro_recall": 0.744117659384835
+  },
+  {
+    "panel": "weeks",
+    "method": "DGRNA_frozen",
+    "tier": "XL",
+    "n": 4,
+    "macro_f1": 0.6644751516330545,
+    "macro_precision": 0.7091065757367204,
+    "macro_recall": 0.6542111918934218
+  },
+  {
+    "panel": "weeks",
+    "method": "DGRNA_frozen_bypass",
+    "tier": "ALL",
+    "n": 22,
+    "macro_f1": 0.867232682895523,
+    "macro_precision": 0.9012345971596655,
+    "macro_recall": 0.8396884412316399
+  },
+  {
+    "panel": "weeks",
+    "method": "DGRNA_frozen_bypass",
+    "tier": "S",
+    "n": 13,
+    "macro_f1": 0.908994813680121,
+    "macro_precision": 0.9474220159002767,
+    "macro_recall": 0.877702657642976
+  },
+  {
+    "panel": "weeks",
+    "method": "DGRNA_frozen_bypass",
+    "tier": "M",
+    "n": 5,
+    "macro_f1": 0.8367878184533237,
+    "macro_precision": 0.8604802726513253,
+    "macro_recall": 0.8167966332425246
+  },
+  {
+    "panel": "weeks",
+    "method": "DGRNA_frozen_bypass",
+    "tier": "XL",
+    "n": 4,
+    "macro_f1": 0.7695618383983288,
+    "macro_precision": 0.802068391888104,
+    "macro_recall": 0.744756997881192
+  },
+  {
+    "panel": "weeks",
+    "method": "Direct_physics",
+    "tier": "ALL",
+    "n": 22,
+    "macro_f1": 0.8508461354829204,
+    "macro_precision": 0.8718005469019238,
+    "macro_recall": 0.8349344151314808
+  },
+  {
+    "panel": "weeks",
+    "method": "Direct_physics",
+    "tier": "S",
+    "n": 13,
+    "macro_f1": 0.880718689403767,
+    "macro_precision": 0.9105106781170526,
+    "macro_recall": 0.8572162438210184
+  },
+  {
+    "panel": "weeks",
+    "method": "Direct_physics",
+    "tier": "M",
+    "n": 5,
+    "macro_f1": 0.8303711497664688,
+    "macro_precision": 0.8393014647649121,
+    "macro_recall": 0.8266737179736731
+  },
+  {
+    "panel": "weeks",
+    "method": "Direct_physics",
+    "tier": "XL",
+    "n": 4,
+    "macro_f1": 0.7793540673857342,
+    "macro_precision": 0.7866164731240197,
+    "macro_recall": 0.7728443433377437
+  },
+  {
+    "panel": "weeks",
+    "method": "RiNALMo_frozen",
+    "tier": "ALL",
+    "n": 22,
+    "macro_f1": 0.7611964289695291,
+    "macro_precision": 0.7824818881201989,
+    "macro_recall": 0.7532611162352816
+  },
+  {
+    "panel": "weeks",
+    "method": "RiNALMo_frozen",
+    "tier": "S",
+    "n": 13,
+    "macro_f1": 0.7914791190526794,
+    "macro_precision": 0.8437471693252343,
+    "macro_recall": 0.757653045451454
+  },
+  {
+    "panel": "weeks",
+    "method": "RiNALMo_frozen",
+    "tier": "M",
+    "n": 5,
+    "macro_f1": 0.7636101225580912,
+    "macro_precision": 0.7476462248846519,
+    "macro_recall": 0.7854379151191005
+  },
+  {
+    "panel": "weeks",
+    "method": "RiNALMo_frozen",
+    "tier": "XL",
+    "n": 4,
+    "macro_f1": 0.659760569213588,
+    "macro_precision": 0.6269143032482674,
+    "macro_recall": 0.6987663476779474
+  },
+  {
+    "panel": "weeks",
+    "method": "RiNALMo_frozen_bypass",
+    "tier": "ALL",
+    "n": 22,
+    "macro_f1": 0.8677878016241182,
+    "macro_precision": 0.916867658927434,
+    "macro_recall": 0.830936055473031
+  },
+  {
+    "panel": "weeks",
+    "method": "RiNALMo_frozen_bypass",
+    "tier": "S",
+    "n": 13,
+    "macro_f1": 0.894589732149682,
+    "macro_precision": 0.9607555893304528,
+    "macro_recall": 0.8448771166940928
+  },
+  {
+    "panel": "weeks",
+    "method": "RiNALMo_frozen_bypass",
+    "tier": "M",
+    "n": 5,
+    "macro_f1": 0.8432807384729467,
+    "macro_precision": 0.8738007715919011,
+    "macro_recall": 0.8225279664772256
+  },
+  {
+    "panel": "weeks",
+    "method": "RiNALMo_frozen_bypass",
+    "tier": "XL",
+    "n": 4,
+    "macro_f1": 0.811315356355,
+    "macro_precision": 0.828065494287039,
+    "macro_recall": 0.796137717749337
+  },
+  {
+    "panel": "weeks",
+    "method": "SuperFold",
+    "tier": "ALL",
+    "n": 22,
+    "macro_f1": 0.8374292658596033,
+    "macro_precision": 0.8384096244516734,
+    "macro_recall": 0.8390829811442491
+  },
+  {
+    "panel": "weeks",
+    "method": "SuperFold",
+    "tier": "S",
+    "n": 13,
+    "macro_f1": 0.8649695380478772,
+    "macro_precision": 0.87332127853694,
+    "macro_recall": 0.8586149703523709
+  },
+  {
+    "panel": "weeks",
+    "method": "SuperFold",
+    "tier": "M",
+    "n": 5,
+    "macro_f1": 0.8235219943381806,
+    "macro_precision": 0.8142614109611861,
+    "macro_recall": 0.8388296282211863
+  },
+  {
+    "panel": "weeks",
+    "method": "SuperFold",
+    "tier": "XL",
+    "n": 4,
+    "macro_f1": 0.7653074706494912,
+    "macro_precision": 0.7551320155376666,
+    "macro_recall": 0.7759207073716816
+  }
+]

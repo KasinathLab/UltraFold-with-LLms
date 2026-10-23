@@ -1,0 +1,62 @@
+{
+  "status": "INPUTS_PREPARED",
+  "evaluation_only": true,
+  "fixed_models": {
+    "DGRNA": "03_DGRNA_loraON_binary_physicsON",
+    "RiNALMo": "11_RiNALMo_loraON_continuous_physicsON"
+  },
+  "panels": {
+    "dev": 1756,
+    "weeks": 22
+  },
+  "inputs": {
+    "dev": [
+      "sequence",
+      "rnet"
+    ],
+    "weeks": [
+      "sequence",
+      "rnet",
+      "measured"
+    ]
+  },
+  "tiers": {
+    "S": "L<=300",
+    "M": "300<L<=600",
+    "L": "600<L<=1000",
+    "XL": "L>1000"
+  },
+  "tier_counts": {
+    "dev": {
+      "S": 1707,
+      "M": 43,
+      "L": 6
+    },
+    "weeks": {
+      "XL": 4,
+      "S": 13,
+      "M": 5
+    }
+  },
+  "neural_no_shape": "Same selected checkpoint, whole reactivity signal MISSING; physics remains ON.",
+  "neural_long": "Same 1000-nt windows, stride512, final end anchor; ranks over full RNA; mean covered pair probabilities; full reference scoring.",
+  "rnet": "Official pinned FP32 model, full original sequence, channel0 2A3; no measured or gold input.",
+  "baselines": {
+    "SuperFold": "Project Python3 SuperFold assembly via RNAstructure engine; not the unmodified upstream Python2 executable.",
+    "UltraFold": "Project native EternaFold assembly with PLUS_POTENTIALS parameters."
+  },
+  "native_preprocessing": "RNAstructure uses native SHAPE pseudoenergy; EternaFold maps negative reactivities to missing. Original raw input profiles retained.",
+  "baseline_core_snapshot": "Only an early return AFTER final consensus CT writing is added to skip plotting; partition, folding, and assembly functions unchanged.",
+  "baseline_parameters": "Default CLI windows1200/100 partition,3000/300 fold; maxPairingDist600 RNAstructure, kappa1 EternaFold; no fitting.",
+  "scoring": "Exact structure pairs, min separation4, per-RNA macroF1; learned decoder DP<=600 else greedy, tau.5.",
+  "interpretation": "Internal dev and previously examined public Weeks transfer panel; one seed; prior structure/pretraining exposure and family overlap not excluded.",
+  "prepared_utc": "2026-10-06T19:57:06.872678+00:00",
+  "baseline_execution_fixes": [
+    "Native no-evidence BPSEQ for EternaFold inferred constraints",
+    "Match native unknown-base encoding during assembly without modifying original input sequence"
+  ],
+  "baseline_parallelism": "1 worker per short/full-context RNA,4 windows in parallel for long RNAs; energy and assembly settings unchanged",
+  "superfold_ambiguity_encoding": "N_UNKNOWN_USER_APPROVED",
+  "superfold_ambiguity_policy": "User approved N (unknown) for unsupported symbols in SuperFold native sidecar profiles; original sequences and profiles preserved with every changed position recorded. No specific canonical base is substituted.",
+  "superfold_ambiguity_approved_utc": "2026-10-06T22:19:55.488288+00:00"
+}

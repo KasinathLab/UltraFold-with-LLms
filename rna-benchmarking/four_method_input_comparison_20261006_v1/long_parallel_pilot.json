@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "jobs": 6,
+  "errors": [],
+  "changes": "Parallel window execution only; same locked energy parameters."
+}

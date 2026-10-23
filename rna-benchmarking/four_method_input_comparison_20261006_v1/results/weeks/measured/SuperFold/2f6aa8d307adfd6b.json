@@ -1,0 +1,278 @@
+{
+  "status": "COMPLETE",
+  "panel": "weeks",
+  "input": "measured",
+  "method": "SuperFold",
+  "rna_id": "Group_I_intron_Azoarcus_sp",
+  "length": 214,
+  "tier": "S",
+  "sequence_sha256": "8efcef04ffef4545c8909a40e7dcd33af3eb4f9fa11f8a892fefd7103eb7164b",
+  "metrics": {
+    "tp": 49,
+    "fp": 11,
+    "fn": 14,
+    "precision": 0.8166666666666667,
+    "recall": 0.7777777777777778,
+    "f1": 0.7967479674796748
+  },
+  "predicted_pairs": [
+    [
+      2,
+      15
+    ],
+    [
+      3,
+      14
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      16,
+      40
+    ],
+    [
+      17,
+      39
+    ],
+    [
+      18,
+      38
+    ],
+    [
+      19,
+      37
+    ],
+    [
+      20,
+      36
+    ],
+    [
+      21,
+      35
+    ],
+    [
+      22,
+      34
+    ],
+    [
+      25,
+      32
+    ],
+    [
+      26,
+      31
+    ],
+    [
+      44,
+      146
+    ],
+    [
+      45,
+      145
+    ],
+    [
+      46,
+      144
+    ],
+    [
+      47,
+      143
+    ],
+    [
+      48,
+      142
+    ],
+    [
+      49,
+      141
+    ],
+    [
+      53,
+      97
+    ],
+    [
+      54,
+      96
+    ],
+    [
+      55,
+      95
+    ],
+    [
+      56,
+      94
+    ],
+    [
+      57,
+      93
+    ],
+    [
+      58,
+      92
+    ],
+    [
+      59,
+      91
+    ],
+    [
+      64,
+      87
+    ],
+    [
+      65,
+      86
+    ],
+    [
+      66,
+      85
+    ],
+    [
+      68,
+      83
+    ],
+    [
+      69,
+      82
+    ],
+    [
+      70,
+      81
+    ],
+    [
+      71,
+      80
+    ],
+    [
+      72,
+      79
+    ],
+    [
+      73,
+      78
+    ],
+    [
+      105,
+      120
+    ],
+    [
+      106,
+      119
+    ],
+    [
+      107,
+      118
+    ],
+    [
+      108,
+      117
+    ],
+    [
+      109,
+      116
+    ],
+    [
+      110,
+      115
+    ],
+    [
+      125,
+      136
+    ],
+    [
+      126,
+      135
+    ],
+    [
+      127,
+      134
+    ],
+    [
+      147,
+      169
+    ],
+    [
+      148,
+      168
+    ],
+    [
+      149,
+      167
+    ],
+    [
+      150,
+      166
+    ],
+    [
+      154,
+      163
+    ],
+    [
+      155,
+      162
+    ],
+    [
+      156,
+      161
+    ],
+    [
+      172,
+      180
+    ],
+    [
+      173,
+      179
+    ],
+    [
+      174,
+      178
+    ],
+    [
+      187,
+      200
+    ],
+    [
+      188,
+      199
+    ],
+    [
+      189,
+      198
+    ],
+    [
+      190,
+      197
+    ],
+    [
+      191,
+      196
+    ]
+  ],
+  "completed_utc": "2026-10-06T20:34:54.307005+00:00",
+  "origin": "fresh_native_execution",
+  "input_profile_sha256": "ebc3f4ff9e85cdb53a65fb2f8a35c9e5ca2d7a46b7c40bb7c6728cacce02f04e",
+  "ct_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/measured/SuperFold/2f6aa8d307adfd6b/attempt_1/results/merged_input_fa116627722c.ct",
+  "ct_sha256": "39d8b4a1380f5c9480b8c964620527cfc995ff742eb206a24708791f7268ada1",
+  "source_sha256": "d2fa05aabb906fc177e2834fb3dfc6629b571a7e4c5b27164c643402394bb0a7",
+  "command": [
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/.venv/bin/python",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/source_snapshot/Ultrafold.py",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/measured/SuperFold/2f6aa8d307adfd6b/attempt_1/input.map",
+    "--engine",
+    "rnastructure",
+    "--np",
+    "1"
+  ],
+  "seconds": 3.3246141858398914,
+  "native_log": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/measured/SuperFold/2f6aa8d307adfd6b/attempt_1/results/log_results_input_fa116627722c.txt",
+  "full_cli": false
+}

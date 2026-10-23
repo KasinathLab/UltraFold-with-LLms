@@ -1,0 +1,17 @@
+{
+  "status": "APPROVED",
+  "encoding": "N_UNKNOWN_USER_APPROVED",
+  "changed_locked_files": [
+    {
+      "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/protocol.json",
+      "old_sha256": "ecba0acccd6b7473cfcce75e4231cec6c1a45f701c32a566f24689368d3bb973",
+      "new_sha256": "18151c829f02c55e2b232be64eb7d6d4e84c9d767bf57be99e0abe9246a03011"
+    },
+    {
+      "path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/summarize.py",
+      "old_sha256": "9b5ffdf9605b077d4b88e11c2fae3c9059d2919df4eb35d27f0a28e2fc91f12f",
+      "new_sha256": "3374864245abf7307cd501a8b6ca2f69158d54c9435367273ff25b8700e8eac6"
+    }
+  ],
+  "utc": "2026-10-06T22:19:55.496956+00:00"
+}

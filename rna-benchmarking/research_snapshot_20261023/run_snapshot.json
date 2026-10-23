@@ -1,0 +1,50 @@
+{
+  "checked_denver": "2026-10-23T11:53:46.722603-06:00",
+  "static_snapshot": true,
+  "pipeline": {
+    "state": "RUNNING",
+    "phase": "FULL_TRAINING",
+    "pid": 220750,
+    "child_pid": 294895,
+    "utc": "2026-10-23T17:32:11.645264+00:00"
+  },
+  "supervisor": {
+    "state": "RUNNING",
+    "pid": 294895,
+    "utc": "2026-10-23T17:32:14.476291+00:00",
+    "condition": "01_DGRNA_control",
+    "condition_number": 1,
+    "total_conditions": 6,
+    "completed_conditions": 0,
+    "attempt": 1
+  },
+  "current_condition": {
+    "condition": "01_DGRNA_control",
+    "state": "TRAINING",
+    "epoch": 1,
+    "step": 14000,
+    "epoch_steps": 33356,
+    "utc": "2026-10-23T17:53:40.767053+00:00"
+  },
+  "training_pid_alive": true,
+  "completed_full_runs": 0,
+  "total_training_runs": 6,
+  "physics": {
+    "status": "PASS",
+    "rows": 35112,
+    "train": 33356,
+    "dev": 1756,
+    "manifest_sha256": "3f5528c85287536d613487ea5e478c8b3d39d88108c75d7c00865f13b1dbc833",
+    "all_matrices_independently_checked": true,
+    "no_failed_rows_dropped": true,
+    "native_rnet_shape_rows": 34878,
+    "native_sequence_only_missing_rows": 234,
+    "actual_native_zero_bpp_rows": 0,
+    "evidence_checks": [],
+    "elapsed_seconds": 872.1996237890562,
+    "utc": "2026-10-23T17:27:41.115256+00:00"
+  },
+  "frozen_records": 10668,
+  "input_lock_sha256": "0ecded272ebd9bb3f08cd278bed2cf774f60250e93e6ad3a240c604c3b350dbf",
+  "physics_manifest_sha256": "3f5528c85287536d613487ea5e478c8b3d39d88108c75d7c00865f13b1dbc833"
+}

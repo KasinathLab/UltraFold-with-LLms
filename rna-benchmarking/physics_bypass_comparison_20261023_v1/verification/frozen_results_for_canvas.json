@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "verified_records": 10668,
+  "all_available_probabilities_redecoded": true,
+  "summary": [
+    {
+      "panel": "dev",
+      "method": "DGRNA_frozen",
+      "n": 1756,
+      "f1": 0.6727177919434275,
+      "precision": 0.6120390837211983,
+      "recall": 0.7713060883437429
+    },
+    {
+      "panel": "dev",
+      "method": "DGRNA_frozen_bypass",
+      "n": 1756,
+      "f1": 0.5966441202523626,
+      "precision": 0.5594532674709717,
+      "recall": 0.671098326935195
+    },
+    {
+      "panel": "dev",
+      "method": "Direct_physics",
+      "n": 1756,
+      "f1": 0.5299799807108099,
+      "precision": 0.4886210857563396,
+      "recall": 0.6215996942473553
+    },
+    {
+      "panel": "dev",
+      "method": "RiNALMo_frozen",
+      "n": 1756,
+      "f1": 0.8483451109100051,
+      "precision": 0.8112939475072077,
+      "recall": 0.8984242869067669
+    },
+    {
+      "panel": "dev",
+      "method": "RiNALMo_frozen_bypass",
+      "n": 1756,
+      "f1": 0.6723467054745359,
+      "precision": 0.6663340692281106,
+      "recall": 0.7089494113240047
+    },
+    {
+      "panel": "dev",
+      "method": "SuperFold",
+      "n": 1756,
+      "f1": 0.5230297709220932,
+      "precision": 0.47467267694289644,
+      "recall": 0.625063844789252
+    },
+    {
+      "panel": "weeks",
+      "method": "DGRNA_frozen",
+      "n": 22,
+      "f1": 0.7862236008499611,
+      "precision": 0.7955575298015951,
+      "recall": 0.7934584681016956
+    },
+    {
+      "panel": "weeks",
+      "method": "DGRNA_frozen_bypass",
+      "n": 22,
+      "f1": 0.867232682895523,
+      "precision": 0.9012345971596655,
+      "recall": 0.8396884412316399
+    },
+    {
+      "panel": "weeks",
+      "method": "Direct_physics",
+      "n": 22,
+      "f1": 0.8508461354829204,
+      "precision": 0.8718005469019238,
+      "recall": 0.8349344151314808
+    },
+    {
+      "panel": "weeks",
+      "method": "RiNALMo_frozen",
+      "n": 22,
+      "f1": 0.7611964289695291,
+      "precision": 0.7824818881201989,
+      "recall": 0.7532611162352816
+    },
+    {
+      "panel": "weeks",
+      "method": "RiNALMo_frozen_bypass",
+      "n": 22,
+      "f1": 0.8677878016241182,
+      "precision": 0.916867658927434,
+      "recall": 0.830936055473031
+    },
+    {
+      "panel": "weeks",
+      "method": "SuperFold",
+      "n": 22,
+      "f1": 0.8374292658596033,
+      "precision": 0.8384096244516734,
+      "recall": 0.8390829811442491
+    }
+  ],
+  "utc": "2026-10-23T17:34:33.195690+00:00"
+}

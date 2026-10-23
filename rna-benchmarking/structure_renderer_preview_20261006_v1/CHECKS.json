@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "unit_tests": 7,
+  "validated_saved_weeks_predictions": 264,
+  "preview_pages": 6,
+  "short_preview_nt": 118,
+  "long_preview_nt": 2904,
+  "all_selected_source_hashes_match": true,
+  "crossing_pairs_preserved": true,
+  "portable_ct_and_dot_bracket_verified_against_actual_data": true,
+  "final_report_input_scope": "NOT_SELECTED"
+}

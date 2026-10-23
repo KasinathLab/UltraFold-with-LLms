@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "train": 33356,
+  "dev": 1756,
+  "missing_profiles": 234,
+  "encoded_native_rnas": 112,
+  "negative_native_values": 8462,
+  "original_sequence_profiles_and_labels_preserved": true,
+  "original_lock_verified": true,
+  "physics_inputs_exclude_gold_pairs_and_structure": true,
+  "utc": "2026-10-10T20:54:11.079731+00:00"
+}

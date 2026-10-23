@@ -1,0 +1,182 @@
+{
+  "status": "COMPLETE",
+  "panel": "weeks",
+  "input": "sequence",
+  "method": "SuperFold",
+  "rna_id": "SAM_I_riboswitch_T_tengcongensis",
+  "length": 118,
+  "tier": "S",
+  "sequence_sha256": "84c9c7b7713fb0e96cf065183f09aa2010eea18d370fa623a2d411aa77377c83",
+  "metrics": {
+    "tp": 29,
+    "fp": 7,
+    "fn": 10,
+    "precision": 0.8055555555555556,
+    "recall": 0.7435897435897436,
+    "f1": 0.7733333333333333
+  },
+  "predicted_pairs": [
+    [
+      1,
+      116
+    ],
+    [
+      2,
+      115
+    ],
+    [
+      3,
+      114
+    ],
+    [
+      4,
+      113
+    ],
+    [
+      5,
+      112
+    ],
+    [
+      6,
+      111
+    ],
+    [
+      7,
+      110
+    ],
+    [
+      12,
+      41
+    ],
+    [
+      13,
+      40
+    ],
+    [
+      14,
+      39
+    ],
+    [
+      15,
+      38
+    ],
+    [
+      16,
+      37
+    ],
+    [
+      20,
+      30
+    ],
+    [
+      21,
+      29
+    ],
+    [
+      22,
+      28
+    ],
+    [
+      42,
+      81
+    ],
+    [
+      43,
+      80
+    ],
+    [
+      44,
+      79
+    ],
+    [
+      45,
+      78
+    ],
+    [
+      47,
+      77
+    ],
+    [
+      48,
+      76
+    ],
+    [
+      52,
+      72
+    ],
+    [
+      53,
+      71
+    ],
+    [
+      55,
+      69
+    ],
+    [
+      56,
+      68
+    ],
+    [
+      57,
+      67
+    ],
+    [
+      58,
+      66
+    ],
+    [
+      59,
+      65
+    ],
+    [
+      85,
+      108
+    ],
+    [
+      86,
+      107
+    ],
+    [
+      87,
+      106
+    ],
+    [
+      88,
+      105
+    ],
+    [
+      92,
+      104
+    ],
+    [
+      93,
+      103
+    ],
+    [
+      94,
+      102
+    ],
+    [
+      95,
+      101
+    ]
+  ],
+  "completed_utc": "2026-10-06T19:58:48.293568+00:00",
+  "origin": "fresh_native_execution",
+  "input_profile_sha256": "8c7b10610c1d58106cede4c5f42434a01894fa7cd2aeafae8510a3a4e2ac6a3c",
+  "ct_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/SuperFold/3aa232ae82373ef1/attempt_1/results/merged_input_883d45c69f91.ct",
+  "ct_sha256": "d09519b4a9b8aa551b4e28c7c4a251a4985b5e447e42bef720730e221b8be9e8",
+  "source_sha256": "d2fa05aabb906fc177e2834fb3dfc6629b571a7e4c5b27164c643402394bb0a7",
+  "command": [
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/.venv/bin/python",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/source_snapshot/Ultrafold.py",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/SuperFold/3aa232ae82373ef1/attempt_1/input.map",
+    "--engine",
+    "rnastructure",
+    "--np",
+    "1"
+  ],
+  "seconds": 1.1172647820785642,
+  "native_log": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/sequence/SuperFold/3aa232ae82373ef1/attempt_1/results/log_results_input_883d45c69f91.txt",
+  "full_cli": false
+}

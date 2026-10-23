@@ -1,0 +1,64 @@
+{
+  "status": "COMPLETE",
+  "panel": "weeks",
+  "input": "measured",
+  "method": "UltraFold",
+  "rna_id": "Pre-Q1_riboswitch",
+  "length": 34,
+  "tier": "S",
+  "sequence_sha256": "5920b3043f0000515e8647198d73a46f09209cdba92c9cbfdde39af1395a986f",
+  "metrics": {
+    "tp": 0,
+    "fp": 6,
+    "fn": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "predicted_pairs": [
+    [
+      3,
+      31
+    ],
+    [
+      4,
+      30
+    ],
+    [
+      5,
+      26
+    ],
+    [
+      6,
+      25
+    ],
+    [
+      8,
+      24
+    ],
+    [
+      9,
+      23
+    ]
+  ],
+  "completed_utc": "2026-10-06T20:35:03.510793+00:00",
+  "origin": "fresh_native_execution",
+  "input_profile_sha256": "1317d874fad01622c9cc7ad8803130405c545d939c2ff2f816b2ae1e720cf5db",
+  "ct_path": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/measured/UltraFold/e04887707d2d2877/attempt_1/results/merged_input_e42094e901b2.ct",
+  "ct_sha256": "6a0425133743d5edb058a691676781540f8b32dc74fb427f39d34f353e5add87",
+  "source_sha256": "545706fb17ffc7a6fac51289ff04410b948b7a3d2a5ff2f522e6e0ee2a20bec9",
+  "command": [
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/.venv/bin/python",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/source_snapshot_v3/Ultrafold.py",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/measured/UltraFold/e04887707d2d2877/attempt_1/input.map",
+    "--engine",
+    "eternafold",
+    "--np",
+    "1",
+    "--eternafoldParams",
+    "/mnt/work_1/vemu9934/UltraFold-with-LLms/tools/physics/EternaFold/parameters/EternaFoldParams_PLUS_POTENTIALS.v1"
+  ],
+  "seconds": 1.5688755679875612,
+  "native_log": "/mnt/work_1/vemu9934/UltraFold-with-LLms/rna-benchmarking/four_method_input_comparison_20261006_v1/native/weeks/measured/UltraFold/e04887707d2d2877/attempt_1/results/log_results_input_e42094e901b2.txt",
+  "full_cli": false
+}

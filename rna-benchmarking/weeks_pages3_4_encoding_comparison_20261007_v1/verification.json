@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "pdf_pages": 2,
+  "original_pdf_pages": [
+    3,
+    4
+  ],
+  "predictions_verified": 8,
+  "checkpoint_hashes_verified": true,
+  "original_probability_hashes_verified": true,
+  "decoder_outputs_reproduced": true,
+  "all_pair_lists_preserved": true,
+  "all_metrics_recomputed": true,
+  "sam_binary_continuous_structures_identical": {
+    "DGRNA": false,
+    "RiNALMo": true
+  },
+  "pdf_sha256": "72af87db09e2393728eb9fa840a51611b0a79d1febbd4f43a5835b5183bb07fc"
+}

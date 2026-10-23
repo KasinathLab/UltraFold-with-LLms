@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "29ebaf7a7eb70bfed2a6c2b94473103491c1ab6c4262d2ab1be5334f1e1347b6",
+  "pdf_pages": 66,
+  "rnas": 22,
+  "input_conditions": [
+    "measured",
+    "sequence",
+    "rnet"
+  ],
+  "models": [
+    "DGRNA",
+    "RiNALMo",
+    "SuperFold",
+    "UltraFold"
+  ],
+  "saved_predictions_verified": 264,
+  "all_exact_pairs_retained": true,
+  "source_hashes_verified": true,
+  "all_scores_recomputed": true,
+  "original_benchmark_hashes_unchanged": true,
+  "vector_svg_pages": 66,
+  "utc": "2026-10-07T05:09:50.305156+00:00"
+}

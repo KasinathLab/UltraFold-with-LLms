@@ -1,0 +1,19 @@
+# Publish only reviewed static code, reports and compact results.
+*
+!/.gitignore
+!/COMPARISON_REPORT.md
+!/README.md
+!/all_per_rna.json
+!/comparison.tsv
+!/diagnose_baseline.py
+!/eterna_parameter_audit.json
+!/experiment.py
+!/input_lock.json
+!/panel.json
+!/physics_comparison.pdf
+!/physics_manifest.json
+!/pilot_verification.json
+!/protocol.json
+!/summary.json
+!/supervisor.py
+!/verification.json

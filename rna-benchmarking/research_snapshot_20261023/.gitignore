@@ -1,0 +1,13 @@
+# Publish only reviewed static code, reports and compact results.
+*
+!/.gitignore
+!/README.md
+!/frozen_bypass_comparison.pdf
+!/frozen_bypass_per_rna.tsv
+!/frozen_bypass_predictions.jsonl
+!/frozen_bypass_summary.json
+!/frozen_bypass_summary.tsv
+!/frozen_source_result_hashes.json
+!/publish_snapshot.py
+!/run_snapshot.json
+!/verification.json
