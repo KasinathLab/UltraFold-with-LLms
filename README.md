@@ -230,10 +230,20 @@ GNU General Public License v3.0 — see [LICENSE](LICENSE). Derived from
 GPLv3-licensed SuperFold / ShapeMapper; original author attributions are
 retained in the source headers.
 
-## RNA language-model research — October 2026
+## RNA language model research
 
-The latest [research update](rna-benchmarking/PROJECT_UPDATE_20261023.md) covers
-DGRNA/RiNALMo with SHAPE-guided physics, the direct bypass experiment, completed
-frozen comparisons, and six matched retraining runs still in progress.
+The November 30 Arm A runs compared adding RNAstructure output physics after
+training with including it in the training loss. Both RiNALMo runs completed.
+Output physics added after training reached **0.7900 test macro-F1** and
+**0.0549 crossing-pair macro-F1**. Validation selected epoch 0 for the route
+with output physics in the training loss. DGRNA remains at checkpoint
+replay diagnostics.
+
+[November Arm A results and verification](rna-benchmarking/research_snapshot_20261130/README.md)
+
+### October 2026 snapshot
+
+The [October research update](rna-benchmarking/PROJECT_UPDATE_20261023.md)
+describes the original SHAPE guided physics bypass and comparisons.
 See the [frozen comparison PDF](rna-benchmarking/research_snapshot_20261023/frozen_bypass_comparison.pdf)
 and [reusable structure renderer](rna-benchmarking/STRUCTURE_RENDERER.md).

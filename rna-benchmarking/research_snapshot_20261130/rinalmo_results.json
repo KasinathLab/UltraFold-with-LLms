@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-30",
+  "study": "Arm A fresh adapter training",
+  "verified_cache_examples": 106436,
+  "splits": {
+    "train": {
+      "RNAs": 85148,
+      "pseudoknot_RNAs": 6144
+    },
+    "validation": {
+      "RNAs": 10644,
+      "pseudoknot_RNAs": 841
+    },
+    "test": {
+      "RNAs": 10644,
+      "pseudoknot_RNAs": 753
+    }
+  },
+  "model": "RiNALMo",
+  "conditions": {
+    "output_after_training": {
+      "best_epoch": 2,
+      "validation_selection_scores": [
+        [
+          0,
+          0.6663577850707645
+        ],
+        [
+          1,
+          0.6906722332639931
+        ],
+        [
+          2,
+          0.6921594185775474
+        ],
+        [
+          3,
+          0.6897282300820395
+        ]
+      ],
+      "best_checkpoint_sha256": "75fa7fe09e637a33e541b72120d002a7698365490aaf00c8f79188194d105f76",
+      "held_out_test": {
+        "rnas": 10644,
+        "macro_f1": 0.7900117415070381,
+        "pk_crossing_macro_f1": 0.054945717149790886,
+        "with_pk": {
+          "rnas": 753,
+          "macro_f1": 0.6531336448138848,
+          "pk_crossing_macro_f1": 0.054945717149790886
+        },
+        "without_pk": {
+          "rnas": 9891,
+          "macro_f1": 0.8004322456835564,
+          "pk_crossing_macro_f1": null
+        },
+        "tiers": {
+          "S": {
+            "rnas": 10362,
+            "macro_f1": 0.7978964079928661,
+            "pk_crossing_macro_f1": 0.056887511116178034
+          },
+          "M": {
+            "rnas": 157,
+            "macro_f1": 0.569038697991942,
+            "pk_crossing_macro_f1": 0.027491777491777496
+          },
+          "L": {
+            "rnas": 86,
+            "macro_f1": 0.41186301169488293,
+            "pk_crossing_macro_f1": 0.0
+          },
+          "XL": {
+            "rnas": 39,
+            "macro_f1": 0.4185410868805053,
+            "pk_crossing_macro_f1": 0.0
+          }
+        },
+        "selection_macro_f1": 0.7267829452487207
+      }
+    },
+    "output_during_training": {
+      "best_epoch": 0,
+      "validation_selection_scores": [
+        [
+          0,
+          0.6663577850707645
+        ],
+        [
+          1,
+          0.6451904407110349
+        ],
+        [
+          2,
+          0.6550259805938118
+        ],
+        [
+          3,
+          0.6639836341621228
+        ]
+      ],
+      "best_checkpoint_sha256": "b167615566b1da13eaca2e8df1c1e7047231664e058771476f54003d949592c4",
+      "held_out_test": {
+        "rnas": 10644,
+        "macro_f1": 0.7756489954192208,
+        "pk_crossing_macro_f1": 0.005380180249246185,
+        "with_pk": {
+          "rnas": 753,
+          "macro_f1": 0.6089233132134834,
+          "pk_crossing_macro_f1": 0.005380180249246185
+        },
+        "without_pk": {
+          "rnas": 9891,
+          "macro_f1": 0.7883417907585111,
+          "pk_crossing_macro_f1": null
+        },
+        "tiers": {
+          "S": {
+            "rnas": 10362,
+            "macro_f1": 0.7840866589119538,
+            "pk_crossing_macro_f1": 0.005730234409734622
+          },
+          "M": {
+            "rnas": 157,
+            "macro_f1": 0.5202840091579818,
+            "pk_crossing_macro_f1": 0.0
+          },
+          "L": {
+            "rnas": 86,
+            "macro_f1": 0.38882744390686264,
+            "pk_crossing_macro_f1": 0.0
+          },
+          "XL": {
+            "rnas": 39,
+            "macro_f1": 0.41482558930069385,
+            "pk_crossing_macro_f1": 0.0
+          }
+        },
+        "selection_macro_f1": 0.6986325519859973
+      }
+    }
+  },
+  "crossing_pair_metric": "Per-RNA F1 over base pairs that participate in a crossing, averaged over test RNAs with annotated pseudoknots.",
+  "validation_selection": "Mean of whole-structure macro-F1 for validation RNAs with and without annotated pseudoknots. Epoch 0 is eligible.",
+  "dgrna": {
+    "status": "Production training blocked at update checkpoint",
+    "reason": "Long-input pilot could not reproduce its next optimizer update bit-for-bit after restoring a checkpoint."
+  }
+}
