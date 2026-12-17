@@ -232,7 +232,20 @@ retained in the source headers.
 
 ## RNA language model research
 
-The November 30 Arm A runs compared adding RNAstructure output physics after
+### December 2026 snapshot
+
+Starting checkpoints for the latest completed **Broader** (112,833-RNA) training round are **RiNALMo Broader · Output After Training · Epoch 3** and **DGRNA Broader · Output After Training · Epoch 3**.
+
+- **299 screened 3D extras (RNet):** **RiNALMo Broader · Output After Training · Prune + Rescue** reached **0.6996** structure F1, **0.1002** verified pseudoknot F1, and **4.74%** false calls (vs. **0.6984** / **0.0484** / **8.42%** **Greedy**, **DGRNA Broader · Output After Training · Prune + Rescue** at **0.6943** / **0.0461** / **3.16%**, and direct RNAstructure at **0.6852** / **0.0000** / **0.00%**).
+- **Weeks 21 RNAs (Measured SHAPE):** **RiNALMo Broader · Output After Training · Greedy** reached **0.9077** overall F1 and **0.1960** verified pseudoknot F1 (23/363 pairs, 1/11 false calls); **Top 4** (`weeks_top4`) reached **0.9149** / **0.2872** (34/363) reference-selected best of four. A 4-output physics-spread decoder (`pk_four_outputs_20261217`) reached **0.9129** / **0.4414** (146/363) best-of-four oracle, with **Prune + Rescue** Rank-1 at **0.9022** / **0.3416**.
+- **CASP17 nonviral 3 targets (RNet):** **RiNALMo Broader · Output After Training** (**0.848** pair F1) and **DGRNA Broader · Output After Training** (**0.854** pair F1) recovered 0/58 verified crossing pairs at Rank-1 vs. Nucleo Frozen (**0.870**, 34/58), while the neural-led fourth output in the 4-output decoder recovered 20/58 (20/21 on `R2307`).
+- **PK-weighted training & selection (`pk_weighted_training_20261217`):** Label-quality audit, balanced carrot-and-stick crossing loss, and guarded validation selection verified locally via unit and GPU smoke tests.
+
+Links: [Weeks Top-4 PDF](rna-benchmarking/weeks_top4/RiNALMo_Broader_Output_After_Training_Top4_Weeks21.pdf) · [Four-output report](rna-benchmarking/pk_four_outputs_20261217/REPORT.md) · [Four-output PDF](rna-benchmarking/pk_four_outputs_20261217/four_outputs_side_by_side.pdf) · [CASP17 comparison](rna-benchmarking/casp17_nonviral_20261215/REPORT.md) · [PK-weighted training design](rna-benchmarking/pk_weighted_training_20261217/DESIGN.md) · [Accuracy research audit](rna-benchmarking/weeks_rinalmo_v31_20261203/ACCURACY_RESEARCH_AUDIT.md) · [Side-by-side structure renderer](rna-benchmarking/STRUCTURE_RENDERER.md)
+
+### November 2026 Arm A snapshot
+
+The November 30 Arm A (**First Large**, 85,148 RNAs) runs compared adding RNAstructure output physics after
 training with including it in the training loss. Both RiNALMo runs completed.
 Output physics added after training reached **0.7900 test macro-F1** and
 **0.0549 crossing-pair macro-F1**. Validation selected epoch 0 for the route

@@ -114,3 +114,21 @@ rna-benchmarking/.venv/bin/python -m unittest discover \
 
 Preview examples are kept separate from the final Weeks report. The final choice
 of input conditions and whether to include original paper figures remains open.
+
+## Side-by-side pseudoknot comparison PDFs
+
+For multi-panel side-by-side NAVIEW diagrams highlighting crossing pairs in color
+(following `professor_results_20261114_v1/structures_only.py` and `interpret_results.py`),
+use `render_pk_side_by_side.py` (which imports `layout()` and `draw_structure()` from
+`render_structure_comparison.py`):
+
+```bash
+rna-benchmarking/.venv/bin/python rna-benchmarking/render_pk_side_by_side.py \
+  --manifest inputs.json --output comparisons_side_by_side.pdf
+```
+
+Ordinary pairs are drawn in slate gray, reference crossing pairs in dashed blue,
+verified recovered crossing pairs in solid green, and unverified/extra crossing pairs
+in dashed orange. Each panel label displays the model name, whole-structure F1, and
+verified crossing pairs recovered. `--scores-json` (optionally paired with `--panel-json`)
+is also supported for flat score tables.

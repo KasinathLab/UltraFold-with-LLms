@@ -1,0 +1,73 @@
+{
+  "schema_version": "pk_weighted_hygiene_v1",
+  "seed": 20261217,
+  "total_steps": 16384,
+  "checkpoint_steps": [
+    4096,
+    8192,
+    12288,
+    16384
+  ],
+  "family_pk_cap": 75,
+  "min_crossing_stem": 2,
+  "min_separation": 4,
+  "inputs_sha256": {
+    "train.jsonl.gz": "54df794e6529de13105e0bc0a4cdadab6cdf148edbbf0a6feee0797a9bf5d04e",
+    "validation.jsonl.gz": "b666f460cd839b40716e1ccb08b9c28ca223dedfb580fc9bbb33289d858d525a",
+    "train_v3.tsv.gz": "23b7a72e6aa6035f73330c8b05f3676c24d7cd644840e6a4d8c7c33c1f3ac955"
+  },
+  "order_sha256": "53f83f1b271b2d831988d4ab1c4a7b3f8204410f9d5be81f9aff06e8f3b513e2",
+  "role_multipliers": {
+    "carrot_probing": 1.0,
+    "carrot_comp_strong": 1.0,
+    "carrot_comp_partial": 0.8,
+    "carrot_comp_unassessed": 0.75,
+    "stick_tier1_pk_capable": 1.0,
+    "stick_tier2_probing_nested": 0.6,
+    "background_bce_only": 0.0
+  },
+  "pool_counts": {
+    "background_only_pool": 69131,
+    "eligible_carrot_comp_partial": 324,
+    "eligible_carrot_comp_strong": 3314,
+    "eligible_carrot_comp_unassessed": 4922,
+    "eligible_carrot_probing": 820,
+    "eligible_stick_tier1_pk_capable": 1016,
+    "eligible_stick_tier2_probing_nested": 33207,
+    "excluded_viral_named": 99,
+    "pk_capped_to_background": 6516,
+    "pk_rejected_no_clean_stem_ge2": 208
+  },
+  "selected_role_counts": {
+    "background_bce_only": 10656,
+    "carrot_comp_partial": 133,
+    "carrot_comp_strong": 857,
+    "carrot_comp_unassessed": 1054,
+    "carrot_probing": 820,
+    "stick_tier1_pk_capable": 1016,
+    "stick_tier2_probing_nested": 1848
+  },
+  "selected_tier_counts": {
+    "background": {
+      "L": 91,
+      "M": 201,
+      "S": 10156,
+      "XL": 208
+    },
+    "carrot": {
+      "L": 121,
+      "M": 228,
+      "S": 2487,
+      "XL": 28
+    },
+    "stick": {
+      "L": 200,
+      "M": 200,
+      "S": 2264,
+      "XL": 200
+    }
+  },
+  "unique_selected_pk_family_groups": 658,
+  "viral_excluded_count": 99,
+  "manifest_gz_sha256": "5ca4015972901f49ab56d27ac93125d676a223500009013b7a92f8f37fb26da6"
+}

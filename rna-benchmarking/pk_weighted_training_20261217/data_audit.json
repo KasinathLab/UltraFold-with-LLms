@@ -1,0 +1,1491 @@
+{
+  "source_tsv_sha256": "23b7a72e6aa6035f73330c8b05f3676c24d7cd644840e6a4d8c7c33c1f3ac955",
+  "train": {
+    "split": "train",
+    "sha256": "54df794e6529de13105e0bc0a4cdadab6cdf148edbbf0a6feee0797a9bf5d04e",
+    "total_rows": 112833,
+    "label_mask_present_rows": 0,
+    "by_evidence": {
+      "2_probing_model": {
+        "total": 35161,
+        "has_pk": 823,
+        "pk_visible": 823,
+        "nested": 34338,
+        "nested_nonempty": 34338,
+        "nested_no_alt_pk": 34336,
+        "riboswitch": 47,
+        "measured_probing": 2048
+      },
+      "2b_probing_projected": {
+        "total": 286,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 286,
+        "nested_nonempty": 286,
+        "nested_no_alt_pk": 286,
+        "riboswitch": 0,
+        "measured_probing": 0
+      },
+      "2c_probing_filtered_prediction": {
+        "total": 2528,
+        "has_pk": 353,
+        "pk_visible": 353,
+        "nested": 2175,
+        "nested_nonempty": 2175,
+        "nested_no_alt_pk": 2175,
+        "riboswitch": 11,
+        "measured_probing": 28
+      },
+      "3_comparative": {
+        "total": 42100,
+        "has_pk": 8898,
+        "pk_visible": 8896,
+        "nested": 33202,
+        "nested_nonempty": 33202,
+        "nested_no_alt_pk": 32733,
+        "riboswitch": 3248,
+        "measured_probing": 374
+      },
+      "3b_comparative_predicted": {
+        "total": 32758,
+        "has_pk": 1282,
+        "pk_visible": 1282,
+        "nested": 31476,
+        "nested_nonempty": 31476,
+        "nested_no_alt_pk": 31276,
+        "riboswitch": 1088,
+        "measured_probing": 1664
+      }
+    },
+    "by_evidence_tier": {
+      "2_probing_model|L": {
+        "total": 905,
+        "pk_visible": 0,
+        "nested": 905
+      },
+      "2_probing_model|M": {
+        "total": 577,
+        "pk_visible": 2,
+        "nested": 575
+      },
+      "2_probing_model|S": {
+        "total": 31363,
+        "pk_visible": 821,
+        "nested": 30542
+      },
+      "2_probing_model|XL": {
+        "total": 2316,
+        "pk_visible": 0,
+        "nested": 2316
+      },
+      "2b_probing_projected|L": {
+        "total": 47,
+        "pk_visible": 0,
+        "nested": 47
+      },
+      "2b_probing_projected|M": {
+        "total": 99,
+        "pk_visible": 0,
+        "nested": 99
+      },
+      "2b_probing_projected|S": {
+        "total": 109,
+        "pk_visible": 0,
+        "nested": 109
+      },
+      "2b_probing_projected|XL": {
+        "total": 31,
+        "pk_visible": 0,
+        "nested": 31
+      },
+      "2c_probing_filtered_prediction|S": {
+        "total": 2528,
+        "pk_visible": 353,
+        "nested": 2175
+      },
+      "3_comparative|L": {
+        "total": 236,
+        "pk_visible": 166,
+        "nested": 70
+      },
+      "3_comparative|M": {
+        "total": 1656,
+        "pk_visible": 1033,
+        "nested": 623
+      },
+      "3_comparative|S": {
+        "total": 40055,
+        "pk_visible": 7643,
+        "nested": 32412
+      },
+      "3_comparative|XL": {
+        "total": 153,
+        "pk_visible": 54,
+        "nested": 97
+      },
+      "3b_comparative_predicted|L": {
+        "total": 20,
+        "pk_visible": 0,
+        "nested": 20
+      },
+      "3b_comparative_predicted|M": {
+        "total": 205,
+        "pk_visible": 63,
+        "nested": 142
+      },
+      "3b_comparative_predicted|S": {
+        "total": 32533,
+        "pk_visible": 1219,
+        "nested": 31314
+      }
+    },
+    "by_evidence_source": {
+      "2_probing_model|das_eternabench": {
+        "total": 5,
+        "has_pk": 2,
+        "pk_visible": 2,
+        "nested": 3,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|das_openknot_scoring": {
+        "total": 1808,
+        "has_pk": 793,
+        "pk_visible": 793,
+        "nested": 1015,
+        "nested_alt_pk": 2
+      },
+      "2_probing_model|gap_squarna_data": {
+        "total": 21,
+        "has_pk": 21,
+        "pk_visible": 21,
+        "nested": 0,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|pk_cobralab": {
+        "total": 5,
+        "has_pk": 5,
+        "pk_visible": 5,
+        "nested": 0,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_incarnato_ensembles_borovska2025": {
+        "total": 1378,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1378,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_incarnato_mtx_zhang2026": {
+        "total": 2690,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 2690,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_incarnato_sars2_manfredonia2020": {
+        "total": 78,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 78,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_pyle_hcv": {
+        "total": 8,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 8,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_pyle_hotair": {
+        "total": 2,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 2,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_pyle_malat1_ires": {
+        "total": 4,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 4,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_pyle_repa": {
+        "total": 1,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_pyle_tavares2019": {
+        "total": 6,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 6,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_rouskin_efold_train": {
+        "total": 28855,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 28855,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_rouskin_human_mrna": {
+        "total": 2,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 2,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_rouskin_lncrna": {
+        "total": 20,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 20,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_rouskin_pri_mirna": {
+        "total": 2,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 2,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_rouskin_ribo500_blast": {
+        "total": 248,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 248,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_rouskin_search_map": {
+        "total": 1,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_supp_malat1_mccown2019": {
+        "total": 11,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 11,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_supp_meg3_uroda2019": {
+        "total": 1,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_supp_shapemap_siegfried2014": {
+        "total": 10,
+        "has_pk": 2,
+        "pk_visible": 2,
+        "nested": 8,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_weeks_hatfield2023": {
+        "total": 5,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 5,
+        "nested_alt_pk": 0
+      },
+      "2b_probing_projected|prb_pyle_tavares2019": {
+        "total": 255,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 255,
+        "nested_alt_pk": 0
+      },
+      "2b_probing_projected|prb_supp_meg3_uroda2019": {
+        "total": 31,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 31,
+        "nested_alt_pk": 0
+      },
+      "2c_probing_filtered_prediction|cmp_keremet_2026": {
+        "total": 2528,
+        "has_pk": 353,
+        "pk_visible": 353,
+        "nested": 2175,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|cmp_aido_rna_ss": {
+        "total": 2264,
+        "has_pk": 747,
+        "pk_visible": 747,
+        "nested": 1517,
+        "nested_alt_pk": 192
+      },
+      "3_comparative|cmp_bprna_1m": {
+        "total": 3438,
+        "has_pk": 603,
+        "pk_visible": 601,
+        "nested": 2835,
+        "nested_alt_pk": 213
+      },
+      "3_comparative|cmp_bprna_nf15": {
+        "total": 1324,
+        "has_pk": 651,
+        "pk_visible": 651,
+        "nested": 673,
+        "nested_alt_pk": 4
+      },
+      "3_comparative|cmp_contrafold": {
+        "total": 24,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 24,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|cmp_ipknotpp_data": {
+        "total": 249,
+        "has_pk": 63,
+        "pk_visible": 63,
+        "nested": 186,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|cmp_multimolecule_hf": {
+        "total": 1859,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1859,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|cmp_mxfold2_data": {
+        "total": 4,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 4,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|cmp_rnastrand_v2": {
+        "total": 22,
+        "has_pk": 9,
+        "pk_visible": 9,
+        "nested": 13,
+        "nested_alt_pk": 1
+      },
+      "3_comparative|cur_crw2": {
+        "total": 84,
+        "has_pk": 38,
+        "pk_visible": 38,
+        "nested": 46,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|cur_srpdb": {
+        "total": 19,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 19,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|cur_tpsic": {
+        "total": 66,
+        "has_pk": 1,
+        "pk_visible": 1,
+        "nested": 65,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|cur_trnadb": {
+        "total": 9870,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 9870,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|gap_squarna_data": {
+        "total": 2735,
+        "has_pk": 2717,
+        "pk_visible": 2717,
+        "nested": 18,
+        "nested_alt_pk": 11
+      },
+      "3_comparative|hub_beacon": {
+        "total": 10,
+        "has_pk": 3,
+        "pk_visible": 3,
+        "nested": 7,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|hub_bpfold_data": {
+        "total": 384,
+        "has_pk": 27,
+        "pk_visible": 27,
+        "nested": 357,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|hub_bprna_nf15": {
+        "total": 1,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|hub_multimolecule_ss": {
+        "total": 1466,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1466,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|hub_protrna_data": {
+        "total": 11,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 11,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|hub_rouskinlab_hf": {
+        "total": 43,
+        "has_pk": 11,
+        "pk_visible": 11,
+        "nested": 32,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|lng_virna_wolfinger": {
+        "total": 1030,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1030,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|pk_cobralab": {
+        "total": 409,
+        "has_pk": 64,
+        "pk_visible": 64,
+        "nested": 345,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|pk_hotknots": {
+        "total": 64,
+        "has_pk": 1,
+        "pk_visible": 1,
+        "nested": 63,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|pk_virna": {
+        "total": 3,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 3,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|prb_pyle_tavares2019": {
+        "total": 89,
+        "has_pk": 31,
+        "pk_visible": 31,
+        "nested": 58,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|prb_rouskin_archiveii": {
+        "total": 249,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 249,
+        "nested_alt_pk": 3
+      },
+      "3_comparative|prb_rouskin_rnastralign": {
+        "total": 1001,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1001,
+        "nested_alt_pk": 14
+      },
+      "3_comparative|rfam_12_2": {
+        "total": 30,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 30,
+        "nested_alt_pk": 1
+      },
+      "3_comparative|rfam_14_1": {
+        "total": 3,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 3,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|rfam_14_10": {
+        "total": 5699,
+        "has_pk": 115,
+        "pk_visible": 115,
+        "nested": 5584,
+        "nested_alt_pk": 30
+      },
+      "3_comparative|rfam_15": {
+        "total": 747,
+        "has_pk": 275,
+        "pk_visible": 275,
+        "nested": 472,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|rfam_15_0": {
+        "total": 1,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|rfam_r2dt_templates": {
+        "total": 9,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 9,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|rfam_zwd": {
+        "total": 8893,
+        "has_pk": 3542,
+        "pk_visible": 3542,
+        "nested": 5351,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|cmp_aido_rna_ss": {
+        "total": 3524,
+        "has_pk": 20,
+        "pk_visible": 20,
+        "nested": 3504,
+        "nested_alt_pk": 117
+      },
+      "3b_comparative_predicted|cmp_bprna_1m": {
+        "total": 4119,
+        "has_pk": 12,
+        "pk_visible": 12,
+        "nested": 4107,
+        "nested_alt_pk": 83
+      },
+      "3b_comparative_predicted|cmp_bprna_nf15": {
+        "total": 1235,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1235,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|cmp_ipknotpp_data": {
+        "total": 4,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 4,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|gap_squarna_data": {
+        "total": 2823,
+        "has_pk": 17,
+        "pk_visible": 17,
+        "nested": 2806,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|hub_bpfold_data": {
+        "total": 1011,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1011,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|hub_yimingbear_ss_benchmark": {
+        "total": 6,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 6,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|rfam_14_10": {
+        "total": 1024,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1024,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|rfam_15": {
+        "total": 15600,
+        "has_pk": 275,
+        "pk_visible": 275,
+        "nested": 15325,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|rfam_zwd": {
+        "total": 3412,
+        "has_pk": 958,
+        "pk_visible": 958,
+        "nested": 2454,
+        "nested_alt_pk": 0
+      }
+    },
+    "by_label_origin": {
+      "2_probing_model|consensus_projection": {
+        "total": 18,
+        "has_pk": 0,
+        "nested": 18
+      },
+      "2_probing_model|individual": {
+        "total": 35138,
+        "has_pk": 821,
+        "nested": 34317
+      },
+      "2_probing_model|probing_guided_fold_benchmark": {
+        "total": 5,
+        "has_pk": 2,
+        "nested": 3
+      },
+      "2b_probing_projected|consensus_projection": {
+        "total": 286,
+        "has_pk": 0,
+        "nested": 286
+      },
+      "2c_probing_filtered_prediction|computational_consensus_with_probing": {
+        "total": 2528,
+        "has_pk": 353,
+        "nested": 2175
+      },
+      "3_comparative|consensus_projection": {
+        "total": 34738,
+        "has_pk": 8170,
+        "nested": 26568
+      },
+      "3_comparative|family_consensus_template": {
+        "total": 4,
+        "has_pk": 0,
+        "nested": 4
+      },
+      "3_comparative|individual": {
+        "total": 5758,
+        "has_pk": 705,
+        "nested": 5053
+      },
+      "3_comparative|individual_or_consensus_projection_unresolved": {
+        "total": 1600,
+        "has_pk": 23,
+        "nested": 1577
+      },
+      "3b_comparative_predicted|consensus_projection": {
+        "total": 32758,
+        "has_pk": 1282,
+        "nested": 31476
+      }
+    },
+    "by_pk_class": {
+      "2_probing_model|pk_unassessed": {
+        "total": 823,
+        "pk_visible": 823,
+        "tier_S": 821,
+        "tier_M": 2
+      },
+      "2c_probing_filtered_prediction|pk_unassessed": {
+        "total": 353,
+        "pk_visible": 353,
+        "tier_S": 353
+      },
+      "3_comparative|pk_annotation_only": {
+        "total": 127,
+        "pk_visible": 127,
+        "tier_S": 127
+      },
+      "3_comparative|pk_partial": {
+        "total": 325,
+        "pk_visible": 325,
+        "tier_M": 133,
+        "tier_S": 134,
+        "tier_L": 58
+      },
+      "3_comparative|pk_strong": {
+        "total": 3354,
+        "pk_visible": 3354,
+        "tier_S": 3050,
+        "tier_M": 266,
+        "tier_L": 38
+      },
+      "3_comparative|pk_unassessed": {
+        "total": 5092,
+        "pk_visible": 5090,
+        "tier_S": 4332,
+        "tier_M": 634,
+        "tier_XL": 56,
+        "tier_L": 70
+      },
+      "3b_comparative_predicted|pk_partial": {
+        "total": 17,
+        "pk_visible": 17,
+        "tier_S": 17
+      },
+      "3b_comparative_predicted|pk_strong": {
+        "total": 275,
+        "pk_visible": 275,
+        "tier_S": 275
+      },
+      "3b_comparative_predicted|pk_unassessed": {
+        "total": 990,
+        "pk_visible": 990,
+        "tier_S": 927,
+        "tier_M": 63
+      }
+    },
+    "by_pk_label": {
+      "2_probing_model|not_assessed": {
+        "total": 823,
+        "pk_visible": 823
+      },
+      "2c_probing_filtered_prediction|not_assessed": {
+        "total": 353,
+        "pk_visible": 353
+      },
+      "3_comparative|not_assessed": {
+        "total": 5092,
+        "pk_visible": 5090
+      },
+      "3_comparative|rfam_all_crossing_pairs_supported": {
+        "total": 3354,
+        "pk_visible": 3354
+      },
+      "3_comparative|rfam_annotation_only": {
+        "total": 102,
+        "pk_visible": 102
+      },
+      "3_comparative|rfam_not_mapped": {
+        "total": 25,
+        "pk_visible": 25
+      },
+      "3_comparative|rfam_some_crossing_pairs_supported": {
+        "total": 325,
+        "pk_visible": 325
+      },
+      "3b_comparative_predicted|not_assessed": {
+        "total": 990,
+        "pk_visible": 990
+      },
+      "3b_comparative_predicted|rfam_all_crossing_pairs_supported": {
+        "total": 275,
+        "pk_visible": 275
+      },
+      "3b_comparative_predicted|rfam_some_crossing_pairs_supported": {
+        "total": 17,
+        "pk_visible": 17
+      }
+    },
+    "unique_family_groups_pk": {
+      "2_probing_model": 453,
+      "2c_probing_filtered_prediction": 280,
+      "3_comparative": 228,
+      "3b_comparative_predicted": 8
+    },
+    "unique_family_groups_neg": {
+      "2_probing_model": 32054,
+      "2b_probing_projected": 4,
+      "2c_probing_filtered_prediction": 1776,
+      "3_comparative": 1187,
+      "3b_comparative_predicted": 1793
+    },
+    "neg_alt_structure_pk": {
+      "2_probing_model": {
+        "alt_pk": 2,
+        "clean_nested": 34336
+      },
+      "2b_probing_projected": {
+        "alt_pk": 0,
+        "clean_nested": 286
+      },
+      "2c_probing_filtered_prediction": {
+        "alt_pk": 0,
+        "clean_nested": 2175
+      },
+      "3_comparative": {
+        "alt_pk": 469,
+        "clean_nested": 32733
+      },
+      "3b_comparative_predicted": {
+        "alt_pk": 200,
+        "clean_nested": 31276
+      }
+    },
+    "pk_stem_stats": {
+      "2_probing_model": {
+        "pk_rnas": 823,
+        "total_crossing_pairs": 10438,
+        "min_stem_ge_2": 815,
+        "min_stem_ge_3": 722,
+        "max_stem_ge_3": 823,
+        "has_isolated_crossing": 8
+      },
+      "2c_probing_filtered_prediction": {
+        "pk_rnas": 353,
+        "total_crossing_pairs": 3230,
+        "min_stem_ge_2": 79,
+        "min_stem_ge_3": 40,
+        "max_stem_ge_3": 257,
+        "has_isolated_crossing": 274
+      },
+      "3_comparative": {
+        "pk_rnas": 8898,
+        "total_crossing_pairs": 180770,
+        "min_stem_ge_2": 6254,
+        "min_stem_ge_3": 2935,
+        "max_stem_ge_3": 8879,
+        "has_isolated_crossing": 2644
+      },
+      "3b_comparative_predicted": {
+        "pk_rnas": 1282,
+        "total_crossing_pairs": 19880,
+        "min_stem_ge_2": 978,
+        "min_stem_ge_3": 300,
+        "max_stem_ge_3": 1007,
+        "has_isolated_crossing": 304
+      }
+    },
+    "noncanonical_stats": {
+      "2_probing_model": {
+        "has_noncanonical": 12,
+        "canonical_only": 35149
+      },
+      "2b_probing_projected": {
+        "has_noncanonical": 254,
+        "canonical_only": 32
+      },
+      "2c_probing_filtered_prediction": {
+        "has_noncanonical": 0,
+        "canonical_only": 2528
+      },
+      "3_comparative": {
+        "has_noncanonical": 15051,
+        "canonical_only": 27049
+      },
+      "3b_comparative_predicted": {
+        "has_noncanonical": 21067,
+        "canonical_only": 11691
+      }
+    }
+  },
+  "validation": {
+    "split": "validation",
+    "sha256": "b666f460cd839b40716e1ccb08b9c28ca223dedfb580fc9bbb33289d858d525a",
+    "total_rows": 5942,
+    "label_mask_present_rows": 0,
+    "by_evidence": {
+      "2_probing_model": {
+        "total": 2375,
+        "has_pk": 59,
+        "pk_visible": 59,
+        "nested": 2316,
+        "nested_nonempty": 2316,
+        "nested_no_alt_pk": 2316,
+        "riboswitch": 10,
+        "measured_probing": 175
+      },
+      "2c_probing_filtered_prediction": {
+        "total": 251,
+        "has_pk": 73,
+        "pk_visible": 73,
+        "nested": 178,
+        "nested_nonempty": 178,
+        "nested_no_alt_pk": 178,
+        "riboswitch": 0,
+        "measured_probing": 3
+      },
+      "3_comparative": {
+        "total": 1912,
+        "has_pk": 288,
+        "pk_visible": 288,
+        "nested": 1624,
+        "nested_nonempty": 1624,
+        "nested_no_alt_pk": 1560,
+        "riboswitch": 208,
+        "measured_probing": 50
+      },
+      "3b_comparative_predicted": {
+        "total": 1404,
+        "has_pk": 14,
+        "pk_visible": 14,
+        "nested": 1390,
+        "nested_nonempty": 1390,
+        "nested_no_alt_pk": 1390,
+        "riboswitch": 15,
+        "measured_probing": 183
+      }
+    },
+    "by_evidence_tier": {
+      "2_probing_model|L": {
+        "total": 49,
+        "pk_visible": 0,
+        "nested": 49
+      },
+      "2_probing_model|M": {
+        "total": 46,
+        "pk_visible": 1,
+        "nested": 45
+      },
+      "2_probing_model|S": {
+        "total": 2123,
+        "pk_visible": 58,
+        "nested": 2065
+      },
+      "2_probing_model|XL": {
+        "total": 157,
+        "pk_visible": 0,
+        "nested": 157
+      },
+      "2c_probing_filtered_prediction|S": {
+        "total": 251,
+        "pk_visible": 73,
+        "nested": 178
+      },
+      "3_comparative|M": {
+        "total": 68,
+        "pk_visible": 7,
+        "nested": 61
+      },
+      "3_comparative|S": {
+        "total": 1844,
+        "pk_visible": 281,
+        "nested": 1563
+      },
+      "3b_comparative_predicted|M": {
+        "total": 19,
+        "pk_visible": 0,
+        "nested": 19
+      },
+      "3b_comparative_predicted|S": {
+        "total": 1385,
+        "pk_visible": 14,
+        "nested": 1371
+      }
+    },
+    "by_evidence_source": {
+      "2_probing_model|das_eternabench": {
+        "total": 2,
+        "has_pk": 2,
+        "pk_visible": 2,
+        "nested": 0,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|das_openknot_scoring": {
+        "total": 88,
+        "has_pk": 53,
+        "pk_visible": 53,
+        "nested": 35,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|gap_squarna_data": {
+        "total": 3,
+        "has_pk": 3,
+        "pk_visible": 3,
+        "nested": 0,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|pk_cobralab": {
+        "total": 1,
+        "has_pk": 1,
+        "pk_visible": 1,
+        "nested": 0,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_incarnato_ensembles_borovska2025": {
+        "total": 117,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 117,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_incarnato_mtx_zhang2026": {
+        "total": 178,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 178,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_incarnato_sars2_manfredonia2020": {
+        "total": 3,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 3,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_rouskin_efold_train": {
+        "total": 1973,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1973,
+        "nested_alt_pk": 0
+      },
+      "2_probing_model|prb_rouskin_ribo500_blast": {
+        "total": 10,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 10,
+        "nested_alt_pk": 0
+      },
+      "2c_probing_filtered_prediction|cmp_keremet_2026": {
+        "total": 251,
+        "has_pk": 73,
+        "pk_visible": 73,
+        "nested": 178,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|cmp_aido_rna_ss": {
+        "total": 271,
+        "has_pk": 18,
+        "pk_visible": 18,
+        "nested": 253,
+        "nested_alt_pk": 23
+      },
+      "3_comparative|cmp_bprna_1m": {
+        "total": 290,
+        "has_pk": 38,
+        "pk_visible": 38,
+        "nested": 252,
+        "nested_alt_pk": 13
+      },
+      "3_comparative|cmp_bprna_nf15": {
+        "total": 29,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 29,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|cmp_ipknotpp_data": {
+        "total": 18,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 18,
+        "nested_alt_pk": 18
+      },
+      "3_comparative|cmp_rnastrand_v2": {
+        "total": 2,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 2,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|gap_squarna_data": {
+        "total": 62,
+        "has_pk": 62,
+        "pk_visible": 62,
+        "nested": 0,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|hub_beacon": {
+        "total": 1,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|hub_bpfold_data": {
+        "total": 26,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 26,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|hub_bprna_nf15": {
+        "total": 1,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|hub_multimolecule_ss": {
+        "total": 16,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 16,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|hub_protrna_data": {
+        "total": 1,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|lng_virna_wolfinger": {
+        "total": 137,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 137,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|pk_cobralab": {
+        "total": 4,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 4,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|pk_virna": {
+        "total": 2,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 2,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|rfam_14_10": {
+        "total": 202,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 202,
+        "nested_alt_pk": 10
+      },
+      "3_comparative|rfam_15": {
+        "total": 63,
+        "has_pk": 4,
+        "pk_visible": 4,
+        "nested": 59,
+        "nested_alt_pk": 0
+      },
+      "3_comparative|rfam_zwd": {
+        "total": 787,
+        "has_pk": 166,
+        "pk_visible": 166,
+        "nested": 621,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|cmp_aido_rna_ss": {
+        "total": 270,
+        "has_pk": 1,
+        "pk_visible": 1,
+        "nested": 269,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|cmp_bprna_1m": {
+        "total": 428,
+        "has_pk": 1,
+        "pk_visible": 1,
+        "nested": 427,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|cmp_bprna_nf15": {
+        "total": 113,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 113,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|cmp_ipknotpp_data": {
+        "total": 4,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 4,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|gap_squarna_data": {
+        "total": 221,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 221,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|hub_bpfold_data": {
+        "total": 90,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 90,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|hub_yimingbear_ss_benchmark": {
+        "total": 1,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 1,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|rfam_14_10": {
+        "total": 27,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 27,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|rfam_15": {
+        "total": 169,
+        "has_pk": 0,
+        "pk_visible": 0,
+        "nested": 169,
+        "nested_alt_pk": 0
+      },
+      "3b_comparative_predicted|rfam_zwd": {
+        "total": 81,
+        "has_pk": 12,
+        "pk_visible": 12,
+        "nested": 69,
+        "nested_alt_pk": 0
+      }
+    },
+    "by_label_origin": {
+      "2_probing_model|individual": {
+        "total": 2373,
+        "has_pk": 57,
+        "nested": 2316
+      },
+      "2_probing_model|probing_guided_fold_benchmark": {
+        "total": 2,
+        "has_pk": 2,
+        "nested": 0
+      },
+      "2c_probing_filtered_prediction|computational_consensus_with_probing": {
+        "total": 251,
+        "has_pk": 73,
+        "nested": 178
+      },
+      "3_comparative|consensus_projection": {
+        "total": 1864,
+        "has_pk": 255,
+        "nested": 1609
+      },
+      "3_comparative|individual": {
+        "total": 33,
+        "has_pk": 33,
+        "nested": 0
+      },
+      "3_comparative|individual_or_consensus_projection_unresolved": {
+        "total": 15,
+        "has_pk": 0,
+        "nested": 15
+      },
+      "3b_comparative_predicted|consensus_projection": {
+        "total": 1404,
+        "has_pk": 14,
+        "nested": 1390
+      }
+    },
+    "by_pk_class": {
+      "2_probing_model|pk_unassessed": {
+        "total": 59,
+        "pk_visible": 59,
+        "tier_S": 58,
+        "tier_M": 1
+      },
+      "2c_probing_filtered_prediction|pk_unassessed": {
+        "total": 73,
+        "pk_visible": 73,
+        "tier_S": 73
+      },
+      "3_comparative|pk_annotation_only": {
+        "total": 5,
+        "pk_visible": 5,
+        "tier_S": 5
+      },
+      "3_comparative|pk_partial": {
+        "total": 16,
+        "pk_visible": 16,
+        "tier_S": 16
+      },
+      "3_comparative|pk_strong": {
+        "total": 32,
+        "pk_visible": 32,
+        "tier_M": 4,
+        "tier_S": 28
+      },
+      "3_comparative|pk_unassessed": {
+        "total": 235,
+        "pk_visible": 235,
+        "tier_S": 232,
+        "tier_M": 3
+      },
+      "3b_comparative_predicted|pk_unassessed": {
+        "total": 14,
+        "pk_visible": 14,
+        "tier_S": 14
+      }
+    },
+    "by_pk_label": {
+      "2_probing_model|not_assessed": {
+        "total": 59,
+        "pk_visible": 59
+      },
+      "2c_probing_filtered_prediction|not_assessed": {
+        "total": 73,
+        "pk_visible": 73
+      },
+      "3_comparative|not_assessed": {
+        "total": 235,
+        "pk_visible": 235
+      },
+      "3_comparative|rfam_all_crossing_pairs_supported": {
+        "total": 32,
+        "pk_visible": 32
+      },
+      "3_comparative|rfam_annotation_only": {
+        "total": 2,
+        "pk_visible": 2
+      },
+      "3_comparative|rfam_not_mapped": {
+        "total": 3,
+        "pk_visible": 3
+      },
+      "3_comparative|rfam_some_crossing_pairs_supported": {
+        "total": 16,
+        "pk_visible": 16
+      },
+      "3b_comparative_predicted|not_assessed": {
+        "total": 14,
+        "pk_visible": 14
+      }
+    },
+    "unique_family_groups_pk": {
+      "2_probing_model": 49,
+      "2c_probing_filtered_prediction": 70,
+      "3_comparative": 60,
+      "3b_comparative_predicted": 3
+    },
+    "unique_family_groups_neg": {
+      "2_probing_model": 2201,
+      "2c_probing_filtered_prediction": 150,
+      "3_comparative": 75,
+      "3b_comparative_predicted": 211
+    },
+    "neg_alt_structure_pk": {
+      "2_probing_model": {
+        "alt_pk": 0,
+        "clean_nested": 2316
+      },
+      "2c_probing_filtered_prediction": {
+        "alt_pk": 0,
+        "clean_nested": 178
+      },
+      "3_comparative": {
+        "alt_pk": 64,
+        "clean_nested": 1560
+      },
+      "3b_comparative_predicted": {
+        "alt_pk": 0,
+        "clean_nested": 1390
+      }
+    },
+    "pk_stem_stats": {
+      "2_probing_model": {
+        "pk_rnas": 59,
+        "total_crossing_pairs": 789,
+        "min_stem_ge_2": 57,
+        "min_stem_ge_3": 49,
+        "max_stem_ge_3": 59,
+        "has_isolated_crossing": 2
+      },
+      "2c_probing_filtered_prediction": {
+        "pk_rnas": 73,
+        "total_crossing_pairs": 763,
+        "min_stem_ge_2": 18,
+        "min_stem_ge_3": 7,
+        "max_stem_ge_3": 45,
+        "has_isolated_crossing": 55
+      },
+      "3_comparative": {
+        "pk_rnas": 288,
+        "total_crossing_pairs": 5434,
+        "min_stem_ge_2": 176,
+        "min_stem_ge_3": 149,
+        "max_stem_ge_3": 288,
+        "has_isolated_crossing": 112
+      },
+      "3b_comparative_predicted": {
+        "pk_rnas": 14,
+        "total_crossing_pairs": 132,
+        "min_stem_ge_2": 0,
+        "min_stem_ge_3": 0,
+        "max_stem_ge_3": 13,
+        "has_isolated_crossing": 14
+      }
+    },
+    "noncanonical_stats": {
+      "2_probing_model": {
+        "has_noncanonical": 2,
+        "canonical_only": 2373
+      },
+      "2c_probing_filtered_prediction": {
+        "has_noncanonical": 0,
+        "canonical_only": 251
+      },
+      "3_comparative": {
+        "has_noncanonical": 1295,
+        "canonical_only": 617
+      },
+      "3b_comparative_predicted": {
+        "has_noncanonical": 589,
+        "canonical_only": 815
+      }
+    }
+  },
+  "validation_halves": {
+    "calibration_half_0": {
+      "totals": {
+        "total": 3124,
+        "has_pk": 217,
+        "nested": 2907,
+        "tier_S": 2962,
+        "pk_tier_S": 213,
+        "pk_class_pk_unassessed": 196,
+        "tier_M": 71,
+        "tier_XL": 70,
+        "pk_class_pk_partial": 5,
+        "pk_tier_M": 4,
+        "pk_class_pk_strong": 15,
+        "tier_L": 21,
+        "pk_class_pk_annotation_only": 1
+      },
+      "by_evidence": {
+        "2_probing_model": {
+          "total": 1177,
+          "has_pk": 25,
+          "nested": 1152
+        },
+        "2c_probing_filtered_prediction": {
+          "total": 131,
+          "has_pk": 37,
+          "nested": 94
+        },
+        "3_comparative": {
+          "total": 1033,
+          "has_pk": 149,
+          "nested": 884
+        },
+        "3b_comparative_predicted": {
+          "total": 783,
+          "has_pk": 6,
+          "nested": 777
+        }
+      }
+    },
+    "confirmation_half_1": {
+      "totals": {
+        "total": 2818,
+        "has_pk": 217,
+        "nested": 2601,
+        "tier_S": 2641,
+        "tier_XL": 87,
+        "pk_tier_S": 213,
+        "pk_class_pk_unassessed": 185,
+        "tier_L": 28,
+        "tier_M": 62,
+        "pk_tier_M": 4,
+        "pk_class_pk_strong": 17,
+        "pk_class_pk_partial": 11,
+        "pk_class_pk_annotation_only": 4
+      },
+      "by_evidence": {
+        "2_probing_model": {
+          "total": 1198,
+          "has_pk": 34,
+          "nested": 1164
+        },
+        "2c_probing_filtered_prediction": {
+          "total": 120,
+          "has_pk": 36,
+          "nested": 84
+        },
+        "3_comparative": {
+          "total": 879,
+          "has_pk": 139,
+          "nested": 740
+        },
+        "3b_comparative_predicted": {
+          "total": 621,
+          "has_pk": 8,
+          "nested": 613
+        }
+      }
+    }
+  }
+}
